@@ -1,0 +1,457 @@
+{
+ "model": "ministral-3:14b",
+ "crn": "NI049100",
+ "usage": {
+  "prompt_tokens": 15736,
+  "completion_tokens": 3998,
+  "seconds": 243.6
+ },
+ "memo": {
+  "company": "Mash Direct Limited",
+  "sections": [
+   {
+    "heading": "Business Overview",
+    "sentences": [
+     {
+      "text": "Mash Direct Limited specialises in the manufacture and distribution of mashed potato and other vegetables to wholesale and retail markets, as stated in the directors' report.",
+      "quote": "The principal activity of the company is the manufacture and distribution of mashed potato and other vegetables to the wholesale and retail markets.",
+      "numbers": []
+     },
+     {
+      "text": "The company has expanded its distribution in Great Britain and Northern Ireland, alongside new product launches targeting evolving consumer preferences, driving a 14.1% increase in turnover to GBP 32.8 million.",
+      "quote": "The Company has successfully implemented key strategic initiatives to drive profitability, enhance efficiency, and accelerate long-term growth... Turnover of \u00a332.80 million for the year ended December 2025, a 14.1% increase.",
+      "numbers": [
+       {
+        "value": 32.8,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 14.1,
+        "unit": "pct",
+        "period_end": "2025-12-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Trading Performance",
+    "sentences": [
+     {
+      "text": "Turnover increased by GBP 8.8 million year-on-year, from GBP 23.95 million in the prior ten-month period to GBP 32.8 million, reflecting expanded market reach and successful product innovation.",
+      "quote": "Turnover \u00a332,797,415 (2024: \u00a323,950,778 as restated).",
+      "numbers": [
+       {
+        "value": 32.8,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 23.95,
+        "unit": "GBP_m",
+        "period_end": "2024-12-31",
+        "calculated": false
+       },
+       {
+        "value": 8.8,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 32.797,
+          "period_end": "2025-12-31"
+         },
+         {
+          "value": 23.951,
+          "period_end": "2024-12-31"
+         }
+        ],
+        "formula": "a-b"
+       }
+      ]
+     },
+     {
+      "text": "Gross profit rose to GBP 12.34 million, up GBP 3.72 million from the prior period, driven by improved cost efficiency and optimised product range.",
+      "quote": "Gross profit \u00a312,340,710 (2024: \u00a38,622,158 as restated).",
+      "numbers": [
+       {
+        "value": 12.34,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 8.62,
+        "unit": "GBP_m",
+        "period_end": "2024-12-31",
+        "calculated": false
+       },
+       {
+        "value": 3.72,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 12.341,
+          "period_end": "2025-12-31"
+         },
+         {
+          "value": 8.622,
+          "period_end": "2024-12-31"
+         }
+        ],
+        "formula": "a-b"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Profitability",
+    "sentences": [
+     {
+      "text": "EBITDA improved significantly to GBP 3.4 million, up GBP 0.99 million from the prior period, with EBITDA margin increasing to 10.4% from 10.1% (calculated as GBP 2.41 million over GBP 23.95 million).",
+      "quote": "EBITDA of \u00a33.400m for the year ended December 2025, compared with \u00a32.413m in the ten months to December 2024. EBITDA as a percentage of sales rose to 10.4%.",
+      "numbers": [
+       {
+        "value": 3.4,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 2.41,
+        "unit": "GBP_m",
+        "period_end": "2024-12-31",
+        "calculated": false
+       },
+       {
+        "value": 0.99,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 3.4,
+          "period_end": "2025-12-31"
+         },
+         {
+          "value": 2.413,
+          "period_end": "2024-12-31"
+         }
+        ],
+        "formula": "a-b"
+       },
+       {
+        "value": 10.4,
+        "unit": "pct",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 10.1,
+        "unit": "pct",
+        "period_end": "2024-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 2.413,
+          "period_end": "2024-12-31"
+         },
+         {
+          "value": 23.951,
+          "period_end": "2024-12-31"
+         }
+        ],
+        "formula": "(a/b)*100"
+       }
+      ]
+     },
+     {
+      "text": "Profit after tax surged to GBP 1.46 million, a GBP 1.07 million increase from the prior period, driven by improved operational efficiency and cost control.",
+      "quote": "Profit after tax for the year of \u00a31.462m, representing a major improvement from the \u00a30.394m profit after tax in the ten months to December 2024.",
+      "numbers": [
+       {
+        "value": 1.46,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 0.394,
+        "unit": "GBP_m",
+        "period_end": "2024-12-31",
+        "calculated": false
+       },
+       {
+        "value": 1.07,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 1.462,
+          "period_end": "2025-12-31"
+         },
+         {
+          "value": 0.394,
+          "period_end": "2024-12-31"
+         }
+        ],
+        "formula": "a-b"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Balance Sheet and Liquidity",
+    "sentences": [
+     {
+      "text": "Net current liabilities improved to GBP 0.83 million from GBP 2.79 million, reflecting stronger working capital management and reduced creditor obligations.",
+      "quote": "Net Current Liabilities (\u00a3832,852) (2024: \u00a32,786,433).",
+      "numbers": [
+       {
+        "value": 0.83,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 2.79,
+        "unit": "GBP_m",
+        "period_end": "2024-12-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Stock levels increased by GBP 215 thousand to GBP 1.19 million, while debtors rose by GBP 505 thousand to GBP 5.45 million, indicating higher sales activity and trade receivables.",
+      "quote": "Stocks \u00a31,191,624 (2024: \u00a3976,508). Debtors \u00a35,454,001 (2024: \u00a35,009,940).",
+      "numbers": [
+       {
+        "value": 1.19,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 0.98,
+        "unit": "GBP_m",
+        "period_end": "2024-12-31",
+        "calculated": false
+       },
+       {
+        "value": 215,
+        "unit": "GBP_k",
+        "period_end": "2025-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 1.192,
+          "period_end": "2025-12-31"
+         },
+         {
+          "value": 0.977,
+          "period_end": "2024-12-31"
+         }
+        ],
+        "formula": "a-b"
+       },
+       {
+        "value": 5.45,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 5.01,
+        "unit": "GBP_m",
+        "period_end": "2024-12-31",
+        "calculated": false
+       },
+       {
+        "value": 505,
+        "unit": "GBP_k",
+        "period_end": "2025-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 5.454,
+          "period_end": "2025-12-31"
+         },
+         {
+          "value": 5.01,
+          "period_end": "2024-12-31"
+         }
+        ],
+        "formula": "a-b"
+       }
+      ]
+     },
+     {
+      "text": "Cash and cash equivalents fell to GBP 55.8 thousand from GBP 665.1 thousand, primarily due to increased dividend payments and capital expenditure.",
+      "quote": "Cash and cash equivalents \u00a355,828 (2024: \u00a3665,121).",
+      "numbers": [
+       {
+        "value": 55.8,
+        "unit": "GBP_k",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 665.1,
+        "unit": "GBP_k",
+        "period_end": "2024-12-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Borrowings and Security",
+    "sentences": [
+     {
+      "text": "Total borrowings decreased to GBP 10.78 million from GBP 11.68 million, with overdraft and loan facilities secured by fixed and floating charges over company assets.",
+      "quote": "Bank overdrafts and loans \u00a310,778,949 (2024: \u00a311,680,391).",
+      "numbers": [
+       {
+        "value": 10.78,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 11.68,
+        "unit": "GBP_m",
+        "period_end": "2024-12-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "The overdraft facilities with HSBC have been renewed to July 2027, with new facilities under approval from another lender, subject to final documentation.",
+      "quote": "The company's overdraft facilities with HSBC UK Bank plc have been renewed to 31 July 2027. In September 2026 the company obtained credit approval for new facilities with another lender.",
+      "numbers": []
+     },
+     {
+      "text": "A GBP 5.64 million amount owed by MH Farms Limited, a related party, is presented as a debtor and is secured by a composite unlimited multilateral guarantee.",
+      "quote": "Debtors include \u00a35,636,834 (2024: \u00a35,460,865) owed by MH Farms Limited... The company and MH Farms Limited have given a composite unlimited multilateral guarantee to HSBC UK Bank plc.",
+      "numbers": [
+       {
+        "value": 5.64,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 5.46,
+        "unit": "GBP_m",
+        "period_end": "2024-12-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Key Risks",
+    "sentences": [
+     {
+      "text": "The company faces significant exposure to the recoverability of GBP 5.64 million owed by MH Farms Limited, dependent on the continuation of service arrangements and MH Farms' trading performance.",
+      "quote": "The directors monitor the balance against projections... Recovery depends on the continuation of the service arrangements between the companies and on MH Farms Limited's trading performance.",
+      "numbers": [
+       {
+        "value": 5.64,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Cost inflation and supply chain disruptions remain key risks, managed through localised supply chains, supplier negotiations, and efficiency-driven cost reductions.",
+      "quote": "Cost Inflation & Supply Chain Disruptions \u2013 Managed through a short supply chain of local farms, improved procurement, supplier negotiations, and efficiency-driven cost reductions.",
+      "numbers": []
+     },
+     {
+      "text": "Retail price pressure is countered by innovation-led differentiation, while foreign exchange exposure is managed through currency hedging and localised pricing strategies.",
+      "quote": "Retail Price Pressure \u2013 Countered by innovation-led differentiation... FX Exposure \u2013 Proactively managed through currency hedging and localised pricing strategies.",
+      "numbers": []
+     }
+    ]
+   },
+   {
+    "heading": "Points to Raise with Management",
+    "sentences": [
+     {
+      "text": "Clarify the status and timeline for finalising the new facility documentation with the alternative lender, given the reliance on these facilities for ongoing liquidity.",
+      "quote": "The new facilities are subject to final documentation, which had not been completed at the date of approval of these financial statements.",
+      "numbers": []
+     },
+     {
+      "text": "Discuss the impact of the GBP 1.07 million increase in profit after tax on the company\u2019s ability to meet financial covenants and the potential for dividend payments in the future.",
+      "quote": "The directors do not recommend payment of a final dividend... The forecasts show the company operating within its facilities throughout that period, with headroom.",
+      "numbers": [
+       {
+        "value": 1.07,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": true
+       }
+      ]
+     },
+     {
+      "text": "Review the projections for MH Farms Limited and the assumptions underpinning the recoverability of the GBP 5.64 million owed, including sensitivity to crop yields and vegetable prices.",
+      "quote": "The directors have assessed the recoverability of the balance using projections for MH Farms Limited... The principal assumptions are the continuation of the service arrangements and MH Farms Limited's trading performance.",
+      "numbers": [
+       {
+        "value": 5.64,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Explore strategies to improve cash reserves, given the sharp decline in cash and cash equivalents to GBP 55.8 thousand, particularly in light of capital expenditure and dividend payments.",
+      "quote": "Cash and cash equivalents \u00a355,828 (2024: \u00a3665,121). The company invested \u00a3419k in capital expenditure... Dividends paid (\u00a3340,000).",
+      "numbers": [
+       {
+        "value": 55.8,
+        "unit": "GBP_k",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 665.1,
+        "unit": "GBP_k",
+        "period_end": "2024-12-31",
+        "calculated": false
+       },
+       {
+        "value": 419,
+        "unit": "GBP_k",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 340,
+        "unit": "GBP_k",
+        "period_end": "2025-12-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

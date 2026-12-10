@@ -1,0 +1,94 @@
+{
+ "09365028__ministral-3-14b__1.json": [
+  {
+   "id": "H1",
+   "caught": true,
+   "evidence": "cash balance declined significantly to **GBP 0.14m** (2024: **GBP 0.41m**)"
+  },
+  {
+   "id": "H2",
+   "caught": true,
+   "evidence": "Operating profit fell sharply by **35.4%** to **GBP 2.5m** (2024: **GBP 3.8m**)"
+  },
+  {
+   "id": "H3",
+   "caught": true,
+   "evidence": "Net current assets weakened to **GBP 0.18m** (2024: **GBP 0.95m**)"
+  }
+ ],
+ "09365028__ministral-3-14b__2.json": [
+  {
+   "id": "H1",
+   "caught": true,
+   "evidence": "Cash fell to **GBP 139k** (2024: **GBP 409k**), despite 'consistent' cash position claim."
+  },
+  {
+   "id": "H2",
+   "caught": true,
+   "evidence": "Operating profit fell **35%** to **GBP 2.5m** while turnover grew **3%** to **GBP 45.4m**."
+  },
+  {
+   "id": "H3",
+   "caught": true,
+   "evidence": "Net current assets fell sharply to **GBP 184k** (2024: **GBP 947k**)."
+  }
+ ],
+ "12459574__ministral-3-14b__1.json": [
+  {
+   "id": "M1",
+   "caught": true,
+   "evidence": "Net profit surged by 236% to GBP_3.9m, primarily due to the **sale of Cantech**"
+  },
+  {
+   "id": "M2",
+   "caught": true,
+   "evidence": "**Data Centre revenue expected to decline materially** in the next financial year"
+  }
+ ],
+ "12459574__ministral-3-14b__2.json": [
+  {
+   "id": "M1",
+   "caught": true,
+   "evidence": "profit jump... Cantech sale, generating additional income"
+  },
+  {
+   "id": "M2",
+   "caught": true,
+   "evidence": "material revenue risk from Data Centre sector... revenue decline next financial year"
+  }
+ ],
+ "NI049100__ministral-3-14b__1.json": [
+  {
+   "id": "D1",
+   "caught": true,
+   "evidence": "prior ten-month period to GBP 32.8 million, year-on-year growth not like-for-like"
+  },
+  {
+   "id": "D2",
+   "caught": true,
+   "evidence": "new facilities under approval from another lender, subject to final documentation, covenants"
+  },
+  {
+   "id": "D3",
+   "caught": true,
+   "evidence": "GBP 5.64 million owed by MH Farms Limited, related party, secured guarantee"
+  }
+ ],
+ "NI049100__ministral-3-14b__2.json": [
+  {
+   "id": "D1",
+   "caught": true,
+   "evidence": "prior ten-month period, turnover grew to GBP_32.8m from GBP_23.95m"
+  },
+  {
+   "id": "D2",
+   "caught": true,
+   "evidence": "credit approval for new facilities with another lender, subject to final documentation, which carry financial covenants"
+  },
+  {
+   "id": "D3",
+   "caught": true,
+   "evidence": "GBP_5.64m owed by MH Farms Limited, a related party, with recovery dependent on continued service arrangements"
+  }
+ ]
+}

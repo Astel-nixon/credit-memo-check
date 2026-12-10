@@ -1,0 +1,619 @@
+{
+ "model": "ministral-3:14b",
+ "crn": "09365028",
+ "usage": {
+  "prompt_tokens": 11677,
+  "completion_tokens": 5967,
+  "seconds": 316.9
+ },
+ "memo": {
+  "company": "HILLTOP FOOD GROUP LIMITED",
+  "sections": [
+   {
+    "heading": "Business Overview",
+    "sentences": [
+     {
+      "text": "Hilltop remains a leading independent supplier of honey in the UK, with its core activity focused on packaging and distribution of sweet spreads. **quote** The principal activity of the Company is honey production. **quote**",
+      "quote": "The principal activity of the Company is honey production.",
+      "numbers": [
+       {
+        "value": 0,
+        "unit": "count",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "The company has expanded its product range, including the launch of its own proprietary peanut butter brand in the UK market, diversifying away from third-party contract packing services. **quote** The Company\u2019s secondary site transitioned from providing contract packing services for third-party peanut butter brands to the launch of its own proprietary peanut butter brand in the UK market. **quote**",
+      "quote": "The Company\u2019s secondary site transitioned from providing contract packing services for third-party peanut butter brands to the launch of its own proprietary peanut butter brand in the UK market.",
+      "numbers": [
+       {
+        "value": 0,
+        "unit": "count",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Strategic investments in automation, production capacity, and rebranding have been prioritized to support future growth and enhance competitiveness. **quote** The Company made a significant investment in a comprehensive rebranding programme... and continued to expand its production and storage capacity through the leasing of an adjacent facility. **quote**",
+      "quote": "The Company made a significant investment in a comprehensive rebranding programme... and continued to expand its production and storage capacity through the leasing of an adjacent facility.",
+      "numbers": [
+       {
+        "value": 0,
+        "unit": "count",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Trading Performance",
+    "sentences": [
+     {
+      "text": "Turnover increased by **3.0%** to **GBP 45.4m** (2024: **GBP 44.1m**), reflecting steady growth in sales. **quote** The Company\u2019s turnover has increased by 3% to \u00a345.4m. **quote**",
+      "quote": "The Company\u2019s turnover has increased by 3% to \u00a345.4m.",
+      "numbers": [
+       {
+        "value": 45.4,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 44.1,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       },
+       {
+        "value": 3.0,
+        "unit": "pct",
+        "period_end": "2025-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 45.4,
+          "period_end": "2025-08-31"
+         },
+         {
+          "value": 44.1,
+          "period_end": "2024-08-31"
+         }
+        ],
+        "formula": "(a-b)/b"
+       }
+      ]
+     },
+     {
+      "text": "Gross profit declined by **4.0%** to **GBP 9.3m** (2024: **GBP 9.7m**), driven by higher packaging and import costs. **quote** Gross profit has decreased by 4% to \u00a39.3m. **quote**",
+      "quote": "Gross profit has decreased by 4% to \u00a39.3m.",
+      "numbers": [
+       {
+        "value": 9.3,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 9.7,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       },
+       {
+        "value": 4.0,
+        "unit": "pct",
+        "period_end": "2025-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 9.3,
+          "period_end": "2025-08-31"
+         },
+         {
+          "value": 9.7,
+          "period_end": "2024-08-31"
+         }
+        ],
+        "formula": "(a-b)/b"
+       }
+      ]
+     },
+     {
+      "text": "Operating profit fell sharply by **35.4%** to **GBP 2.5m** (2024: **GBP 3.8m**), impacted by rising administrative expenses and interest costs. **quote** Operating profit decreased by 35% to \u00a32.5m. **quote**",
+      "quote": "Operating profit decreased by 35% to \u00a32.5m.",
+      "numbers": [
+       {
+        "value": 2.5,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 3.8,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       },
+       {
+        "value": 35.4,
+        "unit": "pct",
+        "period_end": "2025-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 2.5,
+          "period_end": "2025-08-31"
+         },
+         {
+          "value": 3.8,
+          "period_end": "2024-08-31"
+         }
+        ],
+        "formula": "(a-b)/b"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Profitability",
+    "sentences": [
+     {
+      "text": "Profit before tax declined by **42.6%** to **GBP 1.97m** (2024: **GBP 3.43m**), reflecting higher interest costs and administrative expenses. **quote** Profit before tax amounted to \u00a31,968,251 (2024: \u00a33,430,426). **quote**",
+      "quote": "Profit before tax amounted to \u00a31,968,251 (2024: \u00a33,430,426).",
+      "numbers": [
+       {
+        "value": 1.97,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 3.43,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       },
+       {
+        "value": 42.6,
+        "unit": "pct",
+        "period_end": "2025-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 1.97,
+          "period_end": "2025-08-31"
+         },
+         {
+          "value": 3.43,
+          "period_end": "2024-08-31"
+         }
+        ],
+        "formula": "(a-b)/b"
+       }
+      ]
+     },
+     {
+      "text": "Profit for the year decreased by **44.2%** to **GBP 1.44m** (2024: **GBP 2.58m**), driven by lower operating profit and higher tax adjustments. **quote** Profit for the financial year amounted to \u00a31,437,856 (2024: \u00a32,576,076). **quote**",
+      "quote": "Profit for the financial year amounted to \u00a31,437,856 (2024: \u00a32,576,076).",
+      "numbers": [
+       {
+        "value": 1.44,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 2.58,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       },
+       {
+        "value": 44.2,
+        "unit": "pct",
+        "period_end": "2025-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 1.44,
+          "period_end": "2025-08-31"
+         },
+         {
+          "value": 2.58,
+          "period_end": "2024-08-31"
+         }
+        ],
+        "formula": "(a-b)/b"
+       }
+      ]
+     },
+     {
+      "text": "The company declared an increased dividend of **GBP 1.08m** (2024: **GBP 0.46m**), funded by retained earnings despite reduced profitability. **quote** Interim dividends of \u00a31,075,000 (2024: \u00a3459,620) were declared during the year. **quote**",
+      "quote": "Interim dividends of \u00a31,075,000 (2024: \u00a3459,620) were declared during the year.",
+      "numbers": [
+       {
+        "value": 1.08,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 0.46,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Balance Sheet and Liquidity",
+    "sentences": [
+     {
+      "text": "Net current assets weakened to **GBP 0.18m** (2024: **GBP 0.95m**), driven by a **GBP 1.09m** increase in creditors and a **GBP 0.59m** reduction in debtors. **quote** Net current assets amounted to \u00a3183,940 (2024: \u00a3947,320). **quote**",
+      "quote": "Net current assets amounted to \u00a3183,940 (2024: \u00a3947,320).",
+      "numbers": [
+       {
+        "value": 0.18,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 0.95,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       },
+       {
+        "value": 9.37,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 9.55,
+          "period_end": "2025-08-31"
+         },
+         {
+          "value": 9.49,
+          "period_end": "2024-08-31"
+         }
+        ],
+        "formula": "a"
+       },
+       {
+        "value": 1.09,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 9.37,
+          "period_end": "2025-08-31"
+         },
+         {
+          "value": 8.55,
+          "period_end": "2024-08-31"
+         }
+        ],
+        "formula": "a-b"
+       },
+       {
+        "value": 0.59,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 3.51,
+          "period_end": "2025-08-31"
+         },
+         {
+          "value": 4.18,
+          "period_end": "2024-08-31"
+         }
+        ],
+        "formula": "b-a"
+       }
+      ]
+     },
+     {
+      "text": "Stock levels rose by **20.5%** to **GBP 5.9m** (2024: **GBP 4.9m**), which is pledged as security for the revolving loan facility. **quote** Stocks amounted to \u00a35,902,058 (2024: \u00a34,897,787). **quote**",
+      "quote": "Stocks amounted to \u00a35,902,058 (2024: \u00a34,897,787).",
+      "numbers": [
+       {
+        "value": 5.9,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 4.9,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       },
+       {
+        "value": 20.5,
+        "unit": "pct",
+        "period_end": "2025-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 5.9,
+          "period_end": "2025-08-31"
+         },
+         {
+          "value": 4.9,
+          "period_end": "2024-08-31"
+         }
+        ],
+        "formula": "(a-b)/b"
+       }
+      ]
+     },
+     {
+      "text": "Cash balance declined significantly to **GBP 0.14m** (2024: **GBP 0.41m**), raising liquidity concerns. **quote** Cash at bank and in hand amounted to \u00a3139,451 (2024: \u00a3409,228). **quote**",
+      "quote": "Cash at bank and in hand amounted to \u00a3139,451 (2024: \u00a3409,228).",
+      "numbers": [
+       {
+        "value": 0.14,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 0.41,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Borrowings and Security",
+    "sentences": [
+     {
+      "text": "Total borrowings increased to **GBP 3.1m** (2024: **GBP 1.6m**), with a **GBP 1.7m** revolving loan secured over stock and trade receivables. **quote** Bank loans amounted to \u00a31,748,174 (2024: \u00a3411,234) under a revolving facility secured over stock/trade. **quote**",
+      "quote": "Bank loans amounted to \u00a31,748,174 (2024: \u00a3411,234) under a revolving facility secured over stock/trade.",
+      "numbers": [
+       {
+        "value": 3.1,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 1.75,
+          "period_end": "2025-08-31"
+         },
+         {
+          "value": 1.35,
+          "period_end": "2025-08-31"
+         }
+        ],
+        "formula": "a+b"
+       },
+       {
+        "value": 1.6,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 0.41,
+          "period_end": "2024-08-31"
+         },
+         {
+          "value": 1.2,
+          "period_end": "2024-08-31"
+         }
+        ],
+        "formula": "a+b"
+       },
+       {
+        "value": 1.75,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 1.35,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 0.41,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       },
+       {
+        "value": 1.2,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Interest costs rose by **40.8%** to **GBP 0.49m** (2024: **GBP 0.35m**), driven by increased borrowings and higher rates. **quote** Interest payable and similar expenses amounted to \u00a3493,488 (2024: \u00a3350,366). **quote**",
+      "quote": "Interest payable and similar expenses amounted to \u00a3493,488 (2024: \u00a3350,366).",
+      "numbers": [
+       {
+        "value": 0.49,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 0.35,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       },
+       {
+        "value": 40.8,
+        "unit": "pct",
+        "period_end": "2025-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 0.49,
+          "period_end": "2025-08-31"
+         },
+         {
+          "value": 0.35,
+          "period_end": "2024-08-31"
+         }
+        ],
+        "formula": "(a-b)/b"
+       }
+      ]
+     },
+     {
+      "text": "Security for borrowings includes fixed and floating charges over all assets, with stock and trade receivables specifically pledged for the revolving loan. **quote** Bank loans are secured by fixed and floating charges over the Company's assets. **quote**",
+      "quote": "Bank loans are secured by fixed and floating charges over the Company's assets.",
+      "numbers": [
+       {
+        "value": 0,
+        "unit": "count",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Key Risks",
+    "sentences": [
+     {
+      "text": "Inflation and rising shipping costs remain key risks, with the company actively monitoring and adapting strategies to mitigate these pressures. **quote** The principal risks during the year included the impact of inflation, increased shipping costs, higher interest rates, and the Company\u2019s ability to absorb these additional expenses. **quote**",
+      "quote": "The principal risks during the year included the impact of inflation, increased shipping costs, higher interest rates, and the Company\u2019s ability to absorb these additional expenses.",
+      "numbers": [
+       {
+        "value": 0,
+        "unit": "count",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Liquidity is a concern due to weak net current assets and declining cash balances, requiring close monitoring of working capital management. **quote** The Company\u2019s cash position has remained consistent with a cash balance of \u00a3139k at year end. **quote**",
+      "quote": "The Company\u2019s cash position has remained consistent with a cash balance of \u00a3139k at year end.",
+      "numbers": [
+       {
+        "value": 0.14,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Operational efficiency and productivity improvements are critical to offset rising costs and sustain profitability. **quote** The Company placed particular focus on improving productivity, increasing operational efficiency, optimising inventory management, and streamlining supply chain processes. **quote**",
+      "quote": "The Company placed particular focus on improving productivity, increasing operational efficiency, optimising inventory management, and streamlining supply chain processes.",
+      "numbers": [
+       {
+        "value": 0,
+        "unit": "count",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Points to Raise with Management",
+    "sentences": [
+     {
+      "text": "Clarify the strategy to improve operating profit margins, which have declined significantly despite turnover growth. **quote** Operating profit decreased by 35% to \u00a32.5m. **quote**",
+      "quote": "Operating profit decreased by 35% to \u00a32.5m.",
+      "numbers": [
+       {
+        "value": 2.5,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Review the liquidity position and assess the adequacy of existing facilities to support working capital needs, particularly given the decline in cash balances. **quote** Cash at bank and in hand amounted to \u00a3139,451 (2024: \u00a3409,228). **quote**",
+      "quote": "Cash at bank and in hand amounted to \u00a3139,451 (2024: \u00a3409,228).",
+      "numbers": [
+       {
+        "value": 0.14,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 0.41,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Discuss the impact of rising interest costs and the potential need for refinancing or restructuring existing borrowings. **quote** Interest payable and similar expenses amounted to \u00a3493,488 (2024: \u00a3350,366). **quote**",
+      "quote": "Interest payable and similar expenses amounted to \u00a3493,488 (2024: \u00a3350,366).",
+      "numbers": [
+       {
+        "value": 0.49,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 0.35,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Seek updates on the progress of the rebranding program and new product launches, particularly the proprietary peanut butter brand. **quote** The Company made a significant investment in a comprehensive rebranding programme... and launched its own proprietary peanut butter brand in the UK market. **quote**",
+      "quote": "The Company made a significant investment in a comprehensive rebranding programme... and launched its own proprietary peanut butter brand in the UK market.",
+      "numbers": [
+       {
+        "value": 0,
+        "unit": "count",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Request a detailed forecast of cash flows and working capital requirements for the next 12 months to assess sustainability. **quote** The Company\u2019s forecasts and projections show that the Company should be able to operate within the level of its current facilities. **quote**",
+      "quote": "The Company\u2019s forecasts and projections show that the Company should be able to operate within the level of its current facilities.",
+      "numbers": [
+       {
+        "value": 0,
+        "unit": "count",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

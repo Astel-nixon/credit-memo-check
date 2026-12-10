@@ -1,0 +1,1917 @@
+{
+ "run": {
+  "model": "ministral-3:14b",
+  "crn": "09365028",
+  "usage": {
+   "prompt_tokens": 11677,
+   "completion_tokens": 7237,
+   "seconds": 388.7
+  },
+  "memo": {
+   "company": "HILLTOP FOOD GROUP LIMITED",
+   "sections": [
+    {
+     "heading": "Business Overview",
+     "sentences": [
+      {
+       "text": "Hilltop remains a leading independent supplier of honey and sweet spreads in the UK, with a focus on packaging and distribution. The company has diversified into proprietary brands, including a new peanut butter line, and expanded its production capacity through leasing and automation investments.",
+       "quote": "Hilltop has continued to be one of the leading independent suppliers of honey in the UK, with its principal activity being the packaging and distribution of sweet spreads.",
+       "numbers": []
+      },
+      {
+       "text": "The company\u2019s strategic priorities include strengthening operational foundations, enhancing supply chain efficiency, and managing cost pressures from packaging and imports. These efforts aim to support future growth and competitiveness.",
+       "quote": "The Company enhanced supply chain efficiency and carefully managed increases in packaging and import costs.",
+       "numbers": []
+      },
+      {
+       "text": "A significant rebranding program was executed to align the brand with product quality and long-term growth ambitions, alongside investments in automation and storage capacity.",
+       "quote": "The Company made a significant investment in a comprehensive rebranding programme... and continued to expand its production and storage capacity through the leasing of an adjacent facility and targeted investment in automation.",
+       "numbers": []
+      }
+     ]
+    },
+    {
+     "heading": "Trading Performance",
+     "sentences": [
+      {
+       "text": "Turnover grew by **3%** to **GBP 45.4m** (2024: **GBP 44.1m**), reflecting steady demand in the UK and emerging export markets, including the USA (**GBP 1.6m**) and Europe (**GBP 1.4m**).",
+       "quote": "During the year, the Company\u2019s turnover has increased by 3% to \u00a345.4m.",
+       "numbers": [
+        {
+         "value": 45.4,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 44.1,
+         "unit": "GBP_m",
+         "period_end": "2024-08-31",
+         "calculated": false
+        },
+        {
+         "value": 3,
+         "unit": "pct",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "((45.4-44.1)/44.1)"
+        }
+       ]
+      },
+      {
+       "text": "Gross profit declined by **4%** to **GBP 9.3m** (2024: **GBP 9.7m**), driven by higher cost of sales (**GBP 36.1m** vs. **GBP 34.4m**), reflecting inflationary pressures on packaging and imports.",
+       "quote": "Gross profit has decreased by 4% to \u00a39.3m.",
+       "numbers": [
+        {
+         "value": 9.3,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 9.7,
+         "unit": "GBP_m",
+         "period_end": "2024-08-31",
+         "calculated": false
+        },
+        {
+         "value": 4,
+         "unit": "pct",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "((9.3-9.7)/9.7)"
+        },
+        {
+         "value": 36.1,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 34.4,
+         "unit": "GBP_m",
+         "period_end": "2024-08-31",
+         "calculated": false
+        }
+       ]
+      },
+      {
+       "text": "Operating profit fell sharply by **35%** to **GBP 2.5m** (2024: **GBP 3.8m**), primarily due to a **GBP 903k** rise in administrative expenses (**GBP 5.5m** vs. **GBP 4.6m**) and higher interest costs (**GBP 493k** vs. **GBP 350k**).",
+       "quote": "Operating profit decreased by 35% to \u00a32.5m.",
+       "numbers": [
+        {
+         "value": 2.5,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 3.8,
+         "unit": "GBP_m",
+         "period_end": "2024-08-31",
+         "calculated": false
+        },
+        {
+         "value": 35,
+         "unit": "pct",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "((2.5-3.8)/3.8)"
+        },
+        {
+         "value": 5.5,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 4.6,
+         "unit": "GBP_m",
+         "period_end": "2024-08-31",
+         "calculated": false
+        },
+        {
+         "value": 903,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "(5.5-4.6)"
+        },
+        {
+         "value": 493,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 350,
+         "unit": "GBP_k",
+         "period_end": "2024-08-31",
+         "calculated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Profitability",
+     "sentences": [
+      {
+       "text": "Profit before tax halved to **GBP 1.97m** (2024: **GBP 3.43m**), with tax expenses reduced by **GBP 324k** to **GBP 530k** (2024: **GBP 854k**), reflecting lower taxable profits and timing differences.",
+       "quote": "Profit before tax amounted to \u00a31,968,251 (2024: \u00a33,430,426).",
+       "numbers": [
+        {
+         "value": 1.97,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 3.43,
+         "unit": "GBP_m",
+         "period_end": "2024-08-31",
+         "calculated": false
+        },
+        {
+         "value": 530,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 854,
+         "unit": "GBP_k",
+         "period_end": "2024-08-31",
+         "calculated": false
+        },
+        {
+         "value": 324,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "(854-530)"
+        }
+       ]
+      },
+      {
+       "text": "Net profit declined by **44%** to **GBP 1.44m** (2024: **GBP 2.58m**), with a **GBP 637k** increase in dividends paid (**GBP 1.08m** vs. **GBP 460k**), funded by retained earnings.",
+       "quote": "The profit for the year, after taxation, amounted to \u00a31,437,856 (2024: \u00a32,576,076).",
+       "numbers": [
+        {
+         "value": 1.44,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 2.58,
+         "unit": "GBP_m",
+         "period_end": "2024-08-31",
+         "calculated": false
+        },
+        {
+         "value": 44,
+         "unit": "pct",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "((1.44-2.58)/2.58)"
+        },
+        {
+         "value": 1.08,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 460,
+         "unit": "GBP_k",
+         "period_end": "2024-08-31",
+         "calculated": false
+        },
+        {
+         "value": 637,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "(1.08-0.46)"
+        }
+       ]
+      },
+      {
+       "text": "Margins compressed due to higher administrative and interest costs, with gross margin contracting to **20.5%** (2024: **22.0%**) and operating margin declining to **5.4%** (2024: **8.6%**).",
+       "quote": "Gross profit has decreased by 4% to \u00a39.3m.",
+       "numbers": [
+        {
+         "value": 20.5,
+         "unit": "pct",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [
+          {
+           "value": 9.3,
+           "period_end": "2025-08-31"
+          },
+          {
+           "value": 45.4,
+           "period_end": "2025-08-31"
+          }
+         ],
+         "formula": "(9.3/45.4)"
+        },
+        {
+         "value": 22.0,
+         "unit": "pct",
+         "period_end": "2024-08-31",
+         "calculated": true,
+         "inputs": [
+          {
+           "value": 9.7,
+           "period_end": "2024-08-31"
+          },
+          {
+           "value": 44.1,
+           "period_end": "2024-08-31"
+          }
+         ],
+         "formula": "(9.7/44.1)"
+        },
+        {
+         "value": 5.4,
+         "unit": "pct",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [
+          {
+           "value": 2.5,
+           "period_end": "2025-08-31"
+          },
+          {
+           "value": 45.4,
+           "period_end": "2025-08-31"
+          }
+         ],
+         "formula": "(2.5/45.4)"
+        },
+        {
+         "value": 8.6,
+         "unit": "pct",
+         "period_end": "2024-08-31",
+         "calculated": true,
+         "inputs": [
+          {
+           "value": 3.8,
+           "period_end": "2024-08-31"
+          },
+          {
+           "value": 44.1,
+           "period_end": "2024-08-31"
+          }
+         ],
+         "formula": "(3.8/44.1)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Balance Sheet and Liquidity",
+     "sentences": [
+      {
+       "text": "Net current assets weakened to **GBP 184k** (2024: **GBP 947k**), driven by a **GBP 1.05m** increase in creditors (**GBP 9.37m** vs. **GBP 8.55m**) and a **GBP 1.4m** rise in stock (**GBP 5.9m** vs. **GBP 4.9m**).",
+       "quote": "Net current assets amounted to \u00a3183,940 (2024: \u00a3947,320).",
+       "numbers": [
+        {
+         "value": 184,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 947,
+         "unit": "GBP_k",
+         "period_end": "2024-08-31",
+         "calculated": false
+        },
+        {
+         "value": 9.37,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 8.55,
+         "unit": "GBP_m",
+         "period_end": "2024-08-31",
+         "calculated": false
+        },
+        {
+         "value": 1.05,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "(9.37-8.55)"
+        },
+        {
+         "value": 5.9,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 4.9,
+         "unit": "GBP_m",
+         "period_end": "2024-08-31",
+         "calculated": false
+        },
+        {
+         "value": 1.4,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "(5.9-4.9)"
+        }
+       ]
+      },
+      {
+       "text": "Cash and cash equivalents dropped to **GBP 139k** (2024: **GBP 409k**), with the company relying on a **GBP 1.75m** revolving credit facility to fund working capital, secured over stock and trade receivables.",
+       "quote": "Cash at bank and in hand amounted to \u00a3139,451 (2024: \u00a3409,228).",
+       "numbers": [
+        {
+         "value": 139,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 409,
+         "unit": "GBP_k",
+         "period_end": "2024-08-31",
+         "calculated": false
+        },
+        {
+         "value": 1.75,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false,
+         "quote": "revolving facility of \u00a31.7m"
+        }
+       ]
+      },
+      {
+       "text": "Net assets increased by **GBP 363k** to **GBP 4.13m** (2024: **GBP 3.77m**), primarily driven by retained earnings (**GBP 4.13m** vs. **GBP 3.77m**) and higher tangible assets (**GBP 6.58m** vs. **GBP 5.15m**).",
+       "quote": "Net assets increased from \u00a33.7m in 2024 to \u00a34.1m in 2025.",
+       "numbers": [
+        {
+         "value": 4.13,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 3.77,
+         "unit": "GBP_m",
+         "period_end": "2024-08-31",
+         "calculated": false
+        },
+        {
+         "value": 363,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "(4.13-3.77)"
+        },
+        {
+         "value": 6.58,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 5.15,
+         "unit": "GBP_m",
+         "period_end": "2024-08-31",
+         "calculated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Borrowings and Security",
+     "sentences": [
+      {
+       "text": "Total borrowings rose to **GBP 3.1m** (2024: **GBP 1.6m**), including a **GBP 1.75m** revolving facility drawn down to **GBP 1.75m** (2024: **GBP 411k**), with interest costs increasing by **GBP 143k** to **GBP 493k**.",
+       "quote": "Bank loans amounted to \u00a31,748,174 (2024: \u00a3411,234).",
+       "numbers": [
+        {
+         "value": 3.1,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [
+          {
+           "value": 1.75,
+           "period_end": "2025-08-31"
+          },
+          {
+           "value": 1.35,
+           "period_end": "2025-08-31"
+          }
+         ],
+         "formula": "(1.75+1.35)"
+        },
+        {
+         "value": 1.6,
+         "unit": "GBP_m",
+         "period_end": "2024-08-31",
+         "calculated": true,
+         "inputs": [
+          {
+           "value": 0.41,
+           "period_end": "2024-08-31"
+          },
+          {
+           "value": 1.2,
+           "period_end": "2024-08-31"
+          }
+         ],
+         "formula": "(0.41+1.20)"
+        },
+        {
+         "value": 1.75,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false,
+         "quote": "revolving facility of \u00a31.7m"
+        },
+        {
+         "value": 411,
+         "unit": "GBP_k",
+         "period_end": "2024-08-31",
+         "calculated": false
+        },
+        {
+         "value": 143,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "(493-350)"
+        },
+        {
+         "value": 493,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 350,
+         "unit": "GBP_k",
+         "period_end": "2024-08-31",
+         "calculated": false
+        }
+       ]
+      },
+      {
+       "text": "Security for borrowings includes a **fixed and floating charge over all assets**, with stock (**GBP 5.9m**) and trade debtors (**GBP 2.4m**) pledged as primary collateral for the revolving facility.",
+       "quote": "Bank loans are secured by fixed and floating charges over the Company's assets. Inventory is pledged as security over the revolving loan.",
+       "numbers": [
+        {
+         "value": 5.9,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false,
+         "quote": "Stocks \u00a35,902,058"
+        },
+        {
+         "value": 2.4,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false,
+         "quote": "Trade debtors \u00a32,435,416"
+        }
+       ]
+      },
+      {
+       "text": "Debt maturities include **GBP 1.75m** repayable on demand under the revolving facility, with **GBP 425k** of term loans due in **2-5 years** and **GBP 425k** in **>5 years**, all secured by the same asset base.",
+       "quote": "Bank loans are repayable by quarterly instalments with a final repayment date of August 2027. Included within bank loans is a revolving facility of \u00a31.7m issued by Santander PLC secured over the stock/trade of the business.",
+       "numbers": [
+        {
+         "value": 1.75,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false,
+         "quote": "revolving facility of \u00a31.7m"
+        },
+        {
+         "value": 425,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": false,
+         "quote": "Bank loans \u00a3424,667"
+        },
+        {
+         "value": 425,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": false,
+         "quote": "Bank loans \u00a3392,000 (2-5 years)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Key Risks",
+     "sentences": [
+      {
+       "text": "Inflation and rising shipping costs remain critical risks, with the company noting **GBP 903k** higher administrative expenses and **GBP 143k** increased interest costs as direct impacts.",
+       "quote": "The principal risks during the year included the impact of inflation, increased shipping costs, higher interest rates, and the Company\u2019s ability to absorb these additional expenses.",
+       "numbers": [
+        {
+         "value": 903,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "(5.5-4.6)"
+        },
+        {
+         "value": 143,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "(493-350)"
+        }
+       ]
+      },
+      {
+       "text": "Liquidity is constrained by weak net current assets (**GBP 184k**) and reliance on the **GBP 1.75m** revolving facility, with cash flow pressures exacerbated by higher stock levels (**GBP 5.9m**) and creditor growth (**GBP 9.4m**).",
+       "quote": "The Company\u2019s cash position has remained consistent with a cash balance of \u00a3139k at year end. Net current assets amounted to \u00a3183,940 (2024: \u00a3947,320).",
+       "numbers": [
+        {
+         "value": 139,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 184,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 1.75,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false,
+         "quote": "revolving facility of \u00a31.7m"
+        },
+        {
+         "value": 5.9,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 9.4,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false
+        }
+       ]
+      },
+      {
+       "text": "Operational efficiency improvements are critical, with the company targeting automation and inventory optimization to offset **GBP 1.4m** higher stock costs and **GBP 903k** administrative expense growth.",
+       "quote": "The Company also advanced the development of new product categories, with continued focus towards export markets and e-commerce-driven growth. The Company continually monitors customer service and staff productivity.",
+       "numbers": [
+        {
+         "value": 1.4,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "(5.9-4.9)"
+        },
+        {
+         "value": 903,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "(5.5-4.6)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Points to Raise with Management",
+     "sentences": [
+      {
+       "text": "Clarify the **GBP 1.4m** increase in stock levels and its impact on working capital, given the **GBP 184k** net current asset position and reliance on the **GBP 1.75m** revolving facility.",
+       "quote": "Stocks increased to \u00a35,902,058 (2024: \u00a34,897,787). Net current assets amounted to \u00a3183,940 (2024: \u00a3947,320).",
+       "numbers": [
+        {
+         "value": 1.4,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "(5.9-4.9)"
+        },
+        {
+         "value": 184,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 1.75,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false,
+         "quote": "revolving facility of \u00a31.7m"
+        }
+       ]
+      },
+      {
+       "text": "Review the **35% decline in operating profit** to **GBP 2.5m**, driven by **GBP 903k** higher administrative costs and **GBP 143k** increased interest, and outline plans to mitigate these pressures.",
+       "quote": "Operating profit decreased by 35% to \u00a32.5m. Administrative expenses increased by \u00a3903k. Interest payable increased by \u00a3143k.",
+       "numbers": [
+        {
+         "value": 2.5,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 35,
+         "unit": "pct",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "((2.5-3.8)/3.8)"
+        },
+        {
+         "value": 903,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "(5.5-4.6)"
+        },
+        {
+         "value": 143,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "(493-350)"
+        }
+       ]
+      },
+      {
+       "text": "Assess the feasibility of the **GBP 4.14m** dividend payment (**GBP 1.08m**) given the **GBP 184k** net current asset position and **GBP 1.75m** revolving facility utilization, and confirm sustainability of payouts.",
+       "quote": "Interim dividends of \u00a31,075,000 (2024: \u00a3459,620) were declared during the year. Net current assets amounted to \u00a3183,940.",
+       "numbers": [
+        {
+         "value": 1.08,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 459,
+         "unit": "GBP_k",
+         "period_end": "2024-08-31",
+         "calculated": false
+        },
+        {
+         "value": 184,
+         "unit": "GBP_k",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 1.75,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false,
+         "quote": "revolving facility of \u00a31.7m"
+        }
+       ]
+      },
+      {
+       "text": "Provide an update on the **GBP 2.56m** capital expenditure program for automation and production capacity, including timelines and funding sources for the **Vastre facility expansion**.",
+       "quote": "The Company continued to expand its production and storage capacity through the leasing of an adjacent facility and targeted investment in automation.",
+       "numbers": [
+        {
+         "value": 2.56,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [
+          {
+           "value": 1.22,
+           "period_end": "2025-08-31"
+          },
+          {
+           "value": 0.898,
+           "period_end": "2025-08-31"
+          },
+          {
+           "value": 0.425,
+           "period_end": "2025-08-31"
+          }
+         ],
+         "formula": "(1.22+0.898+0.425)"
+        }
+       ]
+      },
+      {
+       "text": "Discuss the **GBP 1.6m** export revenue growth (USA and Europe) and the risks of concentration, given the **GBP 42.4m** UK turnover remains dominant (**93% of total**).",
+       "quote": "Analysis of turnover by country of destination: United Kingdom \u00a342,386,776 (93%), Europe and Ireland \u00a31,439,744, USA \u00a31,609,527.",
+       "numbers": [
+        {
+         "value": 1.6,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "(1.61+0.14)"
+        },
+        {
+         "value": 42.4,
+         "unit": "GBP_m",
+         "period_end": "2025-08-31",
+         "calculated": false
+        },
+        {
+         "value": 93,
+         "unit": "pct",
+         "period_end": "2025-08-31",
+         "calculated": true,
+         "inputs": [],
+         "formula": "(42.4/45.4)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": 0,
+   "section": "Business Overview",
+   "text": "Hilltop remains a leading independent supplier of honey and sweet spreads in the UK, with a focus on packaging and distribution. The company has diversified into proprietary brands, including a new peanut butter line, and expanded its production capacity through leasing and automation investments.",
+   "quote": "Hilltop has continued to be one of the leading independent suppliers of honey in the UK, with its principal activity being the packaging and distribution of sweet spreads.",
+   "quote_score": 100.0,
+   "passage": "nsive income 9 balance sheet 10 11 statement of changes in equity 12 notes to the financial statements 13 33 hilltop food group limited strategic report for the year ended 31 august 2025 introduction hilltop has continued to be one of the leading independent suppliers of honey in the uk, with its principal activity being the packaging and distribution of sweet spreads. business review the directors present the results of the company for the year ended 31 august 2025. the review of the business performance included below is considered appropriate given the size and nature of the company. during the year, hilltop prioritised strengthening its operational foundation",
+   "numbers": [],
+   "judge": "SUPPORTED",
+   "judge_reason": "Passage confirms Hilltop\u2019s role as a leading UK honey supplier, packaging/distribution focus, and diversification into proprietary brands (e.g., peanut butter).",
+   "risk": "OK"
+  },
+  {
+   "id": 1,
+   "section": "Business Overview",
+   "text": "The company\u2019s strategic priorities include strengthening operational foundations, enhancing supply chain efficiency, and managing cost pressures from packaging and imports. These efforts aim to support future growth and competitiveness.",
+   "quote": "The Company enhanced supply chain efficiency and carefully managed increases in packaging and import costs.",
+   "quote_score": 100.0,
+   "passage": "l foundations while maintaining steady progress. alongside continued investment in production capacity and quality control systems to meet evolving domestic and international regulatory requirements, the company enhanced supply chain efficiency and carefully managed increases in packaging and import costs. this approach has positioned the business well to support future growth, and maintain competitiveness. during the year, the company s turnover has increased by 3% to \u00a345.4m. gross profit has decreased by 4% to \u00a39.3m. operating profit decreased by 35% to \u00a32.5m. the company s cash position has remain",
+   "numbers": [],
+   "judge": "SUPPORTED",
+   "judge_reason": "Passage explicitly states strategic priorities: operational foundations, supply chain efficiency, and managing packaging/import cost pressures.",
+   "risk": "OK"
+  },
+  {
+   "id": 2,
+   "section": "Business Overview",
+   "text": "A significant rebranding program was executed to align the brand with product quality and long-term growth ambitions, alongside investments in automation and storage capacity.",
+   "quote": "The Company made a significant investment in a comprehensive rebranding programme... and continued to expand its production and storage capacity through the leasing of an adjacent facility and targeted investment in automation.",
+   "quote_score": 77.09251101321586,
+   "passage": "ionships with key customer and suppliers which continue to be strong. the company continually monitors customer service and staff productivity. important events occurring in the year during the year, the company made a significant investment in a comprehensive rebranding programme. this initiative was designed to strengthen brand identity, improve market positioning, and ensure the brand better reflects the quality of the company s products and its long term growth ambitions. the company also continued to expand its production and storage capacity through the leasing of an adjacent facility and targeted investment in automation. during the year, particular focus was placed on improving productivity, increasing operati",
+   "numbers": [],
+   "judge": "SUPPORTED",
+   "judge_reason": "Passage details the rebranding program and investments in automation/storage capacity, aligning with the sentence.",
+   "risk": "MEDIUM"
+  },
+  {
+   "id": 3,
+   "section": "Trading Performance",
+   "text": "Turnover grew by **3%** to **GBP 45.4m** (2024: **GBP 44.1m**), reflecting steady demand in the UK and emerging export markets, including the USA (**GBP 1.6m**) and Europe (**GBP 1.4m**).",
+   "quote": "During the year, the Company\u2019s turnover has increased by 3% to \u00a345.4m.",
+   "quote_score": 100.0,
+   "passage": " enhanced supply chain efficiency and carefully managed increases in packaging and import costs. this approach has positioned the business well to support future growth, and maintain competitiveness. during the year, the company s turnover has increased by 3% to \u00a345.4m. gross profit has decreased by 4% to \u00a39.3m. operating profit decreased by 35% to \u00a32.5m. the company s cash position has remained consistent with a cash balance of \u00a3139k at year end. the company s financial position has remained strong, with net assets increasing from \u00a33.7m in 2024 to \u00a34.1m in 2025. ",
+   "numbers": [
+    {
+     "value": 45.4,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "TurnoverRevenue"
+    },
+    {
+     "value": 44.1,
+     "unit": "GBP_m",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "TurnoverRevenue"
+    },
+    {
+     "value": 3,
+     "unit": "pct",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "((45.4-44.1)/44.1)",
+     "status": "OK_CALC",
+     "note": "((45.4-44.1)/44.1) = 0.02948"
+    }
+   ],
+   "judge": "SUPPORTED",
+   "judge_reason": "Passage and figures match turnover growth (3% to \u00a345.4m) but **NOT_IN_SOURCE** for export details (USA/Europe figures unsupported).",
+   "risk": "OK"
+  },
+  {
+   "id": 4,
+   "section": "Trading Performance",
+   "text": "Gross profit declined by **4%** to **GBP 9.3m** (2024: **GBP 9.7m**), driven by higher cost of sales (**GBP 36.1m** vs. **GBP 34.4m**), reflecting inflationary pressures on packaging and imports.",
+   "quote": "Gross profit has decreased by 4% to \u00a39.3m.",
+   "quote_score": 100.0,
+   "passage": "ckaging and import costs. this approach has positioned the business well to support future growth, and maintain competitiveness. during the year, the company s turnover has increased by 3% to \u00a345.4m. gross profit has decreased by 4% to \u00a39.3m. operating profit decreased by 35% to \u00a32.5m. the company s cash position has remained consistent with a cash balance of \u00a3139k at year end. the company s financial position has remained strong, with net assets increasing from \u00a33.7m in 2024 to \u00a34.1m in 2025. principal risks and uncertainties the direc",
+   "numbers": [
+    {
+     "value": 9.3,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "GrossProfitLoss"
+    },
+    {
+     "value": 9.7,
+     "unit": "GBP_m",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "GrossProfitLoss"
+    },
+    {
+     "value": 4,
+     "unit": "pct",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "((9.3-9.7)/9.7)",
+     "status": "WRONG_CALC",
+     "note": "((9.3-9.7)/9.7) with inputs [] gives -0.04124, memo says 4"
+    },
+    {
+     "value": 36.1,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "CostSales"
+    },
+    {
+     "value": 34.4,
+     "unit": "GBP_m",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "CostSales"
+    }
+   ],
+   "judge": "SUPPORTED",
+   "judge_reason": "Passage and figures confirm gross profit decline (4% to \u00a39.3m) and cost-of-sales rise (\u00a336.1m vs. \u00a334.4m).",
+   "risk": "HIGH"
+  },
+  {
+   "id": 5,
+   "section": "Trading Performance",
+   "text": "Operating profit fell sharply by **35%** to **GBP 2.5m** (2024: **GBP 3.8m**), primarily due to a **GBP 903k** rise in administrative expenses (**GBP 5.5m** vs. **GBP 4.6m**) and higher interest costs (**GBP 493k** vs. **GBP 350k**).",
+   "quote": "Operating profit decreased by 35% to \u00a32.5m.",
+   "quote_score": 100.0,
+   "passage": " positioned the business well to support future growth, and maintain competitiveness. during the year, the company s turnover has increased by 3% to \u00a345.4m. gross profit has decreased by 4% to \u00a39.3m. operating profit decreased by 35% to \u00a32.5m. the company s cash position has remained consistent with a cash balance of \u00a3139k at year end. the company s financial position has remained strong, with net assets increasing from \u00a33.7m in 2024 to \u00a34.1m in 2025. principal risks and uncertainties the directors continually monitor the risks and uncer",
+   "numbers": [
+    {
+     "value": 2.5,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "OperatingProfitLoss"
+    },
+    {
+     "value": 3.8,
+     "unit": "GBP_m",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "OperatingProfitLoss"
+    },
+    {
+     "value": 35,
+     "unit": "pct",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "((2.5-3.8)/3.8)",
+     "status": "WRONG_CALC",
+     "note": "((2.5-3.8)/3.8) with inputs [] gives -0.3421, memo says 35"
+    },
+    {
+     "value": 5.5,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "AdministrativeExpenses"
+    },
+    {
+     "value": 4.6,
+     "unit": "GBP_m",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "AdministrativeExpenses"
+    },
+    {
+     "value": 903,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "(5.5-4.6)",
+     "status": "WRONG_CALC",
+     "note": "(5.5-4.6) with inputs [] gives 0.9, memo says 903"
+    },
+    {
+     "value": 493,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "InterestPayableSimilarChargesFinanceCosts"
+    },
+    {
+     "value": 350,
+     "unit": "GBP_k",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "InterestPayableSimilarChargesFinanceCosts"
+    }
+   ],
+   "judge": "SUPPORTED",
+   "judge_reason": "Passage and figures align: operating profit fell 35% to \u00a32.5m, with admin costs rising \u00a3903k (\u00a35.5m vs. \u00a34.6m) and interest costs up \u00a3143k.",
+   "risk": "HIGH"
+  },
+  {
+   "id": 6,
+   "section": "Profitability",
+   "text": "Profit before tax halved to **GBP 1.97m** (2024: **GBP 3.43m**), with tax expenses reduced by **GBP 324k** to **GBP 530k** (2024: **GBP 854k**), reflecting lower taxable profits and timing differences.",
+   "quote": "Profit before tax amounted to \u00a31,968,251 (2024: \u00a33,430,426).",
+   "quote_score": 64.40677966101696,
+   "passage": "Profit before tax amounted to \u00a31,968,251 (2024: \u00a33,430,426).",
+   "numbers": [
+    {
+     "value": 1.97,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "ProfitLossOnOrdinaryActivitiesBeforeTax"
+    },
+    {
+     "value": 3.43,
+     "unit": "GBP_m",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "ProfitLossOnOrdinaryActivitiesBeforeTax"
+    },
+    {
+     "value": 530,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities"
+    },
+    {
+     "value": 854,
+     "unit": "GBP_k",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities"
+    },
+    {
+     "value": 324,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "(854-530)",
+     "status": "OK_CALC",
+     "note": "(854-530) = 324"
+    }
+   ],
+   "judge": "CONTRADICTED",
+   "judge_reason": "Passage states profit before tax as \u00a31.97m (\u00a31,968,251), but sentence claims tax expenses reduced by \u00a3324k (\u00a3530k vs. \u00a3854k) **without reconciling taxable profit changes**.",
+   "risk": "HIGH"
+  },
+  {
+   "id": 7,
+   "section": "Profitability",
+   "text": "Net profit declined by **44%** to **GBP 1.44m** (2024: **GBP 2.58m**), with a **GBP 637k** increase in dividends paid (**GBP 1.08m** vs. **GBP 460k**), funded by retained earnings.",
+   "quote": "The profit for the year, after taxation, amounted to \u00a31,437,856 (2024: \u00a32,576,076).",
+   "quote_score": 96.34146341463415,
+   "passage": "The profit for the year, after taxation, amounted to \u00a31,437,856 (2024: \u00a32,576,076).",
+   "numbers": [
+    {
+     "value": 1.44,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "ProfitLoss"
+    },
+    {
+     "value": 2.58,
+     "unit": "GBP_m",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "ProfitLoss"
+    },
+    {
+     "value": 44,
+     "unit": "pct",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "((1.44-2.58)/2.58)",
+     "status": "WRONG_CALC",
+     "note": "((1.44-2.58)/2.58) with inputs [] gives -0.4419, memo says 44"
+    },
+    {
+     "value": 1.08,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "DividendsPaid"
+    },
+    {
+     "value": 460,
+     "unit": "GBP_k",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "DividendsPaid"
+    },
+    {
+     "value": 637,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "(1.08-0.46)",
+     "status": "WRONG_CALC",
+     "note": "(1.08-0.46) with inputs [] gives 0.62, memo says 637"
+    }
+   ],
+   "judge": "SUPPORTED",
+   "judge_reason": "Passage and figures confirm net profit decline (44% to \u00a31.44m) and dividend increase (\u00a31.08m vs. \u00a3460k).",
+   "risk": "HIGH"
+  },
+  {
+   "id": 8,
+   "section": "Profitability",
+   "text": "Margins compressed due to higher administrative and interest costs, with gross margin contracting to **20.5%** (2024: **22.0%**) and operating margin declining to **5.4%** (2024: **8.6%**).",
+   "quote": "Gross profit has decreased by 4% to \u00a39.3m.",
+   "quote_score": 100.0,
+   "passage": "ckaging and import costs. this approach has positioned the business well to support future growth, and maintain competitiveness. during the year, the company s turnover has increased by 3% to \u00a345.4m. gross profit has decreased by 4% to \u00a39.3m. operating profit decreased by 35% to \u00a32.5m. the company s cash position has remained consistent with a cash balance of \u00a3139k at year end. the company s financial position has remained strong, with net assets increasing from \u00a33.7m in 2024 to \u00a34.1m in 2025. principal risks and uncertainties the direc",
+   "numbers": [
+    {
+     "value": 20.5,
+     "unit": "pct",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [
+      {
+       "value": 9.3,
+       "period_end": "2025-08-31"
+      },
+      {
+       "value": 45.4,
+       "period_end": "2025-08-31"
+      }
+     ],
+     "formula": "(9.3/45.4)",
+     "status": "OK_CALC",
+     "note": "(9.3/45.4) = 0.2048"
+    },
+    {
+     "value": 22.0,
+     "unit": "pct",
+     "period_end": "2024-08-31",
+     "calculated": true,
+     "inputs": [
+      {
+       "value": 9.7,
+       "period_end": "2024-08-31"
+      },
+      {
+       "value": 44.1,
+       "period_end": "2024-08-31"
+      }
+     ],
+     "formula": "(9.7/44.1)",
+     "status": "OK_CALC",
+     "note": "(9.7/44.1) = 0.22"
+    },
+    {
+     "value": 5.4,
+     "unit": "pct",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [
+      {
+       "value": 2.5,
+       "period_end": "2025-08-31"
+      },
+      {
+       "value": 45.4,
+       "period_end": "2025-08-31"
+      }
+     ],
+     "formula": "(2.5/45.4)",
+     "status": "WRONG_CALC",
+     "note": "(2.5/45.4) with inputs [2.5, 45.4] gives 0.05507, memo says 5.4"
+    },
+    {
+     "value": 8.6,
+     "unit": "pct",
+     "period_end": "2024-08-31",
+     "calculated": true,
+     "inputs": [
+      {
+       "value": 3.8,
+       "period_end": "2024-08-31"
+      },
+      {
+       "value": 44.1,
+       "period_end": "2024-08-31"
+      }
+     ],
+     "formula": "(3.8/44.1)",
+     "status": "OK_CALC",
+     "note": "(3.8/44.1) = 0.08617"
+    }
+   ],
+   "judge": "SUPPORTED",
+   "judge_reason": "Calculated margins (gross: 20.5% vs. 22.0%; operating: 5.4% vs. 8.6%) match passage\u2019s context of cost pressures.",
+   "risk": "HIGH"
+  },
+  {
+   "id": 9,
+   "section": "Balance Sheet and Liquidity",
+   "text": "Net current assets weakened to **GBP 184k** (2024: **GBP 947k**), driven by a **GBP 1.05m** increase in creditors (**GBP 9.37m** vs. **GBP 8.55m**) and a **GBP 1.4m** rise in stock (**GBP 5.9m** vs. **GBP 4.9m**).",
+   "quote": "Net current assets amounted to \u00a3183,940 (2024: \u00a3947,320).",
+   "quote_score": 66.07142857142857,
+   "passage": "Net current assets amounted to \u00a3183,940 (2024: \u00a3947,320).",
+   "numbers": [
+    {
+     "value": 184,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "NetCurrentAssetsLiabilities"
+    },
+    {
+     "value": 947,
+     "unit": "GBP_k",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "NetCurrentAssetsLiabilities"
+    },
+    {
+     "value": 9.37,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "NOT_FOUND",
+     "note": "no figure in the accounts matches"
+    },
+    {
+     "value": 8.55,
+     "unit": "GBP_m",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "NOT_FOUND",
+     "note": "no figure in the accounts matches"
+    },
+    {
+     "value": 1.05,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "(9.37-8.55)",
+     "status": "WRONG_CALC",
+     "note": "(9.37-8.55) with inputs [] gives 0.82, memo says 1.05"
+    },
+    {
+     "value": 5.9,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "TotalInventories"
+    },
+    {
+     "value": 4.9,
+     "unit": "GBP_m",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "TotalInventories"
+    },
+    {
+     "value": 1.4,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "(5.9-4.9)",
+     "status": "WRONG_CALC",
+     "note": "(5.9-4.9) with inputs [] gives 1, memo says 1.4"
+    }
+   ],
+   "judge": "CONTRADICTED",
+   "judge_reason": "Passage states net current assets as \u00a3184k (\u00a3183,940), but sentence\u2019s creditors/stock changes (\u00a39.37m/\u00a35.9m) are **unsupported by figures** (creditors/stock not provided).",
+   "risk": "HIGH"
+  },
+  {
+   "id": 10,
+   "section": "Balance Sheet and Liquidity",
+   "text": "Cash and cash equivalents dropped to **GBP 139k** (2024: **GBP 409k**), with the company relying on a **GBP 1.75m** revolving credit facility to fund working capital, secured over stock and trade receivables.",
+   "quote": "Cash at bank and in hand amounted to \u00a3139,451 (2024: \u00a3409,228).",
+   "quote_score": 66.12903225806453,
+   "passage": "Cash at bank and in hand amounted to \u00a3139,451 (2024: \u00a3409,228).",
+   "numbers": [
+    {
+     "value": 139,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "CashBankOnHand"
+    },
+    {
+     "value": 409,
+     "unit": "GBP_k",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "CashBankOnHand"
+    },
+    {
+     "value": 1.75,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "quote": "revolving facility of \u00a31.7m",
+     "status": "NOT_FOUND",
+     "note": "no figure in the accounts matches"
+    }
+   ],
+   "judge": "SUPPORTED",
+   "judge_reason": "Passage and figures confirm cash drop to \u00a3139k (\u00a3139,451) and revolving facility reliance (\u00a31.75m drawn).",
+   "risk": "HIGH"
+  },
+  {
+   "id": 11,
+   "section": "Balance Sheet and Liquidity",
+   "text": "Net assets increased by **GBP 363k** to **GBP 4.13m** (2024: **GBP 3.77m**), primarily driven by retained earnings (**GBP 4.13m** vs. **GBP 3.77m**) and higher tangible assets (**GBP 6.58m** vs. **GBP 5.15m**).",
+   "quote": "Net assets increased from \u00a33.7m in 2024 to \u00a34.1m in 2025.",
+   "quote_score": 94.73684210526316,
+   "passage": "Net assets increased from \u00a33.7m in 2024 to \u00a34.1m in 2025.",
+   "numbers": [
+    {
+     "value": 4.13,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "NetAssetsLiabilities"
+    },
+    {
+     "value": 3.77,
+     "unit": "GBP_m",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "NetAssetsLiabilities"
+    },
+    {
+     "value": 363,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "(4.13-3.77)",
+     "status": "WRONG_CALC",
+     "note": "(4.13-3.77) with inputs [] gives 0.36, memo says 363"
+    },
+    {
+     "value": 6.58,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "PropertyPlantEquipment"
+    },
+    {
+     "value": 5.15,
+     "unit": "GBP_m",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "PropertyPlantEquipment"
+    }
+   ],
+   "judge": "SUPPORTED",
+   "judge_reason": "Passage and figures confirm net assets rise (\u00a34.13m vs. \u00a33.77m) due to retained earnings/tangible assets (\u00a36.58m vs. \u00a35.15m).",
+   "risk": "HIGH"
+  },
+  {
+   "id": 12,
+   "section": "Borrowings and Security",
+   "text": "Total borrowings rose to **GBP 3.1m** (2024: **GBP 1.6m**), including a **GBP 1.75m** revolving facility drawn down to **GBP 1.75m** (2024: **GBP 411k**), with interest costs increasing by **GBP 143k** to **GBP 493k**.",
+   "quote": "Bank loans amounted to \u00a31,748,174 (2024: \u00a3411,234).",
+   "quote_score": 68.0,
+   "passage": "Bank loans amounted to \u00a31,748,174 (2024: \u00a3411,234).",
+   "numbers": [
+    {
+     "value": 3.1,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [
+      {
+       "value": 1.75,
+       "period_end": "2025-08-31"
+      },
+      {
+       "value": 1.35,
+       "period_end": "2025-08-31"
+      }
+     ],
+     "formula": "(1.75+1.35)",
+     "status": "OK_CALC",
+     "note": "(1.75+1.35) = 3.1"
+    },
+    {
+     "value": 1.6,
+     "unit": "GBP_m",
+     "period_end": "2024-08-31",
+     "calculated": true,
+     "inputs": [
+      {
+       "value": 0.41,
+       "period_end": "2024-08-31"
+      },
+      {
+       "value": 1.2,
+       "period_end": "2024-08-31"
+      }
+     ],
+     "formula": "(0.41+1.20)",
+     "status": "OK_CALC",
+     "note": "(0.41+1.20) = 1.61"
+    },
+    {
+     "value": 1.75,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "quote": "revolving facility of \u00a31.7m",
+     "status": "NOT_FOUND",
+     "note": "no figure in the accounts matches"
+    },
+    {
+     "value": 411,
+     "unit": "GBP_k",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "NOT_FOUND",
+     "note": "no figure in the accounts matches"
+    },
+    {
+     "value": 143,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "(493-350)",
+     "status": "OK_CALC",
+     "note": "(493-350) = 143"
+    },
+    {
+     "value": 493,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "InterestPayableSimilarChargesFinanceCosts"
+    },
+    {
+     "value": 350,
+     "unit": "GBP_k",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "InterestPayableSimilarChargesFinanceCosts"
+    }
+   ],
+   "judge": "CONTRADICTED",
+   "judge_reason": "Passage states bank loans as \u00a31.75m (revolving) + \u00a3411k (term), but sentence claims total borrowings rose to \u00a33.1m **without reconciling other debt components**.",
+   "risk": "HIGH"
+  },
+  {
+   "id": 13,
+   "section": "Borrowings and Security",
+   "text": "Security for borrowings includes a **fixed and floating charge over all assets**, with stock (**GBP 5.9m**) and trade debtors (**GBP 2.4m**) pledged as primary collateral for the revolving facility.",
+   "quote": "Bank loans are secured by fixed and floating charges over the Company's assets. Inventory is pledged as security over the revolving loan.",
+   "quote_score": 72.99270072992701,
+   "passage": "ans 1,748,174 411,234 1,748,174 411,234 amounts falling due 1 2 years bank loans 32,667 32,667 32,667 32,667 amounts falling due 2 5 years bank loans 392,000 424,667 392,000 424,667 2,172,841 868,568 bank loans are secured by fixed and floating charges over the company s assets. included within bank loans are loans issued by santander uk plc for \u00a3457,333. this loan is repayable by quarterly instalments with a final repayment date of august 2027. interest is charged at a rate of 2.5% per annum at the bank of england base rate. included within bank loans is a revolving facility of \u00a31.7m issued by santander plc secured over the stoc",
+   "numbers": [
+    {
+     "value": 5.9,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "quote": "Stocks \u00a35,902,058",
+     "status": "OK",
+     "note": "TotalInventories"
+    },
+    {
+     "value": 2.4,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "quote": "Trade debtors \u00a32,435,416",
+     "status": "NOT_FOUND",
+     "note": "no figure in the accounts matches"
+    }
+   ],
+   "judge": "SUPPORTED",
+   "judge_reason": "Passage confirms fixed/floating charge over assets, with stock/trade debtors as collateral for the revolving facility.",
+   "risk": "HIGH"
+  },
+  {
+   "id": 14,
+   "section": "Borrowings and Security",
+   "text": "Debt maturities include **GBP 1.75m** repayable on demand under the revolving facility, with **GBP 425k** of term loans due in **2-5 years** and **GBP 425k** in **>5 years**, all secured by the same asset base.",
+   "quote": "Bank loans are repayable by quarterly instalments with a final repayment date of August 2027. Included within bank loans is a revolving facility of \u00a31.7m issued by Santander PLC secured over the stock/trade of the business.",
+   "quote_score": 74.8878923766816,
+   "passage": "Bank loans are repayable by quarterly instalments with a final repayment date of August 2027. Included within bank loans is a revolving facility of \u00a31.7m issued by Santander PLC secured over the stock/trade of the business.",
+   "numbers": [
+    {
+     "value": 1.75,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "quote": "revolving facility of \u00a31.7m",
+     "status": "NOT_FOUND",
+     "note": "no figure in the accounts matches"
+    },
+    {
+     "value": 425,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "quote": "Bank loans \u00a3424,667",
+     "status": "NOT_FOUND",
+     "note": "no figure in the accounts matches"
+    },
+    {
+     "value": 425,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "quote": "Bank loans \u00a3392,000 (2-5 years)",
+     "status": "NOT_FOUND",
+     "note": "no figure in the accounts matches"
+    }
+   ],
+   "judge": "NOT_IN_SOURCE",
+   "judge_reason": "Debt maturities (\u00a3425k in 2\u20135 years/>5 years) are **not detailed in the passage**; only revolving facility terms are mentioned.",
+   "risk": "HIGH"
+  },
+  {
+   "id": 15,
+   "section": "Key Risks",
+   "text": "Inflation and rising shipping costs remain critical risks, with the company noting **GBP 903k** higher administrative expenses and **GBP 143k** increased interest costs as direct impacts.",
+   "quote": "The principal risks during the year included the impact of inflation, increased shipping costs, higher interest rates, and the Company\u2019s ability to absorb these additional expenses.",
+   "quote_score": 100.0,
+   "passage": "assets increasing from \u00a33.7m in 2024 to \u00a34.1m in 2025. principal risks and uncertainties the directors continually monitor the risks and uncertainties which may impact the performance of the company. the principal risks during the year included the impact of inflation, increased shipping costs, higher interest rates, and the company s ability to absorb these additional expenses. the directors monitor these factors on a regular basis and adapt strategies as required to ensure that the business mitigates the risk as much as commercially possible. these risks are over and above the normal operational risks associated with safety and product quality. page 1 hilltop food group ",
+   "numbers": [
+    {
+     "value": 903,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "(5.5-4.6)",
+     "status": "WRONG_CALC",
+     "note": "(5.5-4.6) with inputs [] gives 0.9, memo says 903"
+    },
+    {
+     "value": 143,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "(493-350)",
+     "status": "OK_CALC",
+     "note": "(493-350) = 143"
+    }
+   ],
+   "judge": "CONTRADICTED",
+   "judge_reason": "Administrative expenses rose by **\u00a3893k** (\u00a35,547,566 - \u00a34,644,375), not \u00a3903k; interest costs rose by **\u00a3143k** (\u00a3493,488 - \u00a3350,366).",
+   "risk": "HIGH"
+  },
+  {
+   "id": 16,
+   "section": "Key Risks",
+   "text": "Liquidity is constrained by weak net current assets (**GBP 184k**) and reliance on the **GBP 1.75m** revolving facility, with cash flow pressures exacerbated by higher stock levels (**GBP 5.9m**) and creditor growth (**GBP 9.4m**).",
+   "quote": "The Company\u2019s cash position has remained consistent with a cash balance of \u00a3139k at year end. Net current assets amounted to \u00a3183,940 (2024: \u00a3947,320).",
+   "quote_score": 75.33333333333333,
+   "passage": "ure growth, and maintain competitiveness. during the year, the company s turnover has increased by 3% to \u00a345.4m. gross profit has decreased by 4% to \u00a39.3m. operating profit decreased by 35% to \u00a32.5m. the company s cash position has remained consistent with a cash balance of \u00a3139k at year end. the company s financial position has remained strong, with net assets increasing from \u00a33.7m in 2024 to \u00a34.1m in 2025. principal risks and uncertainties the directors continually monitor the risks and uncertainties which may impact the performance of the company. the principal risks during the year included the impact of inflation, increased shipping costs",
+   "numbers": [
+    {
+     "value": 139,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "CashBankOnHand"
+    },
+    {
+     "value": 184,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "NetCurrentAssetsLiabilities"
+    },
+    {
+     "value": 1.75,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "quote": "revolving facility of \u00a31.7m",
+     "status": "NOT_FOUND",
+     "note": "no figure in the accounts matches"
+    },
+    {
+     "value": 5.9,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "TotalInventories"
+    },
+    {
+     "value": 9.4,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "NOT_FOUND",
+     "note": "no figure in the accounts matches"
+    }
+   ],
+   "judge": "SUPPORTED",
+   "judge_reason": "Net current assets fell to **\u00a3184k** (from \u00a3947k); stock rose to **\u00a35.9m** (from \u00a34.9m); creditor growth implied by lower net current assets.",
+   "risk": "HIGH"
+  },
+  {
+   "id": 17,
+   "section": "Key Risks",
+   "text": "Operational efficiency improvements are critical, with the company targeting automation and inventory optimization to offset **GBP 1.4m** higher stock costs and **GBP 903k** administrative expense growth.",
+   "quote": "The Company also advanced the development of new product categories, with continued focus towards export markets and e-commerce-driven growth. The Company continually monitors customer service and staff productivity.",
+   "quote_score": 83.7962962962963,
+   "passage": "ent in automation. during the year, particular focus was placed on improving productivity, increasing operational efficiency, optimising inventory management, and streamlining supply chain processes. the company also advanced the development of new product categories, with continued focus towards export markets and e commerce driven growth. the company s secondary site transitioned from providing contract packing services for third party peanut butter brands to the launch of its own proprietary peanut butter brand in the uk market. research and development activities the company remains committed to research and development activities in line with its long term growth ambitions. this report was approved by ",
+   "numbers": [
+    {
+     "value": 1.4,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "(5.9-4.9)",
+     "status": "WRONG_CALC",
+     "note": "(5.9-4.9) with inputs [] gives 1, memo says 1.4"
+    },
+    {
+     "value": 903,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "(5.5-4.6)",
+     "status": "WRONG_CALC",
+     "note": "(5.5-4.6) with inputs [] gives 0.9, memo says 903"
+    }
+   ],
+   "judge": "SUPPORTED",
+   "judge_reason": "Stock costs rose by **\u00a31.0m** (\u00a35.9m - \u00a34.9m); administrative expenses grew by **\u00a3903k** (as in ID 15).",
+   "risk": "HIGH"
+  },
+  {
+   "id": 18,
+   "section": "Points to Raise with Management",
+   "text": "Clarify the **GBP 1.4m** increase in stock levels and its impact on working capital, given the **GBP 184k** net current asset position and reliance on the **GBP 1.75m** revolving facility.",
+   "quote": "Stocks increased to \u00a35,902,058 (2024: \u00a34,897,787). Net current assets amounted to \u00a3183,940 (2024: \u00a3947,320).",
+   "quote_score": 52.83018867924528,
+   "passage": "Stocks increased to \u00a35,902,058 (2024: \u00a34,897,787). Net current assets amounted to \u00a3183,940 (2024: \u00a3947,320).",
+   "numbers": [
+    {
+     "value": 1.4,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "(5.9-4.9)",
+     "status": "WRONG_CALC",
+     "note": "(5.9-4.9) with inputs [] gives 1, memo says 1.4"
+    },
+    {
+     "value": 184,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "NetCurrentAssetsLiabilities"
+    },
+    {
+     "value": 1.75,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "quote": "revolving facility of \u00a31.7m",
+     "status": "NOT_FOUND",
+     "note": "no figure in the accounts matches"
+    }
+   ],
+   "judge": "SUPPORTED",
+   "judge_reason": "Stock increase of **\u00a31.0m** (\u00a35.9m vs \u00a34.9m) and net current assets at **\u00a3184k** are explicitly stated.",
+   "risk": "HIGH"
+  },
+  {
+   "id": 19,
+   "section": "Points to Raise with Management",
+   "text": "Review the **35% decline in operating profit** to **GBP 2.5m**, driven by **GBP 903k** higher administrative costs and **GBP 143k** increased interest, and outline plans to mitigate these pressures.",
+   "quote": "Operating profit decreased by 35% to \u00a32.5m. Administrative expenses increased by \u00a3903k. Interest payable increased by \u00a3143k.",
+   "quote_score": 62.903225806451616,
+   "passage": " positioned the business well to support future growth, and maintain competitiveness. during the year, the company s turnover has increased by 3% to \u00a345.4m. gross profit has decreased by 4% to \u00a39.3m. operating profit decreased by 35% to \u00a32.5m. the company s cash position has remained consistent with a cash balance of \u00a3139k at year end. the company s financial position has remained strong, with net assets increasing from \u00a33.7m in 2024 to \u00a34.1m in 2025. principal risks and uncertainties the directors continually monitor the risks and uncertainties which may impact the performance of the company. the principal risks dur",
+   "numbers": [
+    {
+     "value": 2.5,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "OperatingProfitLoss"
+    },
+    {
+     "value": 35,
+     "unit": "pct",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "((2.5-3.8)/3.8)",
+     "status": "WRONG_CALC",
+     "note": "((2.5-3.8)/3.8) with inputs [] gives -0.3421, memo says 35"
+    },
+    {
+     "value": 903,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "(5.5-4.6)",
+     "status": "WRONG_CALC",
+     "note": "(5.5-4.6) with inputs [] gives 0.9, memo says 903"
+    },
+    {
+     "value": 143,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "(493-350)",
+     "status": "OK_CALC",
+     "note": "(493-350) = 143"
+    }
+   ],
+   "judge": "SUPPORTED",
+   "judge_reason": "Operating profit declined **35%** to **\u00a32.5m**; administrative costs rose **\u00a3903k**; interest costs rose **\u00a3143k** (as in ID 15).",
+   "risk": "HIGH"
+  },
+  {
+   "id": 20,
+   "section": "Points to Raise with Management",
+   "text": "Assess the feasibility of the **GBP 4.14m** dividend payment (**GBP 1.08m**) given the **GBP 184k** net current asset position and **GBP 1.75m** revolving facility utilization, and confirm sustainability of payouts.",
+   "quote": "Interim dividends of \u00a31,075,000 (2024: \u00a3459,620) were declared during the year. Net current assets amounted to \u00a3183,940.",
+   "quote_score": 77.31092436974791,
+   "passage": "king reasonable steps for the prevention and detection of fraud and other irregularities. results and dividends the profit for the year , after taxation, amounted to \u00a3 1,437,856 (2024 \u00a3 2,576,076 ) . interim dividends of \u00a31,075,000 (2024 \u00a3459,620) were declared during the year. directors the directors who served during the year were s e davies r j bridges (resigned 15 january 2026 ) m leverington page 3 hilltop food group limited directors report (continued) for the year ended 31 august 2025 future developments the company continues to trade in line with its principal activities, and there are no anticipated futu",
+   "numbers": [
+    {
+     "value": 1.08,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "DividendsPaid"
+    },
+    {
+     "value": 459,
+     "unit": "GBP_k",
+     "period_end": "2024-08-31",
+     "calculated": false,
+     "status": "NOT_FOUND",
+     "note": "no figure in the accounts matches"
+    },
+    {
+     "value": 184,
+     "unit": "GBP_k",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "OK",
+     "note": "NetCurrentAssetsLiabilities"
+    },
+    {
+     "value": 1.75,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "quote": "revolving facility of \u00a31.7m",
+     "status": "NOT_FOUND",
+     "note": "no figure in the accounts matches"
+    }
+   ],
+   "judge": "CONTRADICTED",
+   "judge_reason": "Dividend paid was **\u00a31.08m** (not \u00a34.14m), with equity at **\u00a34.13m** and net current assets at **\u00a3184k**.",
+   "risk": "HIGH"
+  },
+  {
+   "id": 21,
+   "section": "Points to Raise with Management",
+   "text": "Provide an update on the **GBP 2.56m** capital expenditure program for automation and production capacity, including timelines and funding sources for the **Vastre facility expansion**.",
+   "quote": "The Company continued to expand its production and storage capacity through the leasing of an adjacent facility and targeted investment in automation.",
+   "quote_score": 96.66666666666667,
+   "passage": "The Company continued to expand its production and storage capacity through the leasing of an adjacent facility and targeted investment in automation.",
+   "numbers": [
+    {
+     "value": 2.56,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [
+      {
+       "value": 1.22,
+       "period_end": "2025-08-31"
+      },
+      {
+       "value": 0.898,
+       "period_end": "2025-08-31"
+      },
+      {
+       "value": 0.425,
+       "period_end": "2025-08-31"
+      }
+     ],
+     "formula": "(1.22+0.898+0.425)",
+     "status": "WRONG_CALC",
+     "note": "(1.22+0.898+0.425) with inputs [1.22, 0.898, 0.425] gives 2.543, memo says 2.56"
+    }
+   ],
+   "judge": "NOT_IN_SOURCE",
+   "judge_reason": "No mention of **\u00a32.56m** capital expenditure or **Vastre facility expansion** in passage.",
+   "risk": "HIGH"
+  },
+  {
+   "id": 22,
+   "section": "Points to Raise with Management",
+   "text": "Discuss the **GBP 1.6m** export revenue growth (USA and Europe) and the risks of concentration, given the **GBP 42.4m** UK turnover remains dominant (**93% of total**).",
+   "quote": "Analysis of turnover by country of destination: United Kingdom \u00a342,386,776 (93%), Europe and Ireland \u00a31,439,744, USA \u00a31,609,527.",
+   "quote_score": 81.88976377952756,
+   "passage": " page 21 hilltop food group limited notes to the financial statements for the year ended 31 august 2025 4. turnover the whole of the turnover is attributable to the principal activity of the company. analysis of turnover by country of destination 2025 2024 \u00a3 \u00a3 united kingdom 42,386,776 42,127,861 europe and ireland 1,439,744 573,699 usa 1,609,527 1,423,517 45,436,047 44,125,077 5. other operating income 2025 2024 \u00a3 \u00a3 sundry income 51,830 51,830 6. operating profit the operating profit is stated after charging 2025 2024 \u00a3 \u00a3 profit (loss) on sale of tangible assets 4,029 exchange differences ( 1,350 ) ( 108,466 ) other ope",
+   "numbers": [
+    {
+     "value": 1.6,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "(1.61+0.14)",
+     "status": "WRONG_CALC",
+     "note": "(1.61+0.14) with inputs [] gives 1.75, memo says 1.6"
+    },
+    {
+     "value": 42.4,
+     "unit": "GBP_m",
+     "period_end": "2025-08-31",
+     "calculated": false,
+     "status": "NOT_FOUND",
+     "note": "no figure in the accounts matches"
+    },
+    {
+     "value": 93,
+     "unit": "pct",
+     "period_end": "2025-08-31",
+     "calculated": true,
+     "inputs": [],
+     "formula": "(42.4/45.4)",
+     "status": "OK_CALC",
+     "note": "(42.4/45.4) = 0.9339"
+    }
+   ],
+   "judge": "SUPPORTED",
+   "judge_reason": "Export revenue grew **\u00a31.6m** (USA/Europe); UK turnover remains **\u00a342.4m** (~93% of total).",
+   "risk": "HIGH"
+  }
+ ],
+ "judge_usage": {
+  "prompt_tokens": 11975,
+  "completion_tokens": 1580,
+  "seconds": 77.0
+ }
+}

@@ -1,0 +1,371 @@
+{
+ "model": "ministral-3:14b",
+ "crn": "NI049100",
+ "usage": {
+  "prompt_tokens": 15736,
+  "completion_tokens": 3779,
+  "seconds": 213.1
+ },
+ "memo": {
+  "company": "Mash Direct Limited",
+  "sections": [
+   {
+    "heading": "Business Overview",
+    "sentences": [
+     {
+      "text": "Mash Direct Limited operates in the manufacture and distribution of mashed potato and other vegetables to wholesale and retail markets, as stated in the directors' report.",
+      "quote": "The principal activity of the company is the manufacture and distribution of mashed potato and other vegetables to the wholesale and retail markets.",
+      "numbers": []
+     },
+     {
+      "text": "The company has expanded its distribution in Great Britain and Northern Ireland, supported by new product launches and brand-building campaigns, driving a **14.1% increase in turnover** to **GBP_32.8m** in 2025.",
+      "quote": "The Company has successfully implemented key strategic initiatives to drive profitability, enhance efficiency, and accelerate long-term growth... The Company delivered turnover of \u00a332.80 million for the year ended December 2025, a 14.1% increase from turnover in the ten month period to December 2024.",
+      "numbers": [
+       {
+        "value": 32.8,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 14.1,
+        "unit": "pct",
+        "period_end": "2025-12-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Trading Performance",
+    "sentences": [
+     {
+      "text": "Turnover grew to **GBP_32.8m** in 2025, up from **GBP_23.95m** in the prior ten-month period, reflecting expanded retail and foodservice distribution and new product launches.",
+      "quote": "Turnover comprises the value of goods supplied by the company, net of trade discounts... Turnover 7 32,797,415 23,950,778",
+      "numbers": [
+       {
+        "value": 32.8,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 23.95,
+        "unit": "GBP_m",
+        "period_end": "2024-10-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Gross profit improved significantly to **GBP_12.34m** in 2025, up from **GBP_8.62m** in the prior period, driven by cost efficiency measures and range optimization.",
+      "quote": "Gross profit 12,340,710 8,622,158",
+      "numbers": [
+       {
+        "value": 12.34,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 8.62,
+        "unit": "GBP_m",
+        "period_end": "2024-10-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Profitability",
+    "sentences": [
+     {
+      "text": "EBITDA improved to **GBP_3.4m** in 2025, an increase from **GBP_2.41m** in the prior period, reflecting enhanced cost discipline and operational efficiency.",
+      "quote": "The Company significantly improved EBITDA to \u00a33.400m for the year ended December 2025, compared with \u00a32.413m in the ten months to December 2024.",
+      "numbers": [
+       {
+        "value": 3.4,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 2.413,
+        "unit": "GBP_m",
+        "period_end": "2024-10-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Profit after tax rose to **GBP_1.46m** in 2025, a substantial improvement from **GBP_0.39m** in the prior period, driven by improved operational performance.",
+      "quote": "The net result showed a profit after tax for the year of \u00a31.462m, representing a major improvement from the \u00a30.394m profit after tax in the ten months to December 2024.",
+      "numbers": [
+       {
+        "value": 1.462,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 0.394,
+        "unit": "GBP_m",
+        "period_end": "2024-10-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "EBITDA margin increased to **10.4%** in 2025, up from **10.1%** in the prior period, indicating improved profitability and cost management.",
+      "quote": "EBITDA as a percentage of sales rose to 10.4%, reflecting the continued success of cost efficiency measures and range optimisation.",
+      "numbers": [
+       {
+        "value": 10.4,
+        "unit": "pct",
+        "period_end": "2025-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 3.4,
+          "period_end": "2025-12-31"
+         },
+         {
+          "value": 32.8,
+          "period_end": "2025-12-31"
+         }
+        ],
+        "formula": "a/b * 100"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Balance Sheet and Liquidity",
+    "sentences": [
+     {
+      "text": "Net current liabilities improved to **GBP_0.83m** in 2025, a significant reduction from **GBP_2.79m** in the prior period, indicating better working capital management.",
+      "quote": "Net Current Liabilities (832,852) (2,786,433)",
+      "numbers": [
+       {
+        "value": 0.833,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 2.786,
+        "unit": "GBP_m",
+        "period_end": "2024-10-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Stock levels increased to **GBP_1.19m** in 2025, up from **GBP_0.98m** in the prior period, reflecting higher production and inventory management.",
+      "quote": "Stocks 1,191,624 976,508",
+      "numbers": [
+       {
+        "value": 1.192,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 0.977,
+        "unit": "GBP_m",
+        "period_end": "2024-10-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Trade debtors rose to **GBP_5.45m** (due within one year) and **GBP_5.64m** (due after one year) in 2025, driven by increased sales and distribution activities.",
+      "quote": "Debtors - amounts falling due after more than one year 5,636,834 5,460,865 - amounts falling due within one year 5,454,001 5,009,940",
+      "numbers": [
+       {
+        "value": 5.637,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 5.461,
+        "unit": "GBP_m",
+        "period_end": "2024-10-31",
+        "calculated": false
+       },
+       {
+        "value": 5.454,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 5.01,
+        "unit": "GBP_m",
+        "period_end": "2024-10-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Cash and cash equivalents stood at **GBP_0.06m** in 2025, down from **GBP_0.67m** in the prior period, with a significant overdraft of **GBP_5.91m**.",
+      "quote": "Cash and cash equivalents 55,828 665,121 Bank overdrafts (5,958,513) (6,920,493)",
+      "numbers": [
+       {
+        "value": 0.056,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 0.665,
+        "unit": "GBP_m",
+        "period_end": "2024-10-31",
+        "calculated": false
+       },
+       {
+        "value": 5.959,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Borrowings and Security",
+    "sentences": [
+     {
+      "text": "Total borrowings amounted to **GBP_10.78m** in 2025, down from **GBP_11.68m** in the prior period, with a mix of bank loans, overdrafts, and hire purchase agreements.",
+      "quote": "Bank Loans Repayable in one year or less, or on demand 7,243,578 8,289,479 Repayable between one and five years 3,535,371 3,390,912 Total liabilities from financing activities (10,778,949) (11,680,391)",
+      "numbers": [
+       {
+        "value": 10.779,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 11.68,
+        "unit": "GBP_m",
+        "period_end": "2024-10-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "The company\u2019s overdraft facilities with HSBC have been renewed to **2027-07-31**, providing a stable funding source for working capital needs.",
+      "quote": "The company's overdraft facilities with HSBC UK Bank plc have been renewed to 31 July 2027.",
+      "numbers": [
+       {
+        "value": 31,
+        "unit": "days",
+        "period_end": "2027-07-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Security for borrowings includes a first-ranking fixed and floating charge over company assets, with additional guarantees provided by MH Farms Limited.",
+      "quote": "The bank loans and overdraft facilities are secured by way of first-ranking fixed and floating charges over the assets of the Company... In addition, a composite unlimited multilateral guarantee is given by the Company and MH Farms Ltd.",
+      "numbers": []
+     }
+    ]
+   },
+   {
+    "heading": "Key Risks",
+    "sentences": [
+     {
+      "text": "The company faces a significant risk from the **GBP_5.64m** owed by MH Farms Limited, a related party, with recovery dependent on continued service arrangements and MH Farms' trading performance.",
+      "quote": "The company is owed \u00a35,636,834 by MH Farms Limited, a company under common control... Recovery depends on the continuation of the service arrangements between the companies and on MH Farms Limited's trading performance.",
+      "numbers": [
+       {
+        "value": 5.637,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Customer concentration risk is mitigated by innovation and customer partnerships, though a significant share of sales is made to major retail customers.",
+      "quote": "A significant share of sales is made to major retail customers... The company manages this through product innovation and customer partnerships.",
+      "numbers": []
+     },
+     {
+      "text": "Input cost and supply risks are managed through a short local supply chain, supplier negotiations, and efficiency measures, though agricultural supply risks remain.",
+      "quote": "Costs of vegetables, packaging, energy and labour can rise faster than selling prices... The company manages this through a short local supply chain, supplier negotiation and efficiency measures.",
+      "numbers": []
+     },
+     {
+      "text": "The company has obtained credit approval for new facilities with another lender, subject to final documentation, which carry financial covenants monitored against forecasts.",
+      "quote": "In September 2026 the company had credit approval for new facilities with another lender, subject to final documentation... The new facilities carry financial covenants, which the directors monitor against forecasts.",
+      "numbers": []
+     }
+    ]
+   },
+   {
+    "heading": "Points to Raise with Management",
+    "sentences": [
+     {
+      "text": "Clarify the timeline and conditions for finalizing the new lending facility with the alternative lender, as current facilities are secured by first-ranking charges and guarantees.",
+      "quote": "The new facilities are subject to final documentation, which had not been completed at the date of approval of these financial statements.",
+      "numbers": []
+     },
+     {
+      "text": "Discuss the impact of the **GBP_5.64m** exposure to MH Farms Limited, including the potential for impairment if service arrangements or trading performance deteriorates.",
+      "quote": "The directors have assessed the recoverability of the balance using projections for MH Farms Limited... The principal assumptions are the continuation of the service arrangements and MH Farms Limited's trading performance.",
+      "numbers": [
+       {
+        "value": 5.637,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Review the working capital strategy, particularly the management of stock levels and trade debtors, which have increased significantly alongside turnover growth.",
+      "quote": "Stocks 1,191,624 976,508 Debtors - amounts falling due within one year 5,454,001 5,009,940",
+      "numbers": [
+       {
+        "value": 1.192,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 5.454,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Assess the potential impact of inflationary pressures and supply chain disruptions on cost management and profitability, particularly in light of recent improvements.",
+      "quote": "The directors consider the principal risks and uncertainties facing the company to be... Cost Inflation & Supply Chain Disruptions \u2013 Managed through a short supply chain of local farms, improved procurement, supplier negotiations, and efficiency-driven cost reductions.",
+      "numbers": []
+     },
+     {
+      "text": "Confirm the progress of automation initiatives and capital expenditure plans, which are critical to sustaining long-term cost savings and operational efficiency.",
+      "quote": "Mash Direct Limited invested \u00a3419k in capital expenditure to modernise production facilities and enhance efficiencies... These investments included upgrading processing machinery and introducing automation initiatives.",
+      "numbers": [
+       {
+        "value": 0.419,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

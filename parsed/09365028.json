@@ -1,0 +1,2594 @@
+{
+ "entity": "HILLTOP FOOD GROUP LIMITED",
+ "facts": [
+  {
+   "name": "AverageNumberEmployeesDuringPeriod",
+   "value": 138.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "AverageNumberEmployeesDuringPeriod",
+   "value": 133.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "TurnoverRevenue",
+   "value": 45436047.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "TurnoverRevenue",
+   "value": 44125077.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "CostSales",
+   "value": 36127936.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "CostSales",
+   "value": 34440789.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "GrossProfitLoss",
+   "value": 9308111.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "GrossProfitLoss",
+   "value": 9684288.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "DistributionCosts",
+   "value": 1350636.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "DistributionCosts",
+   "value": 1259121.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "AdministrativeExpenses",
+   "value": 5547566.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "AdministrativeExpenses",
+   "value": 4644375.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "OtherOperatingIncomeFormat1",
+   "value": 51830.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "OtherOperatingIncomeFormat1",
+   "value": 0.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "OperatingProfitLoss",
+   "value": 2461739.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "OperatingProfitLoss",
+   "value": 3780792.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "InterestPayableSimilarChargesFinanceCosts",
+   "value": 493488.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "InterestPayableSimilarChargesFinanceCosts",
+   "value": 350366.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "ProfitLossOnOrdinaryActivitiesBeforeTax",
+   "value": 1968251.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "ProfitLossOnOrdinaryActivitiesBeforeTax",
+   "value": 3430426.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities",
+   "value": 530395.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities",
+   "value": 854350.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "ProfitLoss",
+   "value": 1437856.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "ProfitLoss",
+   "value": 2576076.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 6583533.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 5150947.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "FixedAssets",
+   "value": 6583533.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "FixedAssets",
+   "value": 5150947.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "TotalInventories",
+   "value": 5902058.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "TotalInventories",
+   "value": 4897787.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "Debtors",
+   "value": 3505976.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "Debtors",
+   "value": 4183083.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "CurrentAssetInvestments",
+   "value": 5821.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "CurrentAssetInvestments",
+   "value": 5821.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "CashBankOnHand",
+   "value": 139451.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "CashBankOnHand",
+   "value": 409228.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "CurrentAssets",
+   "value": 9553306.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "CurrentAssets",
+   "value": 9495919.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "Creditors",
+   "value": 9369366.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "Creditors",
+   "value": 8548599.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "NetCurrentAssetsLiabilities",
+   "value": 183940.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "NetCurrentAssetsLiabilities",
+   "value": 947320.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "TotalAssetsLessCurrentLiabilities",
+   "value": 6767473.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "TotalAssetsLessCurrentLiabilities",
+   "value": 6098267.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "Creditors",
+   "value": 1351740.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=AfterOneYear"
+   ]
+  },
+  {
+   "name": "Creditors",
+   "value": 1199663.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=AfterOneYear"
+   ]
+  },
+  {
+   "name": "TaxationIncludingDeferredTaxationBalanceSheetSubtotal",
+   "value": 1206784.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "TaxationIncludingDeferredTaxationBalanceSheetSubtotal",
+   "value": 1052511.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "OtherProvisionsBalanceSheetSubtotal",
+   "value": 75000.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "OtherProvisionsBalanceSheetSubtotal",
+   "value": 75000.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "ProvisionsForLiabilitiesBalanceSheetSubtotal",
+   "value": -1281784.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "ProvisionsForLiabilitiesBalanceSheetSubtotal",
+   "value": -1127511.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "NetAssetsLiabilities",
+   "value": 4133949.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "NetAssetsLiabilities",
+   "value": 3771093.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "Equity",
+   "value": 1.0,
+   "period": "2025-08-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 1.0,
+   "period": "2024-08-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 4133948.0,
+   "period": "2025-08-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 3771092.0,
+   "period": "2024-08-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 4133949.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "Equity",
+   "value": 3771093.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "Equity",
+   "value": 1.0,
+   "period": "2023-09-01",
+   "dims": [
+    "EquityClassesDimension=ShareCapital"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 1654636.0,
+   "period": "2023-09-01",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 1654637.0,
+   "period": "2023-09-01",
+   "dims": []
+  },
+  {
+   "name": "ProfitLoss",
+   "value": 2576076.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "ProfitLoss",
+   "value": 2576076.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "ComprehensiveIncomeExpense",
+   "value": 0.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital"
+   ]
+  },
+  {
+   "name": "ComprehensiveIncomeExpense",
+   "value": 2576076.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "ComprehensiveIncomeExpense",
+   "value": 2576076.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "DividendsPaid",
+   "value": -459620.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "DividendsPaid",
+   "value": -459620.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "IncomeExpenseRecognisedDirectlyInEquity",
+   "value": 0.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital"
+   ]
+  },
+  {
+   "name": "IncomeExpenseRecognisedDirectlyInEquity",
+   "value": -459620.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "IncomeExpenseRecognisedDirectlyInEquity",
+   "value": -459620.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "Equity",
+   "value": 1.0,
+   "period": "2024-08-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 3771092.0,
+   "period": "2024-08-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 3771093.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "ProfitLoss",
+   "value": 1437856.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "ProfitLoss",
+   "value": 1437856.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "ComprehensiveIncomeExpense",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital"
+   ]
+  },
+  {
+   "name": "ComprehensiveIncomeExpense",
+   "value": 1437856.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "ComprehensiveIncomeExpense",
+   "value": 1437856.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "DividendsPaid",
+   "value": -1075000.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "DividendsPaid",
+   "value": -1075000.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "IncomeExpenseRecognisedDirectlyInEquity",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital"
+   ]
+  },
+  {
+   "name": "IncomeExpenseRecognisedDirectlyInEquity",
+   "value": -1075000.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "IncomeExpenseRecognisedDirectlyInEquity",
+   "value": -1075000.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "Equity",
+   "value": 1.0,
+   "period": "2025-08-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 4133948.0,
+   "period": "2025-08-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 4133949.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "DepreciationRateUsedForPropertyPlantEquipment",
+   "value": 0.02,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings"
+   ]
+  },
+  {
+   "name": "DepreciationRateUsedForPropertyPlantEquipment",
+   "value": 0.14,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings",
+    "PPEOwnershipDimension=ShortLeaseholdAssets"
+   ]
+  },
+  {
+   "name": "DepreciationRateUsedForPropertyPlantEquipment",
+   "value": 0.15,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery"
+   ]
+  },
+  {
+   "name": "DepreciationRateUsedForPropertyPlantEquipment",
+   "value": 0.25,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles"
+   ]
+  },
+  {
+   "name": "DepreciationRateUsedForPropertyPlantEquipment",
+   "value": 0.25,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=FurnitureFittings"
+   ]
+  },
+  {
+   "name": "DepreciationRateUsedForPropertyPlantEquipment",
+   "value": 0.25,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=ComputerEquipment"
+   ]
+  },
+  {
+   "name": "RevenueFromSaleGoods",
+   "value": 42386776.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "GeographicSegmentsDimension=UnitedKingdom"
+   ]
+  },
+  {
+   "name": "RevenueFromSaleGoods",
+   "value": 42127861.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": [
+    "GeographicSegmentsDimension=UnitedKingdom"
+   ]
+  },
+  {
+   "name": "RevenueFromSaleGoods",
+   "value": 1439744.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "GeographicSegmentsDimension=RestEuropeOutsideUK"
+   ]
+  },
+  {
+   "name": "RevenueFromSaleGoods",
+   "value": 573699.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": [
+    "GeographicSegmentsDimension=RestEuropeOutsideUK"
+   ]
+  },
+  {
+   "name": "RevenueFromSaleGoods",
+   "value": 1609527.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "GeographicSegmentsDimension=RestWorldOutsideUK"
+   ]
+  },
+  {
+   "name": "RevenueFromSaleGoods",
+   "value": 1423517.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": [
+    "GeographicSegmentsDimension=RestWorldOutsideUK"
+   ]
+  },
+  {
+   "name": "RevenueFromSaleGoods",
+   "value": 45436047.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "RevenueFromSaleGoods",
+   "value": 44125077.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "FurtherItemOperatingIncomeComponentTotalOtherOperatingIncome",
+   "value": 51830.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "FurtherItemOperatingIncomeComponentTotalOtherOperatingIncome",
+   "value": 0.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "OtherOperatingIncomeFormat1",
+   "value": 51830.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "OtherOperatingIncomeFormat1",
+   "value": 0.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "ResearchDevelopmentExpenseRecognisedInProfitOrLoss",
+   "value": 4029.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "ResearchDevelopmentExpenseRecognisedInProfitOrLoss",
+   "value": 0.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "GainLossDueToForeignExchangeDifferencesRecognisedInProfitOrLoss",
+   "value": 1350.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "GainLossDueToForeignExchangeDifferencesRecognisedInProfitOrLoss",
+   "value": 108466.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "OtherRemainingOperatingExpense",
+   "value": -288529.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "OtherRemainingOperatingExpense",
+   "value": -77979.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "AuditFeesExpenses",
+   "value": 15000.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "AuditFeesExpenses",
+   "value": 15695.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "WagesSalaries",
+   "value": 4307018.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "WagesSalaries",
+   "value": 3700168.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "SocialSecurityCosts",
+   "value": 486055.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "SocialSecurityCosts",
+   "value": 387754.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "PensionCostsDefinedContributionPlan",
+   "value": 374479.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "PensionCostsDefinedContributionPlan",
+   "value": 292773.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "StaffCostsEmployeeBenefitsExpense",
+   "value": 5167552.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "StaffCostsEmployeeBenefitsExpense",
+   "value": 4380695.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "DirectorRemuneration",
+   "value": 148099.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "DirectorRemuneration",
+   "value": 163751.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "CompanyContributionsToMoneyPurchasePlansDirectors",
+   "value": 153650.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "CompanyContributionsToMoneyPurchasePlansDirectors",
+   "value": 213618.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "DirectorRemunerationBenefitsIncludingPaymentsToThirdParties",
+   "value": 301749.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "DirectorRemunerationBenefitsIncludingPaymentsToThirdParties",
+   "value": 377369.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "NumberDirectorsAccruingBenefitsUnderMoneyPurchaseScheme",
+   "value": 3.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "NumberDirectorsAccruingBenefitsUnderMoneyPurchaseScheme",
+   "value": 3.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "InterestExpenseOnBankOverdrafts",
+   "value": 14656.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "InterestExpenseOnBankOverdrafts",
+   "value": 113571.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "InterestExpenseOnLoanCapital",
+   "value": 354590.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "InterestExpenseOnLoanCapital",
+   "value": 169283.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "InterestExpenseOnObligationsUnderFinanceLeasesHirePurchaseContracts",
+   "value": 87739.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "InterestExpenseOnObligationsUnderFinanceLeasesHirePurchaseContracts",
+   "value": 67508.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "OtherInterestExpense",
+   "value": 36503.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "OtherInterestExpense",
+   "value": 4.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "InterestPayableSimilarChargesFinanceCosts",
+   "value": 493488.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "InterestPayableSimilarChargesFinanceCosts",
+   "value": 350366.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "CurrentTaxForPeriod",
+   "value": 376122.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "TaxJurisdictionDimension=UKTax"
+   ]
+  },
+  {
+   "name": "CurrentTaxForPeriod",
+   "value": 284255.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": [
+    "TaxJurisdictionDimension=UKTax"
+   ]
+  },
+  {
+   "name": "TotalCurrentTaxExpenseCredit",
+   "value": 376122.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "TotalCurrentTaxExpenseCredit",
+   "value": 284255.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "DeferredTaxExpenseCreditRelatingToOriginationReversalTimingDifferences",
+   "value": 154273.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "DeferredTaxExpenseCreditRelatingToOriginationReversalTimingDifferences",
+   "value": 570095.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "TotalDeferredTaxExpenseCredit",
+   "value": 154273.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "TotalDeferredTaxExpenseCredit",
+   "value": 570095.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities",
+   "value": 530395.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities",
+   "value": 854350.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "ApplicableTaxRate",
+   "value": 0.25,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "ApplicableTaxRate",
+   "value": 0.25,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "ProfitLossOnOrdinaryActivitiesBeforeTax",
+   "value": 1968251.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "ProfitLossOnOrdinaryActivitiesBeforeTax",
+   "value": 3430426.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "TaxExpenseCreditApplicableTaxRate",
+   "value": 492063.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "TaxExpenseCreditApplicableTaxRate",
+   "value": 857607.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "TaxIncreaseDecreaseFromEffectExpensesNotDeductibleForTaxPurposesOtherThanGoodwillAmortisationImpairment",
+   "value": 10020.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "TaxIncreaseDecreaseFromEffectExpensesNotDeductibleForTaxPurposesOtherThanGoodwillAmortisationImpairment",
+   "value": 3342.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "FurtherItemTaxIncreaseDecreaseComponentAdjustingItems",
+   "value": 33413.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "FurtherItemTaxIncreaseDecreaseComponentAdjustingItems",
+   "value": -6277.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "FurtherItemTaxIncreaseDecreaseComponentAdjustingItems",
+   "value": 1007.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "FurtherItemTaxIncreaseDecreaseComponentAdjustingItems",
+   "value": 0.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "TaxIncreaseDecreaseFromChangesInTaxProvisionsDueToLegislation",
+   "value": -641.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "TaxIncreaseDecreaseFromChangesInTaxProvisionsDueToLegislation",
+   "value": 0.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "TaxIncreaseDecreaseArisingFromGroupReliefTaxReconciliation",
+   "value": -5467.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "TaxIncreaseDecreaseArisingFromGroupReliefTaxReconciliation",
+   "value": -322.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities",
+   "value": 530395.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities",
+   "value": 854350.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "DividendsPaidOnShares",
+   "value": 1075000.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "DividendsPaidOnShares",
+   "value": 459620.0,
+   "period": "2023-09-01..2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 649158.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 1698361.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings",
+    "PPEOwnershipDimension=ShortLeaseholdAssets"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 5238126.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 17651.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 104910.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=FurnitureFittings"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 226699.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=ComputerEquipment"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 179175.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=OtherPropertyPlantEquipment"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 8114080.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "AdditionsOtherThanThroughBusinessCombinationsPropertyPlantEquipment",
+   "value": 719.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings"
+   ]
+  },
+  {
+   "name": "AdditionsOtherThanThroughBusinessCombinationsPropertyPlantEquipment",
+   "value": 372949.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings",
+    "PPEOwnershipDimension=ShortLeaseholdAssets"
+   ]
+  },
+  {
+   "name": "AdditionsOtherThanThroughBusinessCombinationsPropertyPlantEquipment",
+   "value": 1222646.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery"
+   ]
+  },
+  {
+   "name": "AdditionsOtherThanThroughBusinessCombinationsPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles"
+   ]
+  },
+  {
+   "name": "AdditionsOtherThanThroughBusinessCombinationsPropertyPlantEquipment",
+   "value": 42482.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=FurnitureFittings"
+   ]
+  },
+  {
+   "name": "AdditionsOtherThanThroughBusinessCombinationsPropertyPlantEquipment",
+   "value": 19280.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=ComputerEquipment"
+   ]
+  },
+  {
+   "name": "AdditionsOtherThanThroughBusinessCombinationsPropertyPlantEquipment",
+   "value": 898050.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=OtherPropertyPlantEquipment"
+   ]
+  },
+  {
+   "name": "AdditionsOtherThanThroughBusinessCombinationsPropertyPlantEquipment",
+   "value": 2556126.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "OtherDisposalsPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings"
+   ]
+  },
+  {
+   "name": "OtherDisposalsPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings",
+    "PPEOwnershipDimension=ShortLeaseholdAssets"
+   ]
+  },
+  {
+   "name": "OtherDisposalsPropertyPlantEquipment",
+   "value": 8515.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery"
+   ]
+  },
+  {
+   "name": "OtherDisposalsPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles"
+   ]
+  },
+  {
+   "name": "OtherDisposalsPropertyPlantEquipment",
+   "value": 778.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=FurnitureFittings"
+   ]
+  },
+  {
+   "name": "OtherDisposalsPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=ComputerEquipment"
+   ]
+  },
+  {
+   "name": "OtherDisposalsPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=OtherPropertyPlantEquipment"
+   ]
+  },
+  {
+   "name": "OtherDisposalsPropertyPlantEquipment",
+   "value": 9293.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "IncreaseDecreaseDueToTransfersBetweenClassesPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings"
+   ]
+  },
+  {
+   "name": "IncreaseDecreaseDueToTransfersBetweenClassesPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings",
+    "PPEOwnershipDimension=ShortLeaseholdAssets"
+   ]
+  },
+  {
+   "name": "IncreaseDecreaseDueToTransfersBetweenClassesPropertyPlantEquipment",
+   "value": 179175.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery"
+   ]
+  },
+  {
+   "name": "IncreaseDecreaseDueToTransfersBetweenClassesPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles"
+   ]
+  },
+  {
+   "name": "IncreaseDecreaseDueToTransfersBetweenClassesPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=FurnitureFittings"
+   ]
+  },
+  {
+   "name": "IncreaseDecreaseDueToTransfersBetweenClassesPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=ComputerEquipment"
+   ]
+  },
+  {
+   "name": "IncreaseDecreaseDueToTransfersBetweenClassesPropertyPlantEquipment",
+   "value": -179175.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=OtherPropertyPlantEquipment"
+   ]
+  },
+  {
+   "name": "IncreaseDecreaseDueToTransfersBetweenClassesPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 649877.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 2071310.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings",
+    "PPEOwnershipDimension=ShortLeaseholdAssets"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 6631432.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 17651.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 146614.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=FurnitureFittings"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 245979.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=ComputerEquipment"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 898050.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=OtherPropertyPlantEquipment"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 10660913.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 82072.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 670337.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings",
+    "PPEOwnershipDimension=ShortLeaseholdAssets"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 1970381.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 17651.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 58832.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=FurnitureFittings"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 163860.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=ComputerEquipment"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=OtherPropertyPlantEquipment"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 2963133.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "IncreaseFromDepreciationChargeForYearPropertyPlantEquipment",
+   "value": 14113.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings",
+    "PPEOwnershipDimension=OwnedOrFreeholdAssets"
+   ]
+  },
+  {
+   "name": "IncreaseFromDepreciationChargeForYearPropertyPlantEquipment",
+   "value": 257823.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings",
+    "PPEOwnershipDimension=ShortLeaseholdAssets"
+   ]
+  },
+  {
+   "name": "IncreaseFromDepreciationChargeForYearPropertyPlantEquipment",
+   "value": 792793.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery",
+    "PPEOwnershipDimension=OwnedOrFreeholdAssets"
+   ]
+  },
+  {
+   "name": "IncreaseFromDepreciationChargeForYearPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles",
+    "PPEOwnershipDimension=OwnedOrFreeholdAssets"
+   ]
+  },
+  {
+   "name": "IncreaseFromDepreciationChargeForYearPropertyPlantEquipment",
+   "value": 25960.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=FurnitureFittings",
+    "PPEOwnershipDimension=OwnedOrFreeholdAssets"
+   ]
+  },
+  {
+   "name": "IncreaseFromDepreciationChargeForYearPropertyPlantEquipment",
+   "value": 30047.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=ComputerEquipment",
+    "PPEOwnershipDimension=OwnedOrFreeholdAssets"
+   ]
+  },
+  {
+   "name": "IncreaseFromDepreciationChargeForYearPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=OtherPropertyPlantEquipment",
+    "PPEOwnershipDimension=OwnedOrFreeholdAssets"
+   ]
+  },
+  {
+   "name": "IncreaseFromDepreciationChargeForYearPropertyPlantEquipment",
+   "value": 1120736.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PPEOwnershipDimension=OwnedOrFreeholdAssets"
+   ]
+  },
+  {
+   "name": "OtherDisposalsDecreaseInDepreciationImpairmentPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings"
+   ]
+  },
+  {
+   "name": "OtherDisposalsDecreaseInDepreciationImpairmentPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings",
+    "PPEOwnershipDimension=ShortLeaseholdAssets"
+   ]
+  },
+  {
+   "name": "OtherDisposalsDecreaseInDepreciationImpairmentPropertyPlantEquipment",
+   "value": 6473.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery"
+   ]
+  },
+  {
+   "name": "OtherDisposalsDecreaseInDepreciationImpairmentPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles"
+   ]
+  },
+  {
+   "name": "OtherDisposalsDecreaseInDepreciationImpairmentPropertyPlantEquipment",
+   "value": 16.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=FurnitureFittings"
+   ]
+  },
+  {
+   "name": "OtherDisposalsDecreaseInDepreciationImpairmentPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=ComputerEquipment"
+   ]
+  },
+  {
+   "name": "OtherDisposalsDecreaseInDepreciationImpairmentPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=OtherPropertyPlantEquipment"
+   ]
+  },
+  {
+   "name": "OtherDisposalsDecreaseInDepreciationImpairmentPropertyPlantEquipment",
+   "value": 6489.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 96185.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 928160.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings",
+    "PPEOwnershipDimension=ShortLeaseholdAssets"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 2756701.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 17651.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 84776.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=FurnitureFittings"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 193907.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=ComputerEquipment"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=OtherPropertyPlantEquipment"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 4077380.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 553692.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 1143150.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings",
+    "PPEOwnershipDimension=ShortLeaseholdAssets"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 3874731.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 61838.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=FurnitureFittings"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 52072.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=ComputerEquipment"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 898050.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=OtherPropertyPlantEquipment"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 6583533.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 567086.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 1028024.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=Buildings",
+    "PPEOwnershipDimension=ShortLeaseholdAssets"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 3267745.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 46078.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=FurnitureFittings"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 62839.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=ComputerEquipment"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 179175.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=OtherPropertyPlantEquipment"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 5150947.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 1387878.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery",
+    "PPEOwnershipDimension=LeasedAssetsHeldAsLessee"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 916333.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery",
+    "PPEOwnershipDimension=LeasedAssetsHeldAsLessee"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 1387878.0,
+   "period": "2025-08-31",
+   "dims": [
+    "PPEOwnershipDimension=LeasedAssetsHeldAsLessee"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 916333.0,
+   "period": "2024-08-31",
+   "dims": [
+    "PPEOwnershipDimension=LeasedAssetsHeldAsLessee"
+   ]
+  },
+  {
+   "name": "RawMaterialsConsumables",
+   "value": 3275711.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "RawMaterialsConsumables",
+   "value": 2015211.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "FinishedGoodsGoodsForResale",
+   "value": 2626347.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "FinishedGoodsGoodsForResale",
+   "value": 2882576.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "TotalInventories",
+   "value": 5902058.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "TotalInventories",
+   "value": 4897787.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "TradeDebtorsTradeReceivables",
+   "value": 2435416.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "TradeDebtorsTradeReceivables",
+   "value": 3097791.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "AmountsOwedByGroupUndertakings",
+   "value": 301012.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "AmountsOwedByGroupUndertakings",
+   "value": 276425.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "OtherDebtors",
+   "value": 496240.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "OtherDebtors",
+   "value": 261585.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "PrepaymentsAccruedIncome",
+   "value": 273308.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "PrepaymentsAccruedIncome",
+   "value": 547282.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "Debtors",
+   "value": 3505976.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "Debtors",
+   "value": 4183083.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "CashBankOnHand",
+   "value": 139451.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "CashBankOnHand",
+   "value": 409228.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "BankOverdrafts",
+   "value": 50.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "BankOverdrafts",
+   "value": 35536.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "CashCashEquivalents",
+   "value": 139401.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "CashCashEquivalents",
+   "value": 373692.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "BankOverdrafts",
+   "value": 50.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "BankOverdrafts",
+   "value": 35536.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 1748174.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 411234.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "TradeCreditorsTradePayables",
+   "value": 4950230.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "TradeCreditorsTradePayables",
+   "value": 6358789.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "CorporationTaxPayable",
+   "value": 376122.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "CorporationTaxPayable",
+   "value": 284255.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "TaxationSocialSecurityPayable",
+   "value": 101792.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "TaxationSocialSecurityPayable",
+   "value": 95895.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 372363.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 338255.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "OtherCreditors",
+   "value": 954800.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "OtherCreditors",
+   "value": 478843.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "AccruedLiabilitiesDeferredIncome",
+   "value": 865835.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "AccruedLiabilitiesDeferredIncome",
+   "value": 545792.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "Creditors",
+   "value": 9369366.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "Creditors",
+   "value": 8548599.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 424667.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 457334.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 780072.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 580627.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "AccruedLiabilitiesDeferredIncome",
+   "value": 147001.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "AccruedLiabilitiesDeferredIncome",
+   "value": 161702.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "Creditors",
+   "value": 1351740.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "Creditors",
+   "value": 1199663.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 1748174.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 411234.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "TotalBorrowings",
+   "value": 1748174.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "TotalBorrowings",
+   "value": 411234.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 32667.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=BetweenOneTwoYears"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 32667.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=BetweenOneTwoYears"
+   ]
+  },
+  {
+   "name": "TotalBorrowings",
+   "value": 32667.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=BetweenOneTwoYears"
+   ]
+  },
+  {
+   "name": "TotalBorrowings",
+   "value": 32667.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=BetweenOneTwoYears"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 392000.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=BetweenTwoFiveYears"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 424667.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=BetweenTwoFiveYears"
+   ]
+  },
+  {
+   "name": "TotalBorrowings",
+   "value": 392000.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=BetweenTwoFiveYears"
+   ]
+  },
+  {
+   "name": "TotalBorrowings",
+   "value": 424667.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=BetweenTwoFiveYears"
+   ]
+  },
+  {
+   "name": "TotalBorrowings",
+   "value": 2172841.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "TotalBorrowings",
+   "value": 868568.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "FinanceLeasePaymentsOwingMinimumGross",
+   "value": 372363.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinanceLeaseContractTypeDimension=HirePurchaseContracts",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "FinanceLeasePaymentsOwingMinimumGross",
+   "value": 338255.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinanceLeaseContractTypeDimension=HirePurchaseContracts",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "FinanceLeasePaymentsOwingMinimumGross",
+   "value": 780072.0,
+   "period": "2025-08-31",
+   "dims": [
+    "FinanceLeaseContractTypeDimension=HirePurchaseContracts",
+    "MaturitiesOrExpirationPeriodsDimension=BetweenOneFiveYears"
+   ]
+  },
+  {
+   "name": "FinanceLeasePaymentsOwingMinimumGross",
+   "value": 580627.0,
+   "period": "2024-08-31",
+   "dims": [
+    "FinanceLeaseContractTypeDimension=HirePurchaseContracts",
+    "MaturitiesOrExpirationPeriodsDimension=BetweenOneFiveYears"
+   ]
+  },
+  {
+   "name": "FinanceLeasePaymentsOwingMinimumGross",
+   "value": -1152435.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "FinanceLeasePaymentsOwingMinimumGross",
+   "value": -918882.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "NetDeferredTaxLiabilityAsset",
+   "value": 1052511.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "IncreaseDecreaseInNetDeferredTaxLiabilityFromAmountRecognisedInProfitOrLoss",
+   "value": 154273.0,
+   "period": "2024-09-01..2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "NetDeferredTaxLiabilityAsset",
+   "value": 1206784.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "DeferredTaxLiabilities",
+   "value": 1212520.0,
+   "period": "2025-08-31",
+   "dims": [
+    "DeferredTaxAssetLiabilityClassesDimension=AcceleratedTaxDepreciationDeferredTax"
+   ]
+  },
+  {
+   "name": "DeferredTaxLiabilities",
+   "value": 1058888.0,
+   "period": "2024-08-31",
+   "dims": [
+    "DeferredTaxAssetLiabilityClassesDimension=AcceleratedTaxDepreciationDeferredTax"
+   ]
+  },
+  {
+   "name": "DeferredTaxLiabilities",
+   "value": -5736.0,
+   "period": "2025-08-31",
+   "dims": [
+    "DeferredTaxAssetLiabilityClassesDimension=TaxLossesCarry-forwardsDeferredTax"
+   ]
+  },
+  {
+   "name": "DeferredTaxLiabilities",
+   "value": -6377.0,
+   "period": "2024-08-31",
+   "dims": [
+    "DeferredTaxAssetLiabilityClassesDimension=TaxLossesCarry-forwardsDeferredTax"
+   ]
+  },
+  {
+   "name": "NetDeferredTaxLiabilityAsset",
+   "value": 1206784.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "NetDeferredTaxLiabilityAsset",
+   "value": 1052511.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "DeferredTaxLiabilities",
+   "value": 1206784.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "DeferredTaxLiabilities",
+   "value": 1052511.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "NetDeferredTaxLiabilityAsset",
+   "value": 1206784.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "NetDeferredTaxLiabilityAsset",
+   "value": 1052511.0,
+   "period": "2024-08-31",
+   "dims": []
+  },
+  {
+   "name": "Provisions",
+   "value": 75000.0,
+   "period": "2024-08-31",
+   "dims": [
+    "ProvisionsClassesDimension=FurtherSpecificTypeProvisionContingentLiability1ComponentTotalProvisionsContingentLiabilities"
+   ]
+  },
+  {
+   "name": "Provisions",
+   "value": 75000.0,
+   "period": "2025-08-31",
+   "dims": [
+    "ProvisionsClassesDimension=FurtherSpecificTypeProvisionContingentLiability1ComponentTotalProvisionsContingentLiabilities"
+   ]
+  },
+  {
+   "name": "NumberSharesIssuedFullyPaid",
+   "value": 75.0,
+   "period": "2025-08-31",
+   "dims": [
+    "EntityShareClassesDimension=OrdinaryShareClass2"
+   ]
+  },
+  {
+   "name": "NumberSharesIssuedFullyPaid",
+   "value": 75.0,
+   "period": "2024-08-31",
+   "dims": [
+    "EntityShareClassesDimension=OrdinaryShareClass2"
+   ]
+  },
+  {
+   "name": "ParValueShare",
+   "value": 0.01,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "EntityShareClassesDimension=OrdinaryShareClass2"
+   ]
+  },
+  {
+   "name": "NumberSharesIssuedFullyPaid",
+   "value": 25.0,
+   "period": "2025-08-31",
+   "dims": [
+    "EntityShareClassesDimension=OrdinaryShareClass3"
+   ]
+  },
+  {
+   "name": "NumberSharesIssuedFullyPaid",
+   "value": 25.0,
+   "period": "2024-08-31",
+   "dims": [
+    "EntityShareClassesDimension=OrdinaryShareClass3"
+   ]
+  },
+  {
+   "name": "ParValueShare",
+   "value": 0.01,
+   "period": "2024-09-01..2025-08-31",
+   "dims": [
+    "EntityShareClassesDimension=OrdinaryShareClass3"
+   ]
+  },
+  {
+   "name": "FutureMinimumLeasePaymentsUnderNon-cancellableOperatingLeases",
+   "value": 590685.0,
+   "period": "2025-08-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "FutureMinimumLeasePaymentsUnderNon-cancellableOperatingLeases",
+   "value": 145203.0,
+   "period": "2024-08-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "FutureMinimumLeasePaymentsUnderNon-cancellableOperatingLeases",
+   "value": 2507084.0,
+   "period": "2025-08-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=BetweenOneFiveYears"
+   ]
+  },
+  {
+   "name": "FutureMinimumLeasePaymentsUnderNon-cancellableOperatingLeases",
+   "value": 398643.0,
+   "period": "2024-08-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=BetweenOneFiveYears"
+   ]
+  },
+  {
+   "name": "FutureMinimumLeasePaymentsUnderNon-cancellableOperatingLeases",
+   "value": 1039958.0,
+   "period": "2025-08-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=MoreThanFiveYears"
+   ]
+  },
+  {
+   "name": "FutureMinimumLeasePaymentsUnderNon-cancellableOperatingLeases",
+   "value": 0.0,
+   "period": "2024-08-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=MoreThanFiveYears"
+   ]
+  },
+  {
+   "name": "FutureMinimumLeasePaymentsUnderNon-cancellableOperatingLeases",
+   "value": 4137727.0,
+   "period": "2025-08-31",
+   "dims": []
+  },
+  {
+   "name": "FutureMinimumLeasePaymentsUnderNon-cancellableOperatingLeases",
+   "value": 543846.0,
+   "period": "2024-08-31",
+   "dims": []
+  }
+ ],
+ "text": "Registered number: 09365028 HILLTOP FOOD GROUP LIMITED (PREVIOUSLY HILLTOP HONEY LIMITED) ANNUAL REPORT AND FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 HILLTOP FOOD GROUP LIMITED COMPANY INFORMATION Directors S E Davies R J Bridges (resigned 15 January 2026 ) M Leverington T Delaney (appointed 4 February 2026 ) M Sheikh (appointed 4 February 2026 ) K Utting (appointed 4 February 2026 ) Company secretary S E Davies Registered number 09365028 Registered office Vastre Industrial Site Hoel Vastre Newtown Powys SY16 1DZ Independent auditors WR Partners Chartered Accountants & Statutory Auditors Belmont House Shrewsbury Business Park Shrewsbury Shropshire SY2 6LG HILLTOP FOOD GROUP LIMITED CONTENTS Page Strategic report 1 - 2 Directors' report 3 - 4 Independent auditors' report 5 - 8 Statement of comprehensive income 9 Balance sheet 10 - 11 Statement of changes in equity 12 Notes to the financial statements 13 - 33 HILLTOP FOOD GROUP LIMITED STRATEGIC REPORT FOR THE YEAR ENDED 31 AUGUST 2025 Introduction Hilltop has continued to be one of the leading independent suppliers of honey in the UK, with its principal activity being the packaging and distribution of sweet spreads. Business review The Directors present the results of the Company for the year ended 31 August 2025. The review of the business performance included below is considered appropriate given the size and nature of the Company. During the year, Hilltop prioritised strengthening its operational foundations while maintaining steady progress. Alongside continued investment in production capacity and quality control systems to meet evolving domestic and international regulatory requirements, the Company enhanced supply chain efficiency and carefully managed increases in packaging and import costs. This approach has positioned the business well to support future growth, and maintain competitiveness. During the year, the Company\u2019s turnover has increased by 3% to \u00a345.4m. Gross profit has decreased by 4% to \u00a39.3m. Operating profit decreased by 35% to \u00a32.5m. The Company\u2019s cash position has remained consistent with a cash balance of \u00a3139k at year end. The Company\u2019s financial position has remained strong, with net assets increasing from \u00a33.7m in 2024 to \u00a34.1m in 2025. Principal risks and uncertainties The Directors continually monitor the risks and uncertainties which may impact the performance of the Company. The principal risks during the year included the impact of inflation, increased shipping costs, higher interest rates, and the Company\u2019s ability to absorb these additional expenses. The directors monitor these factors on a regular basis and adapt strategies as required to ensure that the business mitigates the risk as much as commercially possible. These risks are over and above the normal operational risks associated with safety and product quality. Page 1 HILLTOP FOOD GROUP LIMITED STRATEGIC REPORT (CONTINUED) FOR THE YEAR ENDED 31 AUGUST 2025 Financial key performance indicators The key performance indicators used by the business to measure its financial performance those relating to turnover, gross profit and operating profit. The Company measures its financial position by reference to the bank balance, net current assets and net assets. A description of the Company\u2019s performance with reference to these key performance indicators is included in the business review above. Other key performance indicators The Company uses a number of other non financial key performance indicators to measure its ongoing performance. The Company monitors its relationships with key customer and suppliers which continue to be strong. The Company continually monitors customer service and staff productivity. Important events occurring in the year During the year, the Company made a significant investment in a comprehensive rebranding programme. This initiative was designed to strengthen brand identity, improve market positioning, and ensure the brand better reflects the quality of the Company\u2019s products and its long-term growth ambitions. The Company also continued to expand its production and storage capacity through the leasing of an adjacent facility and targeted investment in automation. During the year, particular focus was placed on improving productivity, increasing operational efficiency, optimising inventory management, and streamlining supply chain processes. The Company also advanced the development of new product categories, with continued focus towards export markets and e-commerce-driven growth. The Company\u2019s secondary site transitioned from providing contract packing services for third-party peanut butter brands to the launch of its own proprietary peanut butter brand in the UK market. Research and Development Activities The Company remains committed to research and development activities in line with its long term growth ambitions. This report was approved by the board and signed on its behalf . S E Davies Director Date: 14 May 2026 Page 2 HILLTOP FOOD GROUP LIMITED DIRECTORS' REPORT FOR THE YEAR ENDED 31 AUGUST 2025 The directors present their report and the financial statements for the year ended 31 August 2025 . Directors' responsibilities statement The directors are responsible for preparing the Strategic report, the Directors' report and the financial statements in accordance with applicable law and regulations . Company law requires the directors to prepare financial statements for each financial year . Under that law the directors have elected to prepare the financial statements in accordance with applicable law and United Kingdom Accounting Standards (United Kingdom Generally Accepted Accounting Practice), including Financial Reporting Standard 102 \u2018The Financial Reporting Standard applicable in the UK and Republic of Ireland'. Under company law the directors must not approve the financial statements unless they are satisfied that they give a true and fair view of the state of affairs of the Company and of the profit or loss of the Company for that period. In preparing these financial statements, the directors are required to: \u2219 select suitable accounting policies for the Company's financial statements and then apply them consistently; \u2219 make judgements and accounting estimates that are reasonable and prudent; \u2219 prepare the financial statements on the going concern basis unless it is inappropriate to presume that the Company will continue in business . The directors are responsible for keeping adequate accounting records that are sufficient to show and explain the Company's transactions and disclose with reasonable accuracy at any time the financial position of the Company and to enable them to ensure that the financial statements comply with the Companies Act 2006 . They are also responsible for safeguarding the assets of the Company and hence for taking reasonable steps for the prevention and detection of fraud and other irregularities. Results and dividends The profit for the year , after taxation, amounted to \u00a3 1,437,856 (2024 - \u00a3 2,576,076 ) . Interim dividends of \u00a31,075,000 (2024: \u00a3459,620) were declared during the year. Directors The directors who served during the year were: S E Davies R J Bridges (resigned 15 January 2026 ) M Leverington Page 3 HILLTOP FOOD GROUP LIMITED DIRECTORS' REPORT (CONTINUED) FOR THE YEAR ENDED 31 AUGUST 2025 Future developments The Company continues to trade in line with its principal activities, and there are no anticipated future developments that the Directors consider relevant for disclosure. Hilltop will continue to invest in the Vastre facility in the forthcoming financial year, with plans to expand into the spreads market through the development of its own food brands. This strategy will be underpinned by further investment in automation and enhanced service capabilities, which are expected to support sustainable long-term growth. Qualifying third party indemnity provisions Qualifying third party indemnity are in force for the Directors as of the date of this report and were in force for the duration of the accounting period covered by these financial statements. Disclosure of information to auditors Each of the persons who are directors at the time when this Directors' report is approved has confirmed that: \u2219 so far as the director is aware, there is no relevant audit information of which the Company 's auditor s are unaware, and \u2219 the director has taken all the steps that ought to have been taken as a director in order to be aware of any relevant audit information and to establish that the Company 's auditor s are aware of that information. Post balance sheet events There have been no significant events affecting the Company since the year end. Auditors The auditor s , WR Partners , will be proposed for reappointment in accordance with section 485 of the Companies Act 2006. This report was approved by the board and signed on its behalf. S E Davies Director Date: 14 May 2026 Page 4 HILLTOP FOOD GROUP LIMITED INDEPENDENT AUDITORS' REPORT TO THE MEMBERS OF HILLTOP FOOD GROUP LIMITED Opinion We have audited the financial statements of Hilltop Food Group Limited (the 'Company') for the year ended 31 August 2025 , which comprise the Statement of comprehensive income, the Balance sheet, the Statement of changes in equity and the related notes, including a summary of significant accounting policies . The financial reporting framework that has been applied in their preparation is applicable law and United Kingdom Accounting Standards, including Financial Reporting Standard 102 \u2018The Financial Reporting Standard applicable in the UK and Republic of Ireland' (United Kingdom Generally Accepted Accounting Practice). In our opinion the financial statements : \u2219 give a true and fair view of the state of the Company's affairs as at 31 August 2025 and of its profit for the year then ended; \u2219 have been properly prepared in accordance with United Kingdom Generally Accepted Accounting Practice; and \u2219 have been prepared in accordance with the requirements of the Companies Act 2006. Basis for opinion We conducted our audit in accordance with International Standards on Auditing (UK) (ISAs (UK)) and applicable law. Our responsibilities under those standards are further described in the Auditors' responsibilities for the audit of the financial statements section of our report. We are independent of the Company in accordance with the ethical requirements that are relevant to our audit of the financial statements in the United Kingdom, including the Financial Reporting Council's Ethical Standard and we have fulfilled our other ethical responsibilities in accordance with these requirements. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion. Conclusions relating to going concern In auditing the financial statements, we have concluded that the directors' use of the going concern basis of accounting in the preparation of the financial statements is appropriate. Based on the work we have performed, we have not identified any material uncertainties relating to events or conditions that, individually or collectively, may cast significant doubt on the Company's ability to continue as a going concern for a period of at least twelve months from when the financial statements are authorised for issue. Our responsibilities and the responsibilities of the directors with respect to going concern are described in the relevant sections of this report. Page 5 HILLTOP FOOD GROUP LIMITED INDEPENDENT AUDITORS' REPORT TO THE MEMBERS OF HILLTOP FOOD GROUP LIMITED (CONTINUED) Other information The other information comprises the information included in the Annual Report other than the financial statements and our Auditors' report thereon. The directors are responsible for the other information contained within the Annual Report . Our opinion on the financial statements does not cover the other information and , except to the extent otherwise explicitly stated in our report, we do not express any form of assurance conclusion thereon. Our responsibility is to read the other information and, in doing so, consider whether the other information is materially inconsistent with the financial statements or our knowledge obtained in the course of the audit, or otherwise appears to be materially misstated. If we identify such material inconsistencies or apparent material misstatements, we are required to determine whether this gives rise to a material misstatement in the financial statements themselves. If, based on the work we have performed, we conclude that there is a material misstatement of this other information, we are required to report that fact. We have nothing to report in this regard. Opinion on other matters prescribed by the Companies Act 2006 In our opinion, based on the work undertaken in the course of the audit: \u2219 the information given in the Strategic report and the Directors' report for the financial year for which the financial statements are prepared is consistent with the financial statements ; and \u2219 the Strategic report and the Directors' report have been prepared in accordance with applicable legal requirements. Matters on which we are required to report by exception In the light of the knowledge and understanding of the Company and its environment obtained in the course of the audit, we have not identified material misstatements in the Strategic report or the Directors' report . We have nothing to report in respect of the following matters in relation to which the Companies Act 2006 requires us to report to you if, in our opinion: \u2219 adequate accounting records have not been kept , or returns adequate for our audit have not been received from branches not visited by us ; or \u2219 the financial statements are not in agreement with the accounting records and returns; or \u2219 certain disclosures of directors ' remuneration specified by law are not made; or \u2219 we have not received all the information and explanations we require for our audit . Page 6 HILLTOP FOOD GROUP LIMITED INDEPENDENT AUDITORS' REPORT TO THE MEMBERS OF HILLTOP FOOD GROUP LIMITED (CONTINUED) Responsibilities of directors As explained more fully in the Directors' responsibilities statement set out on page 3, the directors are responsible for the preparation of the financial statements and for being satisfied that they give a true and fair view, and for such internal control as the directors determine is necessary to enable the preparation of financial statements that are free from material misstatement, whether due to fraud or error. In preparing the financial statements , the directors are responsible for assessing the Company 's ability to continue as a going concern, disclosing, as applicable, matters related to going concern and using the going concern basis of accounting unless the directors either intend to liquidate the Company or to cease operations, or have no realistic alternative but to do so. Auditors' responsibilities for the audit of the financial statements Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from material misstatement, whether due to fraud or error, and to issue an Auditors' report that includes our opinion. Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in accordance with ISAs (UK) will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and are considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic decisions of users taken on the basis of these financial statements . Irregularities, including fraud, are instances of non-compliance with laws and regulations. We design procedures in line with our responsibilities, outlined above, to detect material misstatements in respect of irregularities, including fraud. The extent to which our procedures are capable of detecting irregularities, including fraud is detailed below: The audit team obtained an understanding of the legal and regulatory frameworks that are applicable to the Company and determined that the most significant are those that relate to the reporting framework (FRS102 and the Companies Act 2006), the relevant tax compliance regulations, employment law, Health and Safety Regulations and the EU General Data Protection Regulation (GDPR). We understood how the Company is complying with these frameworks by making enquiries of management and those responsible for legal and compliance procedures. We also reviewed board minutes to identify any recorded instances of irregularity or non compliance that might have a material impact on the financial statements. We assessed the susceptibility of the Company's financial statements to material misstatement, including how fraud might occur by meeting with key management to understand where they considered there was susceptibility to fraud. Based on this understanding our procedures involved enquiries of management and those charged with governance, manual journal entry testing, cashbook reviews for large and unusual items and the challenge of significant accounting estimates used in preparing the financial statements. Page 7 HILLTOP FOOD GROUP LIMITED INDEPENDENT AUDITORS' REPORT TO THE MEMBERS OF HILLTOP FOOD GROUP LIMITED (CONTINUED) Because of the inherent limitations of an audit, there is a risk that we will not detect all irregularities, including those leading to a material misstatement in the financial statements or non-compliance with regulation. This risk increases the more that compliance with a law or regulation is removed from the events and transactions reflected in the financial statements , as we will be less likely to become aware of instances of non-compliance. The risk is also greater regarding irregularities occurring due to fraud rather than error, as fraud involves intentional concealment, forgery, collusion, omission or misrepresentation. A further description of our responsibilities for the audit of the financial statements is located on the Financial Reporting Council's website at: www.frc.org.uk/auditorsresponsibilities . This description forms part of our Auditors' report . Use of our report This report is made solely to the Company 's members, as a body, in accordance with Chapter 3 of Part 16 of the Companies Act 2006 . Our audit work has been undertaken so that we might state to the Company 's members those matters we are required to state to them in an Auditors' report and for no other purpose. To the fullest extent permitted by law, we do not accept or assume responsibility to anyone other than the Company and the Company 's members, as a body, for our audit work, for this report, or for the opinions we have formed. John Fletcher BA (Hons) FCA (Senior statutory auditor) for and on behalf of WR Partners Chartered Accountants Statutory Auditors Belmont House Shrewsbury Business Park Shrewsbury Shropshire SY2 6LG 15 May 2026 Page 8 HILLTOP FOOD GROUP LIMITED STATEMENT OF COMPREHENSIVE INCOME FOR THE YEAR ENDED 31 AUGUST 2025 2025 2024 Note \u00a3 \u00a3 Turnover 4 45,436,047 44,125,077 Cost of sales ( 36,127,936 ) ( 34,440,789 ) Gross profit 9,308,111 9,684,288 Distribution costs ( 1,350,636 ) ( 1,259,121 ) Administrative expenses ( 5,547,566 ) ( 4,644,375 ) Other operating income 5 51,830 - Operating profit 6 2,461,739 3,780,792 Interest payable and similar expenses 10 ( 493,488 ) ( 350,366 ) Profit before tax 1,968,251 3,430,426 Tax on profit 11 ( 530,395 ) ( 854,350 ) Profit for the financial year 1,437,856 2,576,076 There were no recognised gains and losses for 2025 or 2024 other than those included in the statement of comprehensive income . There was no other comprehensive income for 2025 ( 2024 : \u00a3 NIL ). The notes on pages 13 to 33 form part of these financial statements . Page 9 HILLTOP FOOD GROUP LIMITED REGISTERED NUMBER: 09365028 BALANCE SHEET AS AT 31 AUGUST 2025 2025 2024 Note \u00a3 \u00a3 Fixed assets Tangible assets 13 6,583,533 5,150,947 6,583,533 5,150,947 Current assets Stocks 14 5,902,058 4,897,787 Debtors: amounts falling due within one year 15 3,505,976 4,183,083 Current asset investments 16 5,821 5,821 Cash at bank and in hand 17 139,451 409,228 9,553,306 9,495,919 Creditors: amounts falling due within one year 18 ( 9,369,366 ) ( 8,548,599 ) Net current assets 183,940 947,320 Total assets less current liabilities 6,767,473 6,098,267 Creditors: amounts falling due after more than one year 19 ( 1,351,740 ) ( 1,199,663 ) Provisions for liabilities Deferred tax 22 ( 1,206,784 ) ( 1,052,511 ) Other provisions 23 ( 75,000 ) ( 75,000 ) ( 1,281,784 ) ( 1,127,511 ) Net assets 4,133,949 3,771,093 Page 10 HILLTOP FOOD GROUP LIMITED REGISTERED NUMBER: 09365028 BALANCE SHEET (CONTINUED) AS AT 31 AUGUST 2025 2025 2024 Note \u00a3 \u00a3 Capital and reserves Called up share capital 24 1 1 Profit and loss account 25 4,133,948 3,771,092 4,133,949 3,771,093 The financial statements were approved and authorised for issue by the board and were signed on its behalf on 14 May 2026 . S E Davies Director The notes on pages 13 to 33 form part of these financial statements. Page 11 HILLTOP FOOD GROUP LIMITED STATEMENT OF CHANGES IN EQUITY FOR THE YEAR ENDED 31 AUGUST 2025 Called up share capital Profit and loss account Total equity \u00a3 \u00a3 \u00a3 At 1 September 2023 1 1,654,636 1,654,637 Comprehensive income for the year Profit for the year - 2,576,076 2,576,076 Total comprehensive income for the year - 2,576,076 2,576,076 Contributions by and distributions to owners Dividends: Equity capital - ( 459,620 ) ( 459,620 ) Total transactions with owners - ( 459,620 ) ( 459,620 ) At 1 September 2024 1 3,771,092 3,771,093 Comprehensive income for the year Profit for the year - 1,437,856 1,437,856 Total comprehensive income for the year - 1,437,856 1,437,856 Contributions by and distributions to owners Dividends: Equity capital - ( 1,075,000 ) ( 1,075,000 ) Total transactions with owners - ( 1,075,000 ) ( 1,075,000 ) At 31 August 2025 1 4,133,948 4,133,949 The notes on pages 13 to 33 form part of these financial statements . Page 12 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 1. General information Hilltop Food Group Limited, 09365028, is a private company limited by shares, incorporated in England and Wales, with its registered office and principal place of business at Vastre Industrial Estate, Hoel Vastre, Newtown, Powys, United Kingdom, SY16 1DZ. The principal activity of the Company is honey production. 2. Accounting policies 2.1 Basis of preparation of financial statements The financial statements have been prepared under the historical cost convention unless otherwise specified within these accounting policies and in accordance with Financial Reporting Standard 102, the Financial Reporting Standard applicable in the UK and the Republic of Ireland and the Companies Act 2006 . The preparation of financial statements in compliance with FRS 102 requires the use of certain critical accounting estimates. It also requires management to exercise judgement in applying the Company 's accounting policies (see note 3). The following principal accounting policies have been applied: 2.2 Financial Reporting Standard 102 - reduced disclosure exemptions The Company has taken advantage of the following disclosure exemptions in preparing these financial statements, as permitted by the FRS 102 \"The Financial Reporting Standard applicable in the UK and Republic of Ireland\": \u2219 the requirements of Section 7 Statement of Cash Flows ; \u2219 the requirements of Section 3 Financial Statement Presentation paragraph 3.17(d) ; \u2219 the requirements of Section 33 Related Party Disclosures paragraph 33.7 . This information is included in the consolidated financial statements of Davies Enterprise Holdings Ltd as at 31 August 2025 and these financial statements may be obtained from Companies House or the parent's registered office . 2.3 Going concern The Company meets its day-to-day working capital requirements through its bank facilities. The Company\u2019s forecasts and projections show that the Company should be able to operate within the level of its current facilities. After making enquiries, the directors have a reasonable expectation that the Company has adequate resources to continue in operational existence for the foreseeable future. The Company therefore continues to adopt the going concern basis in preparing its financial statements. Page 13 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 2. Accounting policies (continued) 2.4 Foreign currency translation Functional and presentation currency The Company 's functional and presentational currency is GBP . Transactions and balances Foreign currency transactions are translated into the functional currency using the spot exchange rates at the dates of the transactions. At each period end foreign currency monetary items are translated using the closing rate. Non-monetary items measured at historical cost are translated using the exchange rate at the date of the transaction and non-monetary items measured at fair value are measured using the exchange rate when fair value was determined. Foreign exchange gains and losses resulting from the settlement of transactions and from the translation at period-end exchange rates of monetary assets and liabilities denominated in foreign currencies are recognised in profit or loss except when deferred in other comprehensive income as qualifying cash flow hedges. Foreign exchange gains and losses that relate to borrowings and cash and cash equivalents are presented in the Statement of comprehensive income within 'finance income or costs'. All other foreign exchange gains and losses are presented in profit or loss within 'other operating income'. 2.5 Revenue Revenue is recognised to the extent that it is probable that the economic benefits will flow to the Company and the revenue can be reliably measured. Revenue is measured as the fair value of the consideration received or receivable, excluding discounts, rebates, value added tax and other sales taxes. The following criteria must also be met before revenue is recognised: Sale of goods Revenue from the sale of goods is recognised when all of the following conditions are satisfied: \u2219 the Company has transferred the significant risks and rewards of ownership to the buyer; \u2219 the Company retains neither continuing managerial involvement to the degree usually associated with ownership nor effective control over the goods sold; \u2219 the amount of revenue can be measured reliably; \u2219 it is probable that the Company will receive the consideration due under the transaction; and \u2219 the costs incurred or to be incurred in respect of the transaction can be measured reliably. Page 14 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 2. Accounting policies (continued) 2.6 Operating leases: the Company as lessee Rentals paid under operating leases are charged to profit or loss on a straight-line basis over the lease term. Benefits received and receivable as an incentive to sign an operating lease are recognised on a straight-line basis over the lease term, unless another systematic basis is representative of the time pattern of the lessee's benefit from the use of the leased asset. 2.7 Government grants Grants are accounted under the accruals model as permitted by FRS 102. Grants relating to expenditure on tangible fixed assets are credited to profit or loss at the same rate as the depreciation on the assets to which the grant relates. The deferred element of grants is included in creditors as deferred income. Grants of a revenue nature are recognised in the Statement of comprehensive income in the same period as the related expenditure. 2.8 Finance costs Finance costs are charged to profit or loss over the term of the debt using the effective interest method so that the amount charged is at a constant rate on the carrying amount. Issue costs are initially recognised as a reduction in the proceeds of the associated capital instrument. 2.9 Borrowing costs All borrowing costs are recognised in profit or loss in the year in which they are incurred. Page 15 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 2. Accounting policies (continued) 2.10 Pensions Defined contribution pension plan The Company operates a defined contribution plan for its employees. A defined contribution plan is a pension plan under which the Company pays fixed contributions into a separate entity. Once the contributions have been paid the Company has no further payment obligations. The contributions are recognised as an expense in profit or loss when they fall due. Amounts not paid are shown in accruals as a liability in the Balance sheet . The assets of the plan are held separately from the Company in independently administered funds. 2.11 Current and deferred taxation The tax expense for the year comprises current and deferred tax. Tax is recognised in profit or loss except that a charge attributable to an item of income and expense recognised as other comprehensive income or to an item recognised directly in equity is also recognised in other comprehensive income or directly in equity respectively. The current income tax charge is calculated on the basis of tax rates and laws that have been enacted or substantively enacted by the balance sheet date in the countries where the Company operates and generates income . Deferred tax balances are recognised in respect of all timing differences that have originated but not reversed by the balance sheet date , except that: \u2219 The recognition of deferred tax assets is limited to the extent that it is probable that they will be recovered against the reversal of deferred tax liabilities or other future taxable profits ; and \u2219 Any deferred tax balances are reversed if and when all conditions for retaining associated tax allowances have been met . Deferred tax balances are not recognised in respect of permanent differences except in respect of business combinations, when deferred tax is recognised on the differences between the fair values of assets acquired and the future tax deductions available for them and the differences between the fair values of liabilities acquired and the amount that will be assessed for tax. Deferred tax is determined using tax rates and laws that have been enacted or substantively enacted by the balance sheet date . Page 16 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 2. Accounting policies (continued) 2.12 Tangible fixed assets Tangible fixed assets under the cost model are stated at historical cost less accumulated depreciation and any accumulated impairment losses. Historical cost includes expenditure that is directly attributable to bringing the asset to the location and condition necessary for it to be capable of operating in the manner intended by management. Depreciation is charged so as to allocate the cost of assets less their residual value over their estimated useful lives, using the straight-line method . Depreciation is provided on the following basis: Freehold property - 2 % Short-term leasehold property - 14 % Plant and machinery - 15 % Motor vehicles - 25 % Fixtures and fittings - 25 % Computer equipment - 25 % Other fixed assets - The assets' residual values, useful lives and depreciation methods are reviewed, and adjusted prospectively if appropriate, or if there is an indication of a significant change since the last reporting date. Gains and losses on disposals are determined by comparing the proceeds with the carrying amount and are recognised in profit or loss. Freehold land is considered to have an indefinite useful economic life and is therefore not depreciated. Assets in the course of construction are stated at cost. These assets are not depreciated until they are available for use and are reviewed for impairment at each reporting period. 2.13 Stocks Stocks are stated at the lower of cost and net realisable value, being the estimated selling price less costs to complete and sell. Cost is based on the cost of purchase on a first in, first out basis. Work in progress and finished goods include labour and attributable overheads. At each balance sheet date , stocks are assessed for impairment. If stock is impaired, the carrying amount is reduced to its selling price less costs to complete and sell. The impairment loss is recognised immediately in profit or loss. Page 17 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 2. Accounting policies (continued) 2.14 Debtors Short-term debtors are measured at transaction price, less any impairment. Loans receivable are measured initially at fair value, net of transaction costs, and are measured subsequently at amortised cost using the effective interest method, less any impairment. The carrying amount of the trade debtors includes debtors which are subject to a factoring arrangement. Under this arrangement, the company has transferred the relevant debtors to the factor in exchange for cash and is prevented from selling and pledging the debtors. The risks and rewards related to the factored debtors are transferred under the factoring agreement. The Company has therefore de-recognised the transferred assets in their entirety from the Balance Sheet. Page 18 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 2. Accounting policies (continued) 2.15 Cash and cash equivalents Cash is represented by cash in hand and deposits with financial institutions repayable without penalty on notice of not more than 24 hours. Cash equivalents are highly liquid investments that mature in no more than three months from the date of acquisition and that are readily convertible to known amounts of cash with insignificant risk of change in value. 2.16 Creditors Short-term creditors are measured at the transaction price. Other financial liabilities, including bank loans, are measured initially at fair value, net of transaction costs, and are measured subsequently at amortised cost using the effective interest method. 2.17 Provisions for liabilities Provisions are recognised when an event has taken place that gives rise to a legal or constructive obligation, a transfer of economic benefits is probable and a reliable estimate can be made. Provisions are measured as the best estimate of the amount required to settle the obligation, taking into account the related risks and uncertainties. Increases in provisions are generally charged as an expense to profit or loss. Dilapidation provisions are established over the life of leases to cover remedial work necessary at termination under the terms of those leases. Page 19 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 2. Accounting policies (continued) 2.18 Financial instruments The Company has elected to apply the provisions of Section 11 \u201cBasic Financial Instruments\u201d of FRS 102 to all of its financial instruments. The Company has elected to apply the recognition and measurement provisions of IFRS 9 Financial Instruments (as adopted by the UK Endorsement Board) with the disclosure requirements of Sections 11 and 12 and the other presentation requirements of FRS 102. Financial instruments are recognised in the Company's Balance sheet when the Company becomes party to the contractual provisions of the instrument. Financial assets and liabilities are offset, with the net amounts presented in the financial statements, when there is a legally enforceable right to set off the recognised amounts and there is an intention to settle on a net basis or to realise the asset and settle the liability simultaneously. Basic financial assets Basic financial assets, which include trade and other receivables, cash and bank balances, are initially measured at their transaction price including transaction costs and are subsequently carried at their amortised cost using the effective interest method, less any provision for impairment, unless the arrangement constitutes a financing transaction, where the transaction is measured at the present value of the future receipts discounted at a market rate of interest. Discounting is omitted where the effect of discounting is immaterial. The Company's cash and cash equivalents, trade and most other receivables due with the operating cycle fall into this category of financial instruments. Other financial assets Other financial assets, which includes investments in equity instruments which are not classified as subsidiaries, associates or joint ventures, are initially measured at fair value, which is normally the recognised transaction price. Such assets are subsequently measured at fair value with the changes in fair value being recognised in the profit or loss. Where other financial assets are not publicly traded, hence their fair value cannot be measured reliably, they are measured at cost less impairment. Page 20 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 2. Accounting policies (continued) 2.18 Financial instruments (continued) Financial liabilities Financial liabilities and equity instruments are classified according to the substance of the contractual arrangements entered into. An equity instruments any contract that evidences a residual interest in the assets of the Company after the deduction of all its liabilities. Basic financial liabilities, which include trade and other payables, bank loans and other loans are initially measured at their transaction price after transaction costs. When this constitutes a financing transaction, whereby the debt instrument is measured at the present value of the future payments discounted at a market rate of interest. Discounting is omitted where the effect of discounting is immaterial. Debt instruments are subsequently carried at their amortised cost using the effective interest rate method. Trade payables are obligations to pay for goods and services that have been acquired in the ordinary course of business from suppliers. Trade payables are classified as current liabilities if the payment is due within one year. If not, they represent non-current liabilities. Trade payables are initially recognised at their transaction price and subsequently are measured at amortised cost using the effective interest method. Discounting is omitted where the effect of discounting is immaterial. 2.19 Dividends Equity dividends are recognised when they become legally payable. Interim equity dividends are recognised when paid. Final equity dividends are recognised when approved by the shareholders at an annual general meeting. 3. Judgements in applying accounting policies and key sources of estimation uncertainty Estimates and judgements are continually evaluated and are based on historical experience and other factors, including expectations or future events that are believed to be reasonable under the circumstances. The Company makes estimates and assumptions concerning the future. The resulting accounting estimates will, by definition, seldom equal the related actual results. In the opinion of the directors there are no estimates nor assumptions that have a significant risk of causing a material adjustment to the carrying amounts of assets and liabilities within the next financial year. Page 21 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 4. Turnover The whole of the turnover is attributable to the principal activity of the Company. Analysis of turnover by country of destination: 2025 2024 \u00a3 \u00a3 United Kingdom 42,386,776 42,127,861 Europe and Ireland 1,439,744 573,699 USA 1,609,527 1,423,517 45,436,047 44,125,077 5. Other operating income 2025 2024 \u00a3 \u00a3 Sundry income 51,830 - 51,830 - 6. Operating profit The operating profit is stated after charging: 2025 2024 \u00a3 \u00a3 Profit/(loss) on sale of tangible assets 4,029 - Exchange differences ( 1,350 ) ( 108,466 ) Other operating lease rentals 288,529 77,979 7. Auditors' remuneration 2025 2024 \u00a3 \u00a3 Fees payable to the Company's auditors for the audit of the Company's financial statements 15,000 15,695 Page 22 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 8. Employees Staff costs , including directors' remuneration, were as follows: 2025 2024 \u00a3 \u00a3 Wages and salaries 4,307,018 3,700,168 Social security costs 486,055 387,754 Cost of defined contribution scheme 374,479 292,773 5,167,552 4,380,695 The average monthly number of employees, including the directors, during the year was as follows: 2025 2024 No. No. Employees 133 138 9. Directors' remuneration 2025 2024 \u00a3 \u00a3 Directors' emoluments 148,099 163,751 Company contributions to defined contribution pension schemes 153,650 213,618 301,749 377,369 During the year retirement benefits were accruing to 3 directors (2024 - 3 ) in respect of defined contribution pension schemes. The highest paid director received remuneration of \u00a3114,514 (2024: \u00a3115,443). The value of the Company's contributions paid to a defined contribution pension scheme in respect of the highest paid director amounted to \u00a332,928 (2024: \u00a327,289). Page 23 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 10. Interest payable and similar expenses 2025 2024 \u00a3 \u00a3 Bank interest payable 14,656 113,571 Other loan interest payable 354,590 169,283 Finance leases and hire purchase contracts 87,739 67,508 Other interest payable 36,503 4 493,488 350,366 11. Taxation 2025 2024 \u00a3 \u00a3 Corporation tax Current tax on profits for the year 376,122 284,255 376,122 284,255 Total current tax 376,122 284,255 Deferred tax Origination and reversal of timing differences 154,273 570,095 Total deferred tax 154,273 570,095 Taxation on profit on ordinary activities 530,395 854,350 Page 24 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 11. Taxation (continued) Factors affecting tax charge for the year The tax assessed for the year is higher than (2024 - lower than) the standard rate of corporation tax in the UK of 25.0 % (2024 - 25.0 %) . The differences are explained below: 2025 2024 \u00a3 \u00a3 Profit on ordinary activities before tax 1,968,251 3,430,426 Profit on ordinary activities multiplied by standard rate of corporation tax in the UK of 25.0% (2024 - 25.0%) 492,063 857,607 Effects of: Expenses not deductible for tax purposes, other than goodwill amortisation and impairment 10,020 3,342 Timing differences net of movements in tax rates 33,413 ( 6,277 ) Book loss on chargeable assets 1,007 - Changes in provisions leading to an increase (decrease) in the tax charge ( 641 ) - Group relief ( 5,467 ) ( 322 ) Total tax charge for the year 530,395 854,350 Factors that may affect future tax charges There were no factors that may affect future tax charges. 12. Dividends 2025 2024 \u00a3 \u00a3 On ordinary share capital 1,075,000 459,620 1,075,000 459,620 Page 25 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 13. Tangible fixed assets Freehold property S/T leasehold property Plant and machinery Motor vehicles Fixtures and fittings Computer equipment Assets under construction Total \u00a3 \u00a3 \u00a3 \u00a3 \u00a3 \u00a3 \u00a3 \u00a3 Cost or valuation At 1 September 2024 649,158 1,698,361 5,238,126 17,651 104,910 226,699 179,175 8,114,080 Additions 719 372,949 1,222,646 - 42,482 19,280 898,050 2,556,126 Disposals - - ( 8,515 ) - ( 778 ) - - ( 9,293 ) Transfers between classes - - 179,175 - - - ( 179,175 ) - At 31 August 2025 649,877 2,071,310 6,631,432 17,651 146,614 245,979 898,050 10,660,913 Depreciation At 1 September 2024 82,072 670,337 1,970,381 17,651 58,832 163,860 - 2,963,133 Charge for the year on owned assets 14,113 257,823 792,793 - 25,960 30,047 - 1,120,736 Disposals - - ( 6,473 ) - ( 16 ) - - ( 6,489 ) At 31 August 2025 96,185 928,160 2,756,701 17,651 84,776 193,907 - 4,077,380 Net book value At 31 August 2025 553,692 1,143,150 3,874,731 - 61,838 52,072 898,050 6,583,533 At 31 August 2024 567,086 1,028,024 3,267,745 - 46,078 62,839 179,175 5,150,947 Page 26 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 13. Tangible fixed assets (continued) The net book value of assets held under finance leases or hire purchase contracts, included above, are as follows: 2025 2024 \u00a3 \u00a3 Plant and machinery 1,387,878 916,333 1,387,878 916,333 14. Stocks 2025 2024 \u00a3 \u00a3 Raw materials and consumables 3,275,711 2,015,211 Finished goods and goods for resale 2,626,347 2,882,576 5,902,058 4,897,787 Inventory is pledged as security over the revolving loan. 15. Debtors 2025 2024 \u00a3 \u00a3 Trade debtors 2,435,416 3,097,791 Amounts owed by group undertakings 301,012 276,425 Other debtors 496,240 261,585 Prepayments and accrued income 273,308 547,282 3,505,976 4,183,083 Page 27 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 16. Current asset investments 2025 2024 \u00a3 \u00a3 Listed investments 5,821 5,821 5,821 5,821 Current asset investments are held at fair value. 17. Cash and cash equivalents 2025 2024 \u00a3 \u00a3 Cash at bank and in hand 139,451 409,228 Less: bank overdrafts ( 50 ) ( 35,536 ) 139,401 373,692 Page 28 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 18. Creditors: Amounts falling due within one year 2025 2024 \u00a3 \u00a3 Bank overdrafts 50 35,536 Bank loans 1,748,174 411,234 Trade creditors 4,950,230 6,358,789 Corporation tax 376,122 284,255 Other taxation and social security 101,792 95,895 Obligations under finance lease and hire purchase contracts 372,363 338,255 Other creditors 954,800 478,843 Accruals and deferred income 865,835 545,792 9,369,366 8,548,599 19. Creditors: Amounts falling due after more than one year 2025 2024 \u00a3 \u00a3 Bank loans 424,667 457,334 Net obligations under finance leases and hire purchase contracts 780,072 580,627 Accruals and deferred income 147,001 161,702 1,351,740 1,199,663 Page 29 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 20. Loans Analysis of the maturity of loans is given below: 2025 2024 \u00a3 \u00a3 Amounts falling due within one year Bank loans 1,748,174 411,234 1,748,174 411,234 Amounts falling due 1-2 years Bank loans 32,667 32,667 32,667 32,667 Amounts falling due 2-5 years Bank loans 392,000 424,667 392,000 424,667 2,172,841 868,568 Bank loans are secured by fixed and floating charges over the Company's assets. Included within bank loans are loans issued by Santander UK PLC for \u00a3457,333. This loan is repayable by quarterly instalments with a final repayment date of August 2027. Interest is charged at a rate of 2.5% per annum at the Bank of England Base rate. Included within bank loans is a revolving facility of \u00a31.7m issued by Santander PLC secured over the stock/ trade of the business. This revolving facility is payable on demand. Interest is charged at 2.5% per annum above the Santander Base Rate. Page 30 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 21. Hire purchase and finance leases Minimum lease payments under hire purchase fall due as follows: 2025 2024 \u00a3 \u00a3 Within one year 372,363 338,255 Between 1-5 years 780,072 580,627 1,152,435 918,882 Obligations under finance lease and hire purchase contracts are secured on the assets to which they relate. 22. Deferred taxation 2025 \u00a3 At beginning of year ( 1,052,511 ) Charged to profit or loss ( 154,273 ) At end of year ( 1,206,784 ) The deferred tax balance is made up as follows: 2025 2024 \u00a3 \u00a3 Accelerated capital allowances ( 1,212,520 ) ( 1,058,888 ) Short term timing differences - unpaid pension contributions 5,736 6,377 ( 1,206,784 ) ( 1,052,511 ) Comprising: Liability ( 1,206,784 ) ( 1,052,511 ) ( 1,206,784 ) ( 1,052,511 ) Page 31 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 23. Provisions Dilapidation provision \u00a3 At 1 September 2024 75,000 At 31 August 2025 75,000 The dilapidation provision relates to the Company's warehouse leases. 24. Share capital 2025 2024 \u00a3 \u00a3 Allotted, called up and fully paid 75 (2024 - 75 ) Ordinary A shares of \u00a3 0.01 each 0.75 0.75 25 (2024 - 25 ) Ordinary B shares of \u00a3 0.01 each 0.25 0.25 1.00 1.00 25. Reserves Profit and loss account The profit and loss account represents the accumulated profits of the Company since incorporation less distributions made to shareholders. 26. Pension commitments The Company operates a defined contributions pension scheme. The assets of the scheme are held separately from those of the Company in an independently administered fund. The pension cost charge represents contributions payable by the Company to the fund and amounted to \u00a3374,479 (2024: \u00a3292,773). Contributions totaling \u00a322,943 (2024: \u00a325,507) were payable to the fund at the balance sheet date and are included in creditors. Page 32 HILLTOP FOOD GROUP LIMITED NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2025 27. Commitments under operating leases At 31 August 2025 the Company had future minimum lease payments due under non-cancellable operating leases for each of the following periods: 2025 2024 \u00a3 \u00a3 Not later than 1 year 590,685 145,203 Later than 1 year and not later than 5 years 2,507,084 398,643 Later than 5 years 1,039,958 - 4,137,727 543,846 28. Related party transactions As the Company is a wholly owned subsidiary of Davies Enterprise Holdings Limited, the Company has taken advantage of the exemption contained in FRS102 and has therefore not disclosed transactions or balances with entities which form part of the group. The financial statements of Davies Enterprise Holdings Limited, the ultimate parent Company of the group, can be obtained from Companies House. Included within other debtors is a loan due from S E Davies, Director, in the sum of \u00a3Nil (2024: \u00a354,622). 29. Controlling party The ultimate parent Company is Davies Enterprise Holdings Limited, a company incorporated in England and Wales. The Company is included within the consolidated financial statements of the ultimate parent, which can be found at Companies House or the ultimate parent's registered office of Unit 5, Dyffryn Enterprise Park, Pool Road, Newtown, Powys, SY16 3BD. S E Davies is considered to be the ultimate controlling party by virtue of his controlling shareholding in the ultimate parent company. Page 33"
+}

@@ -1,0 +1,1376 @@
+{
+ "entity": "Mash Direct Limited",
+ "facts": [
+  {
+   "name": "TurnoverRevenue",
+   "value": 32797415.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "TurnoverRevenue",
+   "value": 23950778.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "CostSales",
+   "value": 20456705.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "CostSales",
+   "value": 15328620.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "GrossProfitLoss",
+   "value": 12340710.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "GrossProfitLoss",
+   "value": 8622158.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "DistributionCosts",
+   "value": 6385425.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "DistributionCosts",
+   "value": 4772008.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "AdministrativeExpenses",
+   "value": 3785871.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "AdministrativeExpenses",
+   "value": 2511550.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "OtherOperatingIncomeFormat1",
+   "value": 201213.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "OtherOperatingIncomeFormat1",
+   "value": 111317.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "OperatingProfitLoss",
+   "value": 2370627.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "OperatingProfitLoss",
+   "value": 1449917.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "InterestIncome",
+   "value": 377071.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "InterestPayableSimilarChargesFinanceCosts",
+   "value": 917378.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "InterestPayableSimilarChargesFinanceCosts",
+   "value": 845002.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "ProfitLossOnOrdinaryActivitiesBeforeTax",
+   "value": 1830320.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "ProfitLossOnOrdinaryActivitiesBeforeTax",
+   "value": 604915.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities",
+   "value": 368515.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities",
+   "value": 211341.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "ProfitLossAttributableToOwnersParent",
+   "value": 1461805.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "ProfitLossAttributableToOwnersParent",
+   "value": 393574.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 10599107.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 11416882.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "TotalInventories",
+   "value": 1191624.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "TotalInventories",
+   "value": 976508.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "TradeDebtorsTradeReceivables",
+   "value": 5636834.0,
+   "period": "2025-12-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "TradeDebtorsTradeReceivables",
+   "value": 5460865.0,
+   "period": "2024-12-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "TradeDebtorsTradeReceivables",
+   "value": 5454001.0,
+   "period": "2025-12-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "TradeDebtorsTradeReceivables",
+   "value": 5009940.0,
+   "period": "2024-12-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "CashOnHand",
+   "value": 55828.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "CashOnHand",
+   "value": 665121.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "CurrentAssets",
+   "value": 12338287.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "CurrentAssets",
+   "value": 12112434.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "NetCurrentAssetsLiabilities",
+   "value": -832852.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "NetCurrentAssetsLiabilities",
+   "value": -2786433.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "TotalAssetsLessCurrentLiabilities",
+   "value": 9766255.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "TotalAssetsLessCurrentLiabilities",
+   "value": 8630449.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "ProvisionsForLiabilitiesBalanceSheetSubtotal",
+   "value": 579359.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "ProvisionsForLiabilitiesBalanceSheetSubtotal",
+   "value": 300550.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "GovernmentGrantsPayable",
+   "value": 400547.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "GovernmentGrantsPayable",
+   "value": 526176.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "NetAssetsLiabilities",
+   "value": 4810480.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "NetAssetsLiabilities",
+   "value": 3688675.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "Equity",
+   "value": 72000.0,
+   "period": "2025-12-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 72000.0,
+   "period": "2024-12-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 4738480.0,
+   "period": "2025-12-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 4810480.0,
+   "period": "2025-12-31",
+   "dims": [
+    "EquityClassesDimension=TotalEquityAttributableToOwnersParentBeforeNon-controllingInterests"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 3688675.0,
+   "period": "2024-12-31",
+   "dims": [
+    "EquityClassesDimension=TotalEquityAttributableToOwnersParentBeforeNon-controllingInterests"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 3774175.0,
+   "period": "2024-12-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "ProfitLoss",
+   "value": -157500.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": [
+    "RestatementsFirstTimeAdoptionDimension=PriorPeriodErrorIncreaseDecrease"
+   ]
+  },
+  {
+   "name": "ProfitLoss",
+   "value": 1461805.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 4738480.0,
+   "period": "2025-12-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "ProfitLoss",
+   "value": 1461805.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "ProfitLoss",
+   "value": 393574.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "InterestReceivedClassifiedAsOperatingActivities",
+   "value": 377071.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "InterestExpense",
+   "value": 917378.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "InterestExpense",
+   "value": 845002.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities",
+   "value": 368515.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities",
+   "value": 211341.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "GainLossInCashFlowsFromChangeInInventories",
+   "value": -215116.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "GainLossInCashFlowsFromChangeInInventories",
+   "value": -141378.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "GainLossInCashFlowsFromChangeInTradeDebtorsTradeReceivables",
+   "value": -505305.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "GainLossInCashFlowsFromChangeInTradeDebtorsTradeReceivables",
+   "value": -537589.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "GainLossInCashFlowsFromChangeInTradeCreditorsTradePayables",
+   "value": -851364.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "GainLossInCashFlowsFromChangeInTradeCreditorsTradePayables",
+   "value": 15517.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "InterestPaidClassifiedAsOperatingActivities",
+   "value": 917378.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "InterestPaidClassifiedAsOperatingActivities",
+   "value": 845002.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "IncomeTaxesPaidRefundClassifiedAsOperatingActivities",
+   "value": 206.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "NetCashGeneratedFromOperations",
+   "value": 910741.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "NetCashGeneratedFromOperations",
+   "value": 1235392.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "InterestReceivedClassifiedAsInvestingActivities",
+   "value": 377071.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "PurchasePropertyPlantEquipment",
+   "value": 341949.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "PurchasePropertyPlantEquipment",
+   "value": 513270.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "ProceedsFromSalesPropertyPlantEquipment",
+   "value": 23583.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "ProceedsFromSalesPropertyPlantEquipment",
+   "value": 86000.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "NetCashFlowsFromUsedInInvestingActivities",
+   "value": 58705.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "NetCashFlowsFromUsedInInvestingActivities",
+   "value": -427270.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "PaymentsFinanceLeaseLiabilitiesClassifiedAsFinancingActivities",
+   "value": 337297.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "PaymentsFinanceLeaseLiabilitiesClassifiedAsFinancingActivities",
+   "value": 227869.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "DividendsPaidClassifiedAsFinancingActivities",
+   "value": 340000.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "DividendsPaidClassifiedAsFinancingActivities",
+   "value": 176325.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "NetCashFlowsFromUsedInFinancingActivities",
+   "value": -616759.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "NetCashFlowsFromUsedInFinancingActivities",
+   "value": -1530537.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "IncreaseDecreaseInCashCashEquivalentsAfterForeignExchangeDifferencesChangesInConsolidation",
+   "value": 352687.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "IncreaseDecreaseInCashCashEquivalentsAfterForeignExchangeDifferencesChangesInConsolidation",
+   "value": -722415.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "CashCashEquivalents",
+   "value": 6255372.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "CashCashEquivalents",
+   "value": 5532957.0,
+   "period": "2024-02-29",
+   "dims": []
+  },
+  {
+   "name": "CashCashEquivalents",
+   "value": -5902685.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "CashCashEquivalents",
+   "value": 6255372.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "DepreciationExpensePropertyPlantEquipment",
+   "value": 1217498.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=TotalPropertyPlantEquipmentOtherThanExplorationEvaluationAssets"
+   ]
+  },
+  {
+   "name": "DepreciationExpensePropertyPlantEquipment",
+   "value": 991064.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=TotalPropertyPlantEquipmentOtherThanExplorationEvaluationAssets"
+   ]
+  },
+  {
+   "name": "ForeignExchangeGainLossOnFinancialInstrumentsHeldForTrading",
+   "value": 7268.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "ForeignExchangeGainLossOnFinancialInstrumentsHeldForTrading",
+   "value": 29325.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "AuditFeesExpenses",
+   "value": 17500.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "AuditFeesExpenses",
+   "value": 17000.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "GovernmentGrantIncome",
+   "value": 17897.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "GovernmentGrantIncome",
+   "value": 5674.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "AmortisationGovernmentGrants",
+   "value": 183316.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "AmortisationGovernmentGrants",
+   "value": 105643.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "OtherInterestReceivableSimilarIncomeFinanceIncome",
+   "value": 377071.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "InterestExpense",
+   "value": 917378.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "InterestExpense",
+   "value": 845002.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "AdministrationSupportAverageNumberEmployees",
+   "value": 14.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "AdministrationSupportAverageNumberEmployees",
+   "value": 17.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "ProductionAverageNumberEmployees",
+   "value": 194.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "ProductionAverageNumberEmployees",
+   "value": 164.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "DistributionAverageNumberEmployees",
+   "value": 12.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "DistributionAverageNumberEmployees",
+   "value": 15.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "AverageNumberEmployeesDuringPeriod",
+   "value": 220.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "AverageNumberEmployeesDuringPeriod",
+   "value": 196.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "WagesSalariesIncludingRedundancyCosts",
+   "value": 7202308.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "WagesSalariesIncludingRedundancyCosts",
+   "value": 5110799.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "SocialSecurityCosts",
+   "value": 771407.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "SocialSecurityCosts",
+   "value": 404281.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "PensionOtherPost-employmentBenefitCostsOtherPensionCosts",
+   "value": 92619.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "PensionOtherPost-employmentBenefitCostsOtherPensionCosts",
+   "value": 62975.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "StaffCostsEmployeeBenefitsExpense",
+   "value": 8066334.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "StaffCostsEmployeeBenefitsExpense",
+   "value": 5578055.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "CurrentTaxForPeriod",
+   "value": 224610.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "IncreaseDecreaseInCurrentTaxFromAdjustmentForPriorPeriods",
+   "value": -82405.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "TotalCurrentTaxExpenseCredit",
+   "value": 142205.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "TotalDeferredTaxExpenseCredit",
+   "value": 226310.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "TotalDeferredTaxExpenseCredit",
+   "value": 211341.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities",
+   "value": 368515.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities",
+   "value": 211341.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "ProfitLossOnOrdinaryActivitiesBeforeTax",
+   "value": 1830320.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "ProfitLossOnOrdinaryActivitiesBeforeTax",
+   "value": 604915.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "TaxExpenseCreditApplicableTaxRate",
+   "value": 457580.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "TaxExpenseCreditApplicableTaxRate",
+   "value": 151229.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "TaxDecreaseFromUtilisationTaxLosses",
+   "value": 276671.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "TaxDecreaseFromUtilisationTaxLosses",
+   "value": 165561.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "TotalDeferredTaxExpenseCredit",
+   "value": 226310.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "TotalDeferredTaxExpenseCredit",
+   "value": 211341.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "TaxDecreaseIncreaseFromEffectTaxIncentives",
+   "value": -4768.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "TaxIncreaseDecreaseFromEffectDifferentUKTaxRatesOnSomeEarnings",
+   "value": 31407.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "TaxIncreaseDecreaseFromEffectDifferentUKTaxRatesOnSomeEarnings",
+   "value": 26411.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 27543707.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "TotalAdditionsIncludingFromBusinessCombinationsPropertyPlantEquipment",
+   "value": 418607.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "DisposalsPropertyPlantEquipment",
+   "value": 60351.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 27901963.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 16126825.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "IncreaseFromDepreciationChargeForYearPropertyPlantEquipment",
+   "value": 1217498.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "DisposalsDecreaseInDepreciationImpairmentPropertyPlantEquipment",
+   "value": 41467.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 17302856.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 10599107.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 11416882.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "FinishedGoods",
+   "value": 240576.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "FinishedGoods",
+   "value": 208116.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "TotalInventories",
+   "value": 1191624.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "TotalInventories",
+   "value": 976508.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "TradeDebtorsTradeReceivables",
+   "value": 4994288.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "TradeDebtorsTradeReceivables",
+   "value": 4567573.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "PrepaymentsAccruedIncome",
+   "value": 52994.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "PrepaymentsAccruedIncome",
+   "value": 51312.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "Debtors",
+   "value": 11090835.0,
+   "period": "2025-12-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "Debtors",
+   "value": 10470805.0,
+   "period": "2024-12-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "BankOverdrafts",
+   "value": 5958513.0,
+   "period": "2025-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "BankOverdrafts",
+   "value": 6920493.0,
+   "period": "2024-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 1285065.0,
+   "period": "2025-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 1368986.0,
+   "period": "2024-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 374017.0,
+   "period": "2025-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 351018.0,
+   "period": "2024-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "TradeCreditorsTradePayables",
+   "value": 3785012.0,
+   "period": "2025-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "TradeCreditorsTradePayables",
+   "value": 4034001.0,
+   "period": "2024-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "OtherTaxationSocialSecurityPayable",
+   "value": 350464.0,
+   "period": "2025-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "OtherTaxationSocialSecurityPayable",
+   "value": 509278.0,
+   "period": "2024-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "OtherCreditors",
+   "value": 215106.0,
+   "period": "2025-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "OtherCreditors",
+   "value": 285611.0,
+   "period": "2024-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "AccruedLiabilities",
+   "value": 1119614.0,
+   "period": "2025-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "AccruedLiabilities",
+   "value": 1288231.0,
+   "period": "2024-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 3535371.0,
+   "period": "2025-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=AfterOneYear"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 3390912.0,
+   "period": "2024-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=AfterOneYear"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 440498.0,
+   "period": "2025-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=AfterOneYear"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 724136.0,
+   "period": "2024-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=AfterOneYear"
+   ]
+  },
+  {
+   "name": "BankBorrowingsOverdrafts",
+   "value": 7243578.0,
+   "period": "2025-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "BankBorrowingsOverdrafts",
+   "value": 8289479.0,
+   "period": "2024-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 1160310.0,
+   "period": "2025-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=BetweenOneTwoYears"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": -1160310.0,
+   "period": "2024-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=BetweenOneTwoYears"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 2375061.0,
+   "period": "2025-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=BetweenTwoFiveYears"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 1084423.0,
+   "period": "2024-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=BetweenTwoFiveYears"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 1146179.0,
+   "period": "2024-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=MoreThanFiveYears"
+   ]
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 10778949.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "BankBorrowings",
+   "value": 11680391.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 440498.0,
+   "period": "2025-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=BetweenOneFiveYears"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 724136.0,
+   "period": "2024-12-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=BetweenOneFiveYears"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 814515.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 1075154.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "DeferredTaxLiabilities",
+   "value": 586979.0,
+   "period": "2025-12-31",
+   "dims": [
+    "DeferredTaxAssetLiabilityClassesDimension=AcceleratedTaxDepreciationDeferredTax"
+   ]
+  },
+  {
+   "name": "DeferredTaxLiabilities",
+   "value": -7620.0,
+   "period": "2025-12-31",
+   "dims": [
+    "DeferredTaxAssetLiabilityClassesDimension=OtherDeferredTax"
+   ]
+  },
+  {
+   "name": "Provisions",
+   "value": 579359.0,
+   "period": "2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "Provisions",
+   "value": 300550.0,
+   "period": "2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "NumberSharesIssuedFullyPaid",
+   "value": 28800.0,
+   "period": "2025-12-31",
+   "dims": [
+    "EntityShareClassesDimension=OrdinaryShareClass1"
+   ]
+  },
+  {
+   "name": "ParValueShare",
+   "value": 1.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": [
+    "EntityShareClassesDimension=OrdinaryShareClass1"
+   ]
+  },
+  {
+   "name": "NumberSharesIssuedFullyPaid",
+   "value": 28800.0,
+   "period": "2025-12-31",
+   "dims": [
+    "EntityShareClassesDimension=OrdinaryShareClass2"
+   ]
+  },
+  {
+   "name": "ParValueShare",
+   "value": 1.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": [
+    "EntityShareClassesDimension=OrdinaryShareClass2"
+   ]
+  },
+  {
+   "name": "NumberSharesIssuedFullyPaid",
+   "value": 7200.0,
+   "period": "2025-12-31",
+   "dims": [
+    "EntityShareClassesDimension=OrdinaryShareClass3"
+   ]
+  },
+  {
+   "name": "ParValueShare",
+   "value": 1.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": [
+    "EntityShareClassesDimension=OrdinaryShareClass3"
+   ]
+  },
+  {
+   "name": "NumberSharesIssuedFullyPaid",
+   "value": 7200.0,
+   "period": "2025-12-31",
+   "dims": [
+    "EntityShareClassesDimension=OrdinaryShareClass4"
+   ]
+  },
+  {
+   "name": "ParValueShare",
+   "value": 1.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": [
+    "EntityShareClassesDimension=OrdinaryShareClass4"
+   ]
+  },
+  {
+   "name": "DirectorRemuneration",
+   "value": 223439.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "DirectorRemuneration",
+   "value": 73500.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "CompanyContributionsToMoneyPurchasePlansDirectors",
+   "value": 36004.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "CompanyContributionsToMoneyPurchasePlansDirectors",
+   "value": 19955.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "NumberDirectorsAccruingBenefitsUnderMoneyPurchaseScheme",
+   "value": 3.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "NumberDirectorsAccruingBenefitsUnderMoneyPurchaseScheme",
+   "value": 3.0,
+   "period": "2024-03-01..2024-12-31",
+   "dims": []
+  },
+  {
+   "name": "AdvancesCreditsDirectors",
+   "value": 57501.0,
+   "period": "2024-12-31",
+   "dims": [
+    "EntityOfficersDimension=Director3"
+   ]
+  },
+  {
+   "name": "IncreaseDecreaseInNetDebtFromCashFlows",
+   "value": -276759.0,
+   "period": "2025-01-01..2025-12-31",
+   "dims": []
+  },
+  {
+   "name": "NetDebtFunds",
+   "value": 11537636.0,
+   "period": "2025-12-31",
+   "dims": []
+  }
+ ],
+ "text": "Company Registration Number: NI049100 Mash Direct Limited Reports and Financial Statements for the financial year ended 31 December 2025 Mash Direct Limited Directors and Other Information Directors Jack Hamilton Lance Hamilton Robert Martin Hamilton Tracy Hamilton Desmond Ferris (Appointed 1 June 2025) Stanley James Hill (Resigned 9 October 2025) Gary John Armstrong (Resigned 31 January 2025) Declan Canavan (Appointed 3 September 2026) Company Registration Number NI049100 Registered Office and Business Address Ballyrainey House 81 Ballyrainey Road Comber Down BT23 5JU Northern Ireland Independent Auditors HCA Chartered Accountants Ltd Chartered Accountants and Statutory Auditors 12 Cromac Place, The Gasworks, Belfast BT7 2JB Bankers Ulster Bank 11-16 Donegall Square East Belfast BT1 5UB HSBC 25-29 Royal Avenue Belfast BT1 1FB Danske Bank Donegall Square West Belfast BT1 6JS Solicitors Joseph F. McCollum & Co. 52 Regent Street Newtownards Down BT23 4LP Carson McDowell LLP Murray House 4 Murray Street Belfast BT1 6DN Mash Direct Limited Strategic Report for the financial year ended 31 December 2025 The directors present their strategic report on the company for the financial year ended 31 December 2025. Introduction The principal activities of the company during the year were those of the manufacture and distribution of mashed potato and other vegetables to the wholesale and retail markets. This report outlines the Company\u2019s financial and operational performance over the past year, reflecting both the challenges of an inflationary and competitive retail environment as well as the significant progress made in strengthening the Company\u2019s financial position. The Directors are pleased to report a much stronger set of results for the financial year ended December 2025, compared with the period ended December 2024. The Company has successfully implemented key strategic initiatives to drive profitability, enhance efficiency, and accelerate long-term growth in the upcoming periods. Financial Performance and Business Review Mash Direct Limited delivered turnover of \u00a332.80 million for the year ended December 2025, a 14.1% increase from turnover in the ten month period to December 2024, on a pro-rata basis. This growth was driven by a combination of: \u2022 Expanding retail and foodservice distribution in Great Britain and Northern Ireland. \u2022 New product launches targeting evolving consumer preferences. \u2022 Brand-building campaigns that reinforced Mash Direct Limited\u2019s market position. Key Performance Indicators, including EBITDA and profitability The Company significantly improved EBITDA to \u00a33.400m for the year ended December 2025, compared with \u00a32.413m in the ten months to December 2024. EBITDA as a percentage of sales rose to 10.4%, reflecting the continued success of cost efficiency measures and range optimisation. The net result showed a profit after tax for the year of \u00a31.462m, representing a major improvement from the \u00a30.394m profit after tax in the ten months to December 2024. These improvements are expected to continue in future periods. Key Risks Addressed in FY25 Key risks addressed in the period included: \u2022 Cost Inflation & Supply Chain Disruptions \u2013 Managed through a short supply chain of local farms, improved procurement, supplier negotiations, and efficiency-driven cost reductions. \u2022 Retail Price Pressure \u2013 Countered by innovation-led differentiation. \u2022 FX Exposure \u2013 Proactively managed through currency hedging and localised pricing strategies for export markets. \u2022 Agricultural Supply Risks \u2013 the Company mitigated risks by securing diversified local suppliers and maintaining buffer stock of key ingredients. Capital Investment Mash Direct Limited invested \u00a3419k in capital expenditure to modernise production facilities and enhance efficiencies. These investments included: \u2022 Upgrading processing machinery to improve throughput and reduce waste. \u2022 Introducing automation initiatives to drive long-term cost savings. Brand and Recognition New product development remained central to the company\u2019s commercial strategy. The launch of Skin-On-Wedges extended the gluten-free convenience range and was recognised with a Gold Award in the Ready to Cook category at the FreeFrom Awards in Ireland in 2025. The Potato, Cheese and Onion Croquettes also won Gold at the Free From Awards 2025 (UK) in the Sides and Light Meals Category. These awards validate the quality and innovation credentials of the range and support listings conversations with retail buyers. During the year, the brand expanded significantly across retail and food service markets with a 14.1% increase in turnover compared to the period ended December 2024. Tracy Hamilton MBE, Director and President of the Company, was honoured with the Lifetime Achievement Award at the 2025 Belfast Telegraph Ulster Grocer Awards, in recognition of her contribution to Northern Ireland\u2019s agri-food sector. This recognition reflects the values and reputation of the business as a whole. Future Outlook Trading in the early months of 2026 has been strong, with volume and margin performance ahead of prior year. The company enters into the new financial year with an expanded distribution base, an improved cost structure and a product range that continues to win external validation through multiple industry awards. The financial year ended December 2025 marks a stronger financial performance for the Company. The Company\u2019s strategic focus areas for 2026 include: \u2022 Continued sales growth, driven by expanded distribution and customer partnerships. \u2022 Increased automation and cost control, optimising factory operations. The Board remains confident in the Company\u2019s long-term growth trajectory. The results for the financial year ending 31 December 2025 demonstrate that the strategy is working. The Directors thank all employees, customers, and stakeholders for their continued support. On behalf of the board ___________________________ Jack Hamilton Director 30 September 2026 Mash Direct Limited Directors' Report for the financial year ended 31 December 2025 The directors present their report and the audited financial statements for the financial year ended 31 December 2025. Principal Activity The principal activity of the company is the manufacture and distribution of mashed potato and other vegetables to the wholesale and retail markets. Principal Risks and Uncertainties The directors consider the principal risks and uncertainties facing the company to be: Amounts owed by MH Farms Limited. The company is owed \u00a35,636,834 by MH Farms Limited, a company under common control. Recovery depends on the continuation of the service arrangements between the companies and on MH Farms Limited's trading performance, which is affected by crop yields, weather and vegetable prices. The directors monitor the balance against projections (notes 6 and 17). Financing and covenants. The company relies on bank facilities. Its HSBC overdraft facilities have been renewed to 31 July 2027. In September 2026 the company had credit approval for new facilities with another lender, subject to final documentation. The new facilities carry financial covenants, which the directors monitor against forecasts (note 5). Customer concentration and retail pricing. A significant share of sales is made to major retail customers. Retailer pricing and promotional terms affect margins. The company manages this through product innovation and customer partnerships. Input costs and supply. Costs of vegetables, packaging, energy and labour can rise faster than selling prices, and crop supply depends on weather. The company manages this through a short local supply chain, supplier negotiation and efficiency measures. Foreign exchange. Some sales and borrowings are in euro. The company manages this through pricing for export markets. Results and Dividends The profit for the financial year after providing for depreciation and taxation amounted to \u00a31,461,805 (2024 - \u00a3393,574). The directors have paid an interim dividend amounting to \u00a3340,000 and they do not recommend payment of a final dividend. Directors The directors who served during the financial year are as follows: Jack Hamilton Lance Hamilton Robert Martin Hamilton Tracy Hamilton Desmond Ferris (Appointed 1 June 2025) Stanley James Hill (Resigned 9 October 2025) Gary John Armstrong (Resigned 31 January 2025) Declan Canavan (Appointed 3 September 2026) There were no changes in shareholdings between 31 December 2025 and the date of signing the financial statements. Future Developments Future developments are set out in the Strategic Report. Employees are kept as fully informed as practicable about developments within the business. Political Contributions The company did not make any political donations in the current or comparative year. Statement of Directors' Responsibilities The directors are responsible for preparing the Strategic Report, Directors' Report and the financial statements in accordance with applicable law and regulations. Company law requires the directors to prepare financial statements for each financial year. Under that law the directors have elected to prepare the financial statements in accordance with United Kingdom Generally Accepted Accounting Practice (United Kingdom Accounting Standards and applicable law) including FRS 102 \u201cThe Financial Reporting Standard applicable in the UK and Republic of Ireland\u201d. Under company law the directors must not approve the financial statements unless they are satisfied that they give a true and fair view of the state of affairs of the company and of the profit or loss of the company for that period. In preparing these financial statements, the directors are required to: \u25a0select suitable accounting policies and apply them consistently; \u25a0make judgements and accounting estimates that are reasonable and prudent; \u25a0prepare the financial statements on the going concern basis unless it is inappropriate to presume that the company will continue in business. The directors are responsible for keeping adequate accounting records that are sufficient to show and explain the company's transactions and disclose with reasonable accuracy at any time the financial position of the company and enable them to ensure that the financial statements comply with the Companies Act 2006. They are also responsible for safeguarding the assets of the company and hence for taking reasonable steps for the prevention and detection of fraud and other irregularities. Disclosure of Information to Auditor Each persons who are directors at the date of approval of this report confirms that: In so far as the directors are aware: \u25a0there is no relevant audit information (information needed by the company's auditor in connection with preparing the auditor's report) of which the company's auditor is unaware, and \u25a0the directors have taken all the steps that they ought to have taken to make themselves aware of any relevant audit information and to establish that the company's auditor is aware of that information. Auditors The auditors, HCA Chartered Accountants Ltd, (Chartered Accountants) have indicated their willingness to continue in office in accordance with the provisions of Section 487 of the Companies Act 2006. Going Concern The directors have a reasonable expectation that the company has adequate resources to continue in operational existence for the foreseeable future. Accordingly, the financial statements have been prepared on a going concern basis. During the year ended 31 December 2025, the business continued in profitability, driven by a focused strategy and material improvements in operational performance. A key indicator of this improvement has been a sustained uplift in EBITDA. This reflects improved margin control, cost discipline, and a renewed focus on high-performing product lines and routes to market. The company's overdraft facilities with HSBC UK Bank plc have been renewed to 31 July 2027. In September 2026 the company obtained credit approval from another lender to refinance its facilities. The new facilities are subject to final documentation, which had not been completed at the date of approval of these financial statements. The directors have prepared forecasts for the period to December 2027, reflecting trading to August 2026 and the new facilities, which show the company operating within its facilities throughout that period. Further details are given in note 5 to the financial statements. In light of these factors, the directors believe there are no material uncertainties that cast significant doubt over the company\u2019s ability to continue as a going concern. Research and Development The company carries out research and development into new products and processes, including recipe development, product reformulation and process improvement. Financial Risk Management The company's principal financial instruments are bank loans, overdrafts, invoice discounting and hire purchase contracts, used to finance its operations, together with trade debtors and trade creditors arising from its trade. The directors' objective is to maintain adequate funding while managing the following risks: Credit risk. Credit risk arises mainly on trade debtors and on the amounts owed by MH Farms Limited. Trade customers are mainly established retailers and are subject to credit limits and regular review. Liquidity and cash flow risk. The company manages liquidity through cash flow forecasting and its bank, invoice discounting and hire purchase facilities. Interest rate risk. Borrowings are at a mixture of variable and fixed rates. The directors keep the exposure under review. Price risk. The company is exposed to changes in the price of vegetables, packaging and energy, which it manages as described in the strategic report. On behalf of the board ___________________________ Jack Hamilton Director 30 September 2026 Independent Auditor's Report to the Shareholders of Mash Direct Limited Report on the audit of the financial statements Opinion We have audited the financial statements of Mash Direct Limited ('the company') for the financial year ended 31 December 2025 which comprise the Income Statement, the Statement of Financial Position, the Statement of Changes in Equity, the Statement of Cash Flows and the related notes to the financial statements, including significant accounting policies set out in note 2. The financial reporting framework that has been applied in their preparation is applicable Law and United Kingdom Accounting Standards, including FRS 102 \u201cThe Financial Reporting Standard applicable in the UK and Republic of Ireland\u201d (United Kingdom Generally Accepted Accounting Practice). In our opinion the financial statements: \u25a0give a true and fair view of the state of the company's affairs as at 31 December 2025 and of its profit for the financial year then ended; \u25a0have been properly prepared in accordance with United Kingdom Generally Accepted Accounting Practice; and \u25a0have been prepared in accordance with the requirements of the Companies Act 2006. Basis for opinion We conducted our audit in accordance with International Standards on Auditing (UK) (ISAs (UK)) and applicable law. Our responsibilities under those standards are further described in the Auditor's responsibilities for the audit of the financial statements section of our report. We are independent of the company in accordance with the ethical requirements that are relevant to our audit of the financial statements in the UK, including the FRC's Ethical Standard, and we have fulfilled our other ethical responsibilities in accordance with these requirements. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion. Conclusions relating to going concern In auditing the financial statements, we have concluded that the directors' use of the going concern basis of accounting in the preparation of the financial statements is appropriate. Based on the work we have performed, we have not identified any material uncertainties relating to events or conditions that, individually or collectively, may cast significant doubt on the company's ability to continue as a going concern for a period of at least twelve months from the date when the financial statements are authorised for issue. Our responsibilities and the responsibilities of the directors with respect to going concern are described in the relevant sections of this report. Other Information The other information comprises the information included in the annual report other than the financial statements and our Auditor's Report thereon. The directors are responsible for the other information contained within the annual report. Our opinion on the financial statements does not cover the other information and, except to the extent otherwise explicitly stated in our report, we do not express any form of assurance conclusion thereon. Our responsibility is to read the other information and, in doing so, consider whether the other information is materially inconsistent with the financial statements or our knowledge obtained in the course of the audit, or otherwise appears to be materially misstated. If we identify such material inconsistencies or apparent material misstatements, we are required to determine whether this gives rise to a material misstatement in the financial statements themselves. If, based on the work we have performed, we conclude that there is a material misstatement of this other information, we are required to report that fact. We have nothing to report in this regard. Opinion on other matters prescribed by the Companies Act 2006 In our opinion, based on the work undertaken in the course of the audit: \u25a0 the information given in the Strategic Report and the Directors' Report for the financial year for which the financial statements are prepared is consistent with the financial statements; and \u25a0 the Strategic Report and the Directors' Report have been prepared in accordance with applicable legal requirements. Matters on which we are required to report by exception In the light of our knowledge and understanding of the company and its environment obtained in the course of the audit, we have not identified any material misstatements in the Strategic Report and the Directors' Report. We have nothing to report in respect of the following matters where the Companies Act 2006 requires us to report to you if, in our opinion: \u25a0 adequate accounting records have not been kept; or \u25a0 the financial statements are not in agreement with the accounting records and returns; or \u25a0 certain disclosures of directors' remuneration specified by law are not made; or \u25a0 we have not received all the information and explanations we require for our audit. Responsibilities of directors for the financial statements The directors are responsible for the preparation of the financial statements and for being satisfied that they give a true and fair view, and for such internal control as they determine is necessary to enable the preparation of financial statements that are free from material misstatement, whether due to fraud or error. In preparing the financial statements, the directors are responsible for assessing the company's ability to continue as a going concern, disclosing, as applicable, matters related to going concern and using the going concern basis of accounting unless the directors either intend to liquidate the company or to cease operations, or has no realistic alternative but to do so. Auditor's responsibilities for the audit of the financial statements Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from material misstatement, whether due to fraud or error, and to issue an Auditor's Report that includes our opinion. Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in accordance with ISAs (UK) will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and are considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic decisions of users taken on the basis of these financial statements. Irregularities, including fraud, are instances of non-compliance with laws and regulations. We design procedures in line with our responsibilities, outlined above, to detect material misstatements in respect of irregularities, including fraud. The extent to which our procedures are capable of detecting irregularities, including fraud is detailed below: Our audit was conducted with professional scepticism and applied the sampling and testing procedures required by International Standards on Auditing. We recognise, however, that audit procedures are inherently limited, and that the further removed potential non-compliance with laws and regulations is from the events and transactions reflected in the financial statements, the less likely it is that such non-compliance will be detected during the course of our audit. In planning and performing our work, we considered the nature of the company's industry and its control environment. We enquired of management as to their identification and assessment of the risks of irregularities, and reviewed the company's policies relating to compliance with laws and regulations and to fraud. We also obtained an understanding of the legal and regulatory frameworks within which the company operates and identified the key laws and regulations relevant to the audit. These comprised, firstly, those having a direct effect on the determination of material amounts and disclosures in the financial statements, including the UK Companies Act, pensions legislation and tax legislation; and, secondly, those without a direct impact on the financial statements but with which compliance may be fundamental to the company's ability to operate or to avoid a material penalty, including UK employment, health and safety, manufacturing and transport laws. We identified the following areas as having a potential higher risk of material misstatement, including fraud, and tailored our audit testing accordingly: 1. Management override of controls - We tested the appropriateness of journal entries and other adjustments, with particular focus on manual postings. We also evaluated significant accounting estimates for indicators of management bias and reviewed the business rationale of any significant unusual transactions. 2. Revenue recognition - We assessed the design and implementation of the key controls over revenue recognition and performed cut-off testing on a sample of invoices around the year end, tracing these to despatch records to confirm revenue was recognised in the correct period. We also carried out specific procedures over the timing of sales credit notes. 3. Related party transactions - We assessed the design and implementation of the key controls over related party transactions, agreed balances to the related parties' records and reconciled them at the reporting date, and performed procedures to assess the completeness of related party disclosures. 4. Going concern - We reviewed management's cash flow forecasts and the underlying assumptions covering the period of assessment, and considered the status of the company's financing arrangements and the availability of facilities. 5. Other areas of higher risk addressed - We also performed tailored procedures over the carrying value and existence of fixed assets, and the assessment of stock provisioning. In addition to the procedures described above, we examined supporting documentation to assess any non-compliance with relevant laws and regulations, made enquiries of management and the directors as well as external legal counsel regarding any actual or potential litigation or claims, and reviewed the company's control environment, including the key controls over creditors. A further description of our responsibilities for the audit of the financial statements is located on the Financial Reporting Council's website at: <www.frc.org.uk/auditorsresponsibilities>. This description forms part of our Auditor's Report. Use of our report This report is made solely to the company's members, as a body, in accordance with Chapter 3 of Part 16 of the Companies Act 2006. Our audit work has been undertaken so that we might state to the company's members those matters we are required to state to them in an auditor's report and for no other purpose. To the fullest extent permitted by law, we do not accept or assume responsibility to anyone other than the company and the company's members as a body, for our audit work, for this report, or for the opinions we have formed. __________________________________ Brian Hegarty (Senior Statutory Auditor) for and on behalf of HCA CHARTERED ACCOUNTANTS LTD Chartered Accountants and Statutory Auditors 12 Cromac Place, The Gasworks, Belfast BT7 2JB 30 September 2026 Mash Direct Limited Income Statement for the financial year ended 31 December 2025 2025 2024 Notes \u00a3 \u00a3 as restated Turnover 7 32,797,415 23,950,778 Cost of sales ( 20,456,705 ) ( 15,328,620 ) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Gross profit 12,340,710 8,622,158 Distribution costs ( 6,385,425 ) ( 4,772,008 ) Administrative expenses ( 3,785,871 ) ( 2,511,550 ) Other operating income 201,213 111,317 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Operating profit 8 2,370,627 1,449,917 Interest receivable and similar income 9 377,071 - Interest payable and similar expenses 10 ( 917,378 ) ( 845,002 ) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Profit before taxation 1,830,320 604,915 Tax on profit 12 ( 368,515 ) ( 211,341 ) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Profit for the financial year 1,461,805 393,574 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 Mash Direct Limited Company Registration Number: NI049100 Statement of Financial Position as at 31 December 2025 2025 2024 Notes \u00a3 \u00a3 as restated Non-Current Assets Property, plant and equipment 15 10,599,107 11,416,882 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Current Assets Stocks 16 1,191,624 976,508 Debtors 17 - amounts falling due after more than one year 5,636,834 5,460,865 - amounts falling due within one year 5,454,001 5,009,940 Cash and cash equivalents 18 55,828 665,121 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 12,338,287 12,112,434 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Creditors: amounts falling due within one year 19 (13,171,139) (14,898,867) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Net Current Liabilities ( 832,852 ) ( 2,786,433 ) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Total Assets less Current Liabilities 9,766,255 8,630,449 Creditors: amounts falling due after more than one year 20 (3,975,869) (4,115,048) Provisions for liabilities 21 ( 579,359 ) ( 300,550 ) Government grants 24 ( 400,547 ) ( 526,176 ) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Net Assets 4,810,480 3,688,675 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 Capital and Reserves Called up share capital 25 72,000 72,000 Retained earnings 4,738,480 3,616,675 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Equity attributable to owners of the company 4,810,480 3,688,675 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 Approved by the Board and authorised for issue on 30 September 2026 and signed on its behalf by ________________________________ Jack Hamilton Director Mash Direct Limited Statement of Changes in Equity as at 31 December 2025 Called up Retained Total share earnings capital \u00a3 \u00a3 \u00a3 At 1 March 2024 as previously stated 72,000 3,556,926 3,628,926 Prior financial period error correction (Note 14) - (157,500) (157,500) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 At 1 March 2024 72,000 3,399,426 3,471,426 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Profit for the financial period - 393,574 393,574 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Payment of dividends - (176,325) (176,325) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 At 31 December 2024 as previously stated 72,000 3,774,175 3,846,175 Prior financial year error correction (Note 14) - ( 157,500 ) (157,500) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 At 31 December 2024 72,000 3,616,675 3,688,675 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Profit for the financial year - 1,461,805 1,461,805 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Payment of dividends - (340,000) (340,000) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 At 31 December 2025 72,000 4,738,480 4,810,480 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 Mash Direct Limited Statement of Cash Flows for the financial year ended 31 December 2025 2025 2024 Notes \u00a3 \u00a3 as restated Cash flows from operating activities Profit for the financial year 1,461,805 393,574 Adjustments for: Interest receivable and similar income ( 377,071 ) - Interest payable and similar expenses 917,378 845,002 Tax on profit on ordinary activities 368,515 211,341 Depreciation 1,217,498 991,064 Profit/loss on disposal of property, plant and equipment (4,699) 77,624 Amortisation of government grants (183,316) (105,643) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 3,400,110 2,412,962 Movements in working capital: Movement in stocks ( 215,116 ) ( 141,378 ) Movement in debtors ( 505,305 ) ( 537,589 ) Movement in creditors ( 851,364 ) 15,517 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Cash generated from operations 1,828,325 1,749,512 Interest paid ( 917,378 ) ( 845,002 ) Tax paid ( 206 ) - Tax repaid - 330,882 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Net cash generated from operating activities 910,741 1,235,392 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Cash flows from investing activities Interest received 377,071 - Payments to acquire property, plant and equipment ( 341,949 ) ( 513,270 ) Receipts from sales of property, plant and equipment 23,583 86,000 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Net cash generated from/(used in) investment activities 58,705 ( 427,270 ) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Cash flows from financing activities New long term loan 1,000,000 4,246 Repayment of long term loan (939,462) (1,130,589) Capital element of hire purchase contracts ( 337,297 ) ( 227,869 ) Dividends paid ( 340,000 ) ( 176,325 ) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Net cash used in financing activities ( 616,759 ) ( 1,530,537 ) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Net increase/(decrease) in cash and cash equivalents 352,687 ( 722,415 ) Cash and cash equivalents at beginning of financial year ( 6,255,372 ) ( 5,532,957 ) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Cash and cash equivalents at end of financial year 18 ( 5,902,685 ) ( 6,255,372 ) \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 Mash Direct Limited Notes to the Financial Statements for the financial year ended 31 December 2025 1. General Information Mash Direct Limited is a company limited by shares incorporated and registered in Northern Ireland. The registered number of the company is NI049100. The registered office of the company is Ballyrainey House, 81 Ballyrainey Road, Comber, Down, BT23 5JU, Northern Ireland which is also the principal place of business of the company. The nature of the company's operations and its principal activities are set out in the Directors' Report. The financial statements have been presented in Pound (\u00a3) which is also the functional currency of the company. 2. Summary of Significant Accounting Policies The following accounting policies have been applied consistently in dealing with items which are considered material in relation to the company's financial statements. Statement of compliance The financial statements of the company for the financial year ended 31 December 2025 have been prepared in accordance with the Financial Reporting Standard applicable in the United Kingdom and the Republic of Ireland (FRS 102) issued by the Financial Reporting Council and in accordance with the Companies Act 2006. Basis of preparation The financial statements have been prepared on the going concern basis and in accordance with the historical cost convention except for certain properties and financial instruments that are measured at revalued amounts or fair values, as explained in the accounting policies below. Historical cost is generally based on the fair value of the consideration given in exchange for assets. Turnover Turnover comprises the value of goods supplied by the company, net of trade discounts, long-term agreement discounts, promotional rebates and value added tax. Turnover is recognised when the goods are despatched to the customer, which is when the significant risks and rewards of ownership pass. Property, plant and equipment and depreciation Property, plant and equipment are stated at cost or at valuation, less accumulated depreciation. The charge to depreciation is calculated to write off the original cost or valuation of property, plant and equipment, less their estimated residual value, over their expected useful lives as follows: Land and buildings freehold - 4% Straight line Plant and machinery - 10-12.5% Straight line Fixtures, fittings and equipment - 20-25% Straight line Motor vehicles - 20% Straight line The carrying values of tangible fixed assets are reviewed annually for impairment in periods if events or changes in circumstances indicate the carrying value may not be recoverable. Leasing and hire purchases Property, plant and equipment held under leasing and Hire Purchases arrangements which transfer substantially all the risks and rewards of ownership to the company are capitalised and included in the Statement of Financial Position at their cost or valuation, less depreciation. The corresponding commitments are recorded as liabilities. Payments in respect of these obligations are treated as consisting of capital and interest elements, with interest charged to the Income Statement. Stocks Stocks are valued at the lower of cost and net realisable value. Stocks are determined on a first-in first-out basis. Cost comprises expenditure incurred in the normal course of business in bringing stocks to their present location and condition. Full provision is made for obsolete and slow moving items. Net realisable value comprises actual or estimated selling price (net of trade discounts) less all further costs to completion or to be incurred in marketing and selling. Trade and other debtors Trade and other debtors are initially recognised at fair value and thereafter stated at amortised cost using the effective interest method less impairment losses for bad and doubtful debts except where the effect of discounting would be immaterial. In such cases the receivables are stated at cost less impairment losses for bad and doubtful debts. Borrowing costs Borrowing costs relating to the acquisition of assets are capitalised at the appropriate rate by adding them to the cost of assets being acquired. Investment income earned on the temporary investment of specific borrowings pending their expenditure on the assets is deducted from the borrowing costs eligible for capitalisation. All other borrowing costs are recognised in profit or loss in the period in which they are incurred. Provisions Provisions are recognised when the company has a present legal or constructive obligation arising as a result of a past event, it is probable that an outflow of economic benefits will be required to settle the obligation and a reliable estimate can be made. Provisions are measured at the present value of the expenditures expected to be required to settle the obligation using a pre-tax rate that reflects current market assessments of the time value of money and the risks specific to the obligation. The increase in the provision due to passage of time is recognised as interest expense. Trade and other creditors Trade and other creditors are initially recognised at fair value and thereafter stated at amortised cost using the effective interest rate method, unless the effect of discounting would be immaterial, in which case they are stated at cost. Employee benefits Short-term employee benefits, are recognised as an expense in the period in which the employee service is received. Taxation and deferred taxation Current tax represents the amount expected to be paid or recovered in respect of taxable profits for the financial year and is calculated using the tax rates and laws that have been enacted or substantially enacted at the Statement of Financial Position date. Deferred tax is recognised in respect of all timing differences that have originated but not reversed at the balance sheet date where transactions or events have occurred at that date that will result in an obligation to pay more tax in the future, or a right to pay less tax in the future. Timing differences are temporary differences between the company's taxable profits and its results as stated in the financial statements. Deferred tax is measured on an undiscounted basis at the tax rates that are anticipated to apply in the periods in which the timing differences are expected to reverse, based on tax rates and laws that have been enacted or substantively enacted by the Statement of Financial Position date. Government grants Government grants are recognised using the accrual model. Capital grants received and receivable are treated as deferred income and released to the Income Statement over the useful economic lives of the assets to which they relate. Revenue grants are recognised in the Income Statement in the same period as the related expenditure. Research and development expenditure credits are accounted for as government grants under the accrual model. They are recognised in other operating income in the period in which the related qualifying expenditure is incurred, once there is reasonable assurance that the credit will be received. Foreign currencies Monetary assets and liabilities denominated in foreign currencies are translated at the rates of exchange ruling at the Statement of Financial Position date. Non-monetary items that are measured in terms of historical cost in a foreign currency are translated at the rates of exchange ruling at the date of the transaction. Non-monetary items that are measured at fair value in a foreign currency are translated using the exchange rates at the date when the fair value was determined. The resulting exchange differences are dealt with in the Income Statement. Pensions The company operates a defined contribution pension scheme for employees. The assets of the scheme are held separately from those of the company. Annual contributions payable to the company's pension scheme are charged to the Income Statement in the period to which they relate. Financial Instruments The company has chosen to adopt Sections 11 and 12 of FRS 102 in respect of financial instruments. a) Financial assets Basic financial assets, including trade and other debtors, amounts owed from related parties and cash and bank balances are initially recognised at transaction price, unless the arrangement constitutes a financing transaction, where the transaction is measured at present value of the future receipts discounted at a market rate of interest. Such assets are subsequently carried at amortised cost using the effective interest method. At the end of each reporting period, financial assets measured at amortised cost are assessed for objective evidence of impairment. If an asset is impaired, the impairment loss is the difference between the carrying amount and the present value of the estimated cash flows discounted at the effective rate of interest applicable to the asset. The impairment loss is recognised in the statement of comprehensive income. If there is a decrease in the impairment loss arising from an event occurring after the impairment was recognised, the impairment is reversed. The reversal is such that the current carrying amount does not exceed what the carrying amount would have been, had the impairment not previously been recognised. The impairment reversal is recognised in the statement of comprehensive income. Financial assets are derecognised when (a) the contractual rights to the cash flows from the asset expire or are settled, or (b) substantially all the risks and rewards of ownership of the asset are transferred to another party, or (c) despite having retained some significant risks and rewards of ownership, control of the asset has been transferred to another party who has the practical ability to unilaterally sell the asset to an unrelated third party without imposing additional restrictions. b) Financial liabilities Basic financial liabilities, including trade and other payables, bank overdrafts and loans are initially recognised at transaction price, unless the arrangement constitutes a financing transaction, where the debt instrument is measured at the present value of the future payments discounted at a market rate of interest. Debt instruments are subsequently measured at amortised cost, using the effective interest method. Trade payables are obligations to pay for goods or services that have been received in the ordinary course of business from suppliers. Trade payables are classified into amounts falling due within one year if payment is due within one year or less. If not, they are presented as amounts falling due after more than one year. Trade payables are recognised initially at transaction price and subsequently measured at amortised cost using the effective interest method. Financial liabilities are derecognised when the liability is extinguished, that is when the contractual obligation is discharged, cancelled or expires. Ordinary share capital The ordinary share capital of the company is presented as equity. 3. Significant accounting judgements and key sources of estimation uncertainty The preparation of the financial statements requires management to make judgements, estimates and assumptions that affect the amounts reported for assets and liabilities at the balance sheet date and the amounts reported for revenues and expenditures during the period. The nature of estimation means that actual outcomes could differ from those estimates. The critical accounting judgements and key sources of estimation uncertainty are set out in note 6. 4. Period of financial statements The comparative figures relate to the 10 month period ended 31 December 2024. 5. Going concern The financial statements have been prepared on the going concern basis. The company is funded by bank loans, invoice discounting, overdraft and hire purchase facilities. The company's overdraft facilities with HSBC UK Bank plc have been renewed to 31 July 2027. In September 2026 the company obtained credit approval from another lender for new facilities to replace its existing bank facilities. The new facilities are subject to final documentation, which had not been completed at the date of approval of these financial statements. The directors have prepared forecasts for the period to December 2027, reflecting trading to August 2026 and the new facilities. The forecasts show the company operating within its facilities throughout that period, with headroom, and meeting the financial covenants attached to the new facilities. Sensitivity analysis shows that the company would remain within its facilities even with a reduction in forecast profitability. On this basis the directors have a reasonable expectation that the company has adequate resources to continue in operational existence for at least twelve months from the date of approval of these financial statements, and they therefore continue to adopt the going concern basis. 6. Critical Accounting Judgements and Estimates The directors consider the accounting estimates and assumptions below to be its critical accounting judgements and estimates: Presentation of the amounts owed by MH Farms Limited The balance is presented net of \u00a31,024,750 owed by the company to MH Farms Limited. Charges by MH Farms Limited for services provided to the company, other than the monthly management charge, are settled against the balance. The balance is presented as falling due after more than one year, reflecting the expected timing of settlement. Recoverability of the amounts owed by MH Farms Limited At 31 December 2025 the carrying amount of the connected party debtor balance with MH Farms Limited was \u00a35,636,834 (2024: \u00a35,460,865). See note 17. Long-Term Agreements and Promotional Rebates The company recognises accruals for long-term agreement discounts and promotional rebates earned by customers but not yet settled at the reporting date. These arrangements are conditional on customers meeting agreed volume or performance criteria. The accruals are recalculated at the year end based on each customer's performance to date against the terms of the relevant agreement. 7. Turnover An analysis of turnover by class of business and geographical market is not given as, in the opinion of the directors, this would be seriously prejudicial to the company's interest. 8. Operating profit 2025 2024 \u00a3 \u00a3 Operating profit is stated after charging/(crediting): Depreciation of property, plant and equipment 1,217,498 991,064 (Profit)/loss on disposal of property, plant and equipment (4,699) 77,624 Profit on foreign currencies ( 7,268 ) ( 29,325 ) Auditor's remuneration - audit services 17,500 17,000 Government grants received ( 17,897 ) ( 5,674 ) Amortisation of Government grants ( 183,316 ) ( 105,643 ) \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 9. Interest receivable and similar income 2025 2024 \u00a3 \u00a3 Other interest 377,071 - \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 10. Interest payable and similar expenses 2025 2024 \u00a3 \u00a3 On bank loans and overdrafts 793,112 746,332 Hire purchase interest 81,243 56,419 Interest on overdue tax 43,023 42,251 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 917,378 845,002 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 11. Employees and remuneration Number of employees The average number of persons employed (including executive directors) during the financial year was as follows: 2025 2024 Number Number Administration 14 17 Production 194 164 Sales and distribution 12 15 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 220 196 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 The staff costs (inclusive of directors' salaries) comprise: 2025 2024 \u00a3 \u00a3 Wages and salaries 7,202,308 5,110,799 Social security costs 771,407 404,281 Pension costs 92,619 62,975 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 8,066,334 5,578,055 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 12. Tax on profit 2025 2024 \u00a3 \u00a3 (a) Analysis of charge in the financial year Current tax: Corporation tax at 25.00% (2024 - 25.00%) 224,610 - Under/over provision in prior financial year ( 82,405 ) - \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Total current tax 142,205 - \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Deferred tax: Origination and reversal of timing differences 226,310 211,341 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Total deferred tax 226,310 211,341 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 Tax on profit (Note 12 (b)) 368,515 211,341 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 (b) Factors affecting tax charge for the financial year The tax assessed for the financial year differs from the standard rate of corporation tax in the United Kingdom 25.00% (2024 - 25.00%). The differences are explained below: 2025 2024 \u00a3 \u00a3 Profit taxable at 25.00% 1,830,320 604,915 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 Profit before tax multiplied by the standard rate of corporation tax in the United Kingdom at 25.00% (2024 - 25.00%) 457,580 151,229 Effects of: Expenses not deductible for tax purposes - 59,412 Depreciation in excess of capital allowances for period 70,340 (18,669) Utilisation of tax losses ( 276,671 ) ( 165,561 ) Deferred tax 226,310 211,341 Other timing differences 4,768 - Income received not taxable ( 31,407 ) ( 26,411 ) Adjustment to tax charge in respect of previous periods (82,405) - \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Total tax charge for the financial year (Note 12 (a)) 368,515 211,341 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 The company's deferred tax provision is calculated at the UK main rate of 25% on timing differences at the reporting date. (c) Factors that may affect future tax charges The company is making a claim for research and development relief for the period ended 31 December 2024 under the SME scheme, which gives an additional deduction that increases the tax losses carried forward and used in the current year. It is making a claim for an R&D expenditure credit of \u00a357,687 for the year ended 31 December 2025 under the merged scheme. The credit is included in other operating income and has been set against the corporation tax liability for the year. 13. Dividends 2025 2024 \u00a3 \u00a3 Dividends on equity shares: A Ordinary shares - Interim paid 340,000 176,325 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 14. Prior financial year error correction The methodology used to measure the accrual for entitlements was refined during the year to align with Section 28 of FRS 102, and has been applied retrospectively under Section 10. The comparative figures for the period ended 29 February 2024 have been restated to increase wages and salaries and accruals by \u00a3210,000, with a related deferred tax asset of \u00a352,500. The net effect is to reduce the profit for that period, and retained earnings brought forward at 1 January 2025 and 1 March 2024, by \u00a3157,500. The 10 month period ended 31 December 2024, presented as the comparative period, is unaffected: there is no change to the profit for that period, to turnover or to cash. 15. Property, plant and equipment Land and Plant and Fixtures, Motor Total buildings machinery fittings and vehicles freehold equipment \u00a3 \u00a3 \u00a3 \u00a3 \u00a3 Cost At 1 January 2025 7,190,446 18,776,574 732,427 844,260 27,543,707 Additions 53,373 270,332 86,368 8,534 418,607 Disposals - (15,000) - (45,351) ( 60,351 ) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 At 31 December 2025 7,243,819 19,031,906 818,795 807,443 27,901,963 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Depreciation At 1 January 2025 1,921,138 12,807,604 627,281 770,802 16,126,825 Charge for the financial year 278,899 828,083 71,382 39,134 1,217,498 On disposals - (8,293) - (33,174) ( 41,467 ) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 At 31 December 2025 2,200,037 13,627,394 698,663 776,762 17,302,856 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Net book value At 31 December 2025 5,043,782 5,404,512 120,132 30,681 10,599,107 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 At 31 December 2024 5,269,308 5,968,970 105,146 73,458 11,416,882 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 15.1. Property, plant and equipment continued Included above are assets held under finance leases or hire purchase contracts as follows: 2025 2024 Net Depreciation Net Depreciation book value charge book value charge \u00a3 \u00a3 \u00a3 \u00a3 Plant and machinery 1,212,192 240,848 1,340,308 124,360 Fixtures, fittings and equipment 4,885 226 5,112 188 Motor vehicles 11,124 8,899 33,556 12,083 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 1,228,201 249,973 1,378,976 136,631 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 16. Stocks 2025 2024 \u00a3 \u00a3 Raw materials 501,029 243,474 Packaging 386,196 475,645 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 887,225 719,119 Finished goods and goods for resale 240,576 208,116 Consumables 63,823 49,273 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 1,191,624 976,508 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 In the opinion of the Directors, the replacement cost of stock did not differ significantly from the figures shown. 17. Debtors 2025 2024 \u00a3 \u00a3 Trade debtors 4,994,288 4,567,573 Amounts owed by connected parties (Note 29) 5,636,834 5,460,865 Directors' current accounts (Note 28) - 57,501 Taxation 406,719 333,554 Prepayments and accrued income 52,994 51,312 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 11,090,835 10,470,805 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 Debtors due after more than one year include \u00a35,636,834 (2024: \u00a35,460,865) owed by MH Farms Limited, a company under common control (note 29). The balance is unsecured, has no fixed repayment date and bears interest at 6% per annum. The company has undertaken, for a period of at least twelve months from 29 September 2026, not to seek repayment of the balance and to provide further financial support to MH Farms Limited if required (note 29). The two companies have written commercial arrangements between them. MH Farms Limited supplies vegetables to the company and charges the company for services and facilities it provides, including washing, grading and cold storage of vegetables, site maintenance, accommodation and IT hosting. These service charges are settled against the balance. The directors have assessed the recoverability of the balance using projections for MH Farms Limited which reflect these arrangements. On the basis of those projections the directors expect the balance to be recovered in full through a combination of the service charges and cash repayments, and no impairment has been recognised. The principal assumptions are the continuation of the service arrangements and MH Farms Limited's trading performance, which is affected by factors including crop yields, weather and vegetable prices. Amounts falling due after more than one year and included in debtors are: 2025 2024 \u00a3 \u00a3 Amounts owed by connected parties 5,636,834 5,460,865 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 18. Cash and cash equivalents 2025 2024 \u00a3 \u00a3 Cash and bank balances 55,828 665,121 Bank overdrafts (5,958,513) (6,920,493) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 (5,902,685) (6,255,372) \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 19. Creditors 2025 2024 Amounts falling due within one year \u00a3 \u00a3 Bank overdrafts 5,958,513 6,920,493 Bank loan 1,285,065 1,368,986 Net obligations under finance leases and hire purchase contracts 374,017 351,018 Trade creditors 3,785,012 4,034,001 Taxation 350,464 509,278 Directors' current accounts (Note 28) 83,348 141,249 Other creditors 215,106 285,611 Accruals 1,119,614 1,288,231 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 13,171,139 14,898,867 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 20. Creditors 2025 2024 Amounts falling due after more than one year \u00a3 \u00a3 Bank loan 3,535,371 3,390,912 Finance leases and hire purchase contracts 440,498 724,136 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 3,975,869 4,115,048 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 Bank Loans Repayable in one year or less, or on demand (Note 19) 7,243,578 8,289,479 Repayable between one and two years 1,160,310 1,160,310 Repayable between two and five years 2,375,061 1,084,423 Repayable in five years or more - 1,146,179 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 10,778,949 11,680,391 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 Net obligations under finance leases and hire purchase contracts Repayable within one year 374,017 351,018 Repayable between one and five years 440,498 724,136 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 814,515 1,075,154 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 The bank loans and overdraft facilities are secured by way of first-ranking fixed and floating charges over the assets of the Company in favour of HSBC UK Bank plc and Whiterock IFNI Debt GP Limited. In addition, a composite unlimited multilateral guarantee is given by the Company and MH Farms Ltd to HSBC UK Bank plc. NI Growth Loan Fund LLP holds a second-ranking debenture over the property of the company as security for its loans. Providers of hire purchase and lease finance hold security over the individual assets to which the facilities relate. 21. Provisions for liabilities The amounts provided for deferred taxation are analysed below: Capital Losses Other Total Total allowances differences 2025 2024 \u00a3 \u00a3 \u00a3 \u00a3 \u00a3 At financial year start 626,925 (323,523) (2,852) 300,550 89,209 Charged to profit and loss (39,946) 271,024 (4,768) 226,310 211,341 Charged to reserves - 52,499 - 52,499 - \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 At financial year end 586,979 - ( 7,620 ) 579,359 300,550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 22. Financial Instruments The company has chosen to apply the provisions of Section 11 and 12 of FRS 102 to account for all of its financial instruments. 2025 2024 \u00a3 \u00a3 Financial assets that are debt instruments measured at amortised cost Cash at bank 55,828 665,121 Trade debtors 4,994,288 4,567,573 Amounts owed by related party 5,636,834 5,460,865 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 10,686,950 10,693,559 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 Financial liabilities at amortised cost Trade creditors, other creditors and accruals 5,119,732 5,607,843 Bank overdrafts and loans 10,778,949 11,680,391 Hire purchase agreements 814,515 1,075,154 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 16,713,196 18,363,388 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 23. Pension costs - defined contribution The company operates a defined contribution pension scheme. The assets of the scheme are held separately from those of the company in an independently administered fund. Pension costs amounted to \u00a392,619 (2024 - \u00a362,975). 24. Government Grants Deferred 2025 2024 \u00a3 \u00a3 At 1 January 2025 948,001 948,001 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Amortisation At 1 January 2025 (421,825) (316,182) Amortised in financial year (125,629) (105,643) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 At 31 December 2025 (547,454) (421,825) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Net book value At 31 December 2025 400,547 526,176 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 At 1 January 2025 526,176 631,819 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 25. Share capital 2025 2024 \u00a3 \u00a3 Description Number of shares Value of units Allotted, called up and fully paid A Ordinary shares 28,800 \u00a3 1.00 each 28,800 28,800 B Ordinary shares 28,800 \u00a3 1.00 each 28,800 28,800 C Ordinary shares 7,200 \u00a3 1.00 each 7,200 7,200 D Ordinary shares 7,200 \u00a3 1.00 each 7,200 7,200 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 72,000 72,000 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 26. Capital commitments The company had no material capital commitments at the financial year-ended 31 December 2025. 27. Contingent liabilities The company has received grant funding which is subject to clawback provisions in certain circumstances. The Directors consider the prospect of the clawback provisions being activated to be remote. 28. Directors' remuneration and transactions 2025 2024 \u00a3 \u00a3 Directors' remuneration Remuneration 223,439 73,500 Pension contributions 36,004 19,955 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 259,443 93,455 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 Number Number Number of directors to whom retirement benefits are accruing under a money purchase scheme 3 3 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 The following advances were made to the directors: Balance at Movement Balance at Maximum 31/12/25 in year 31/12/24 in year \u00a3 \u00a3 \u00a3 \u00a3 Robert Martin Hamilton - (57,501) 57,501 57,501 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 The following amounts are repayable to the directors: 2025 2024 \u00a3 \u00a3 Jack Hamilton 49,939 32,231 Lance Hamilton 15,354 637 Robert Martin Hamilton 15,341 - Tracy Hamilton 2,714 108,381 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 83,348 141,249 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 Net balances with the directors: 2025 2024 \u00a3 \u00a3 Jack Hamilton (49,939) (32,231) Lance Hamilton (15,354) (637) Robert Martin Hamilton (15,341) 57,501 Tracy Hamilton (2,714) (108,381) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 (83,348) (83,748) \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 29. Related party transactions Balance Movement Balance Maximum 2025 in year 2024 in year \u00a3 \u00a3 \u00a3 \u00a3 MH Farms Limited 5,636,834 175,969 5,460,865 5,636,834 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 MH Farms Limited Mr Robert Martin Hamilton and Mrs Tracy Hamilton, who together control the company (note 30), are shareholders of MH Farms Limited together with other members of the Hamilton family. Transactions with MH Farms Limited during the year were as follows: Purchases of vegetables: 2025 \u00a32,981,140; 2024 \u00a32,023,050 Management, services and property charges: 2025 \u00a31,062,213; 2024 \u00a3227,500 Interest charged by the company: 2025 \u00a3377,071; 2024 \u00a3nil The management charge of \u00a3273,048 was paid in cash. The other charges of \u00a3789,165 were settled against the balance owed by MH Farms Limited. At 31 December 2025 the company was owed \u00a35,636,834 (2024: \u00a35,460,865) by MH Farms Limited. The balance is stated after setting off \u00a31,024,750 owed by the company to MH Farms Limited. Its terms are set out in note 17. No provision for impairment has been recognised (2024: \u00a3nil). On 29 September 2026 the company provided MH Farms Limited with a letter of support. Under it, the company undertook, for a period of at least twelve months, not to seek repayment of amounts owed and to provide further financial support if required. The company and MH Farms Limited have given a composite unlimited multilateral guarantee to HSBC UK Bank plc in respect of each other's borrowings (note 20). Directors Transactions with directors are set out in note 28. 30. Controlling interest The company was under the control of Mr Robert Martin Hamilton, Mrs Tracy Hamilton and their family through the current and comparative years. 31. Events After the End of the Reporting Period There have been no significant events affecting the company since the financial year-end. 32 Reconciliation of Net Cash Flow to Movement in Net Debt Opening Cash Other Closing balance flows changes balance \u00a3 \u00a3 \u00a3 \u00a3 Long-term borrowings (3,390,912) (1,000,000) 855,541 (3,535,371) Short-term borrowings (1,368,986) 939,462 (855,541) (1,285,065) Finance lease and hire purchase (1,075,154) 337,297 (76,658) (814,515) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Total liabilities from financing activities (5,835,052) 276,759 (76,658) (5,634,951) \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Total Cash and cash equivalents (Note 18) (5,902,685) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Total net debt ( 11,537,636 ) \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550"
+}

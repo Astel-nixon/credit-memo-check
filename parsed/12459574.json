@@ -1,0 +1,2335 @@
+{
+ "entity": "MANSFIELD POLLARD GROUP LIMITED",
+ "facts": [
+  {
+   "name": "CostSales",
+   "value": 15481923.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "CostSales",
+   "value": 16166653.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "DistributionCosts",
+   "value": 74610.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "DistributionCosts",
+   "value": 62495.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AdministrativeExpenses",
+   "value": 7351502.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AdministrativeExpenses",
+   "value": 6224787.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "OtherOperatingIncomeFormat1",
+   "value": 389988.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "OtherOperatingIncomeFormat1",
+   "value": 255476.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "OtherInterestReceivableSimilarIncomeFinanceIncome",
+   "value": 0.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "OtherInterestReceivableSimilarIncomeFinanceIncome",
+   "value": 509.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "InterestPayableSimilarChargesFinanceCosts",
+   "value": 2068.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "InterestPayableSimilarChargesFinanceCosts",
+   "value": 12739.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "ProfitLossOnOrdinaryActivitiesBeforeTax",
+   "value": 5338364.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "ProfitLossOnOrdinaryActivitiesBeforeTax",
+   "value": 1587296.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities",
+   "value": 1423437.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities",
+   "value": 415941.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "ProfitLoss",
+   "value": 3914927.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "ProfitLoss",
+   "value": 1171355.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IntangibleAssets",
+   "value": 826910.0,
+   "period": "2025-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=Goodwill",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IntangibleAssets",
+   "value": 1007327.0,
+   "period": "2024-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=Goodwill",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IntangibleAssets",
+   "value": 39280.0,
+   "period": "2025-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=IntangibleAssetsOtherThanGoodwill",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IntangibleAssets",
+   "value": 37380.0,
+   "period": "2024-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=IntangibleAssetsOtherThanGoodwill",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IntangibleAssets",
+   "value": 866190.0,
+   "period": "2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IntangibleAssets",
+   "value": 1044707.0,
+   "period": "2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 1384083.0,
+   "period": "2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 1544618.0,
+   "period": "2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Debtors",
+   "value": 3662783.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Debtors",
+   "value": 6556091.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "CashBankOnHand",
+   "value": 5708076.0,
+   "period": "2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "CashBankOnHand",
+   "value": 1120420.0,
+   "period": "2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Creditors",
+   "value": 5428603.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Creditors",
+   "value": 7500715.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "NetCurrentAssetsLiabilities",
+   "value": 4357849.0,
+   "period": "2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "NetCurrentAssetsLiabilities",
+   "value": 619077.0,
+   "period": "2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TotalAssetsLessCurrentLiabilities",
+   "value": 6608122.0,
+   "period": "2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TotalAssetsLessCurrentLiabilities",
+   "value": 3208402.0,
+   "period": "2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Creditors",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=AfterOneYear",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Creditors",
+   "value": 56841.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=AfterOneYear",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TaxationIncludingDeferredTaxationBalanceSheetSubtotal",
+   "value": 318000.0,
+   "period": "2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TaxationIncludingDeferredTaxationBalanceSheetSubtotal",
+   "value": 276366.0,
+   "period": "2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "NetAssetsLiabilities",
+   "value": 6290122.0,
+   "period": "2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "NetAssetsLiabilities",
+   "value": 2875195.0,
+   "period": "2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 100.0,
+   "period": "2025-07-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 100.0,
+   "period": "2024-07-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 6290022.0,
+   "period": "2025-07-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 2875095.0,
+   "period": "2024-07-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 6290122.0,
+   "period": "2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 2875195.0,
+   "period": "2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "InvestmentsFixedAssets",
+   "value": 4413859.0,
+   "period": "2025-07-31",
+   "dims": []
+  },
+  {
+   "name": "InvestmentsFixedAssets",
+   "value": 4413859.0,
+   "period": "2024-07-31",
+   "dims": []
+  },
+  {
+   "name": "Debtors",
+   "value": 50540.0,
+   "period": "2025-07-31",
+   "dims": []
+  },
+  {
+   "name": "Debtors",
+   "value": 973477.0,
+   "period": "2024-07-31",
+   "dims": []
+  },
+  {
+   "name": "Creditors",
+   "value": 348515.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "Creditors",
+   "value": 2421452.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "NetCurrentAssetsLiabilities",
+   "value": -297975.0,
+   "period": "2025-07-31",
+   "dims": []
+  },
+  {
+   "name": "NetCurrentAssetsLiabilities",
+   "value": -1447975.0,
+   "period": "2024-07-31",
+   "dims": []
+  },
+  {
+   "name": "TotalAssetsLessCurrentLiabilities",
+   "value": 4115884.0,
+   "period": "2025-07-31",
+   "dims": []
+  },
+  {
+   "name": "TotalAssetsLessCurrentLiabilities",
+   "value": 2965884.0,
+   "period": "2024-07-31",
+   "dims": []
+  },
+  {
+   "name": "Equity",
+   "value": 100.0,
+   "period": "2025-07-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 100.0,
+   "period": "2024-07-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 4115784.0,
+   "period": "2025-07-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 2965784.0,
+   "period": "2024-07-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 4115884.0,
+   "period": "2025-07-31",
+   "dims": []
+  },
+  {
+   "name": "Equity",
+   "value": 2965884.0,
+   "period": "2024-07-31",
+   "dims": []
+  },
+  {
+   "name": "Equity",
+   "value": 100.0,
+   "period": "2023-07-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 2902993.0,
+   "period": "2023-07-31",
+   "dims": []
+  },
+  {
+   "name": "Equity",
+   "value": 100.0,
+   "period": "2024-07-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 2875095.0,
+   "period": "2024-07-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 2875195.0,
+   "period": "2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 100.0,
+   "period": "2025-07-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 6290022.0,
+   "period": "2025-07-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 6290122.0,
+   "period": "2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 100.0,
+   "period": "2023-07-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 3265037.0,
+   "period": "2023-07-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "ProfitLoss",
+   "value": 900000.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": []
+  },
+  {
+   "name": "DividendsPaidClassifiedAsFinancingActivities",
+   "value": -1199253.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": []
+  },
+  {
+   "name": "DividendsPaidClassifiedAsFinancingActivities",
+   "value": -1199253.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": []
+  },
+  {
+   "name": "Equity",
+   "value": 100.0,
+   "period": "2024-07-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 2965784.0,
+   "period": "2024-07-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 2965884.0,
+   "period": "2024-07-31",
+   "dims": []
+  },
+  {
+   "name": "ProfitLoss",
+   "value": 1650000.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": []
+  },
+  {
+   "name": "DividendsPaidClassifiedAsFinancingActivities",
+   "value": -500000.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": []
+  },
+  {
+   "name": "DividendsPaidClassifiedAsFinancingActivities",
+   "value": -500000.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": []
+  },
+  {
+   "name": "Equity",
+   "value": 100.0,
+   "period": "2025-07-31",
+   "dims": [
+    "EquityClassesDimension=ShareCapital"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 4115784.0,
+   "period": "2025-07-31",
+   "dims": [
+    "EquityClassesDimension=RetainedEarningsAccumulatedLosses"
+   ]
+  },
+  {
+   "name": "Equity",
+   "value": 4115884.0,
+   "period": "2025-07-31",
+   "dims": []
+  },
+  {
+   "name": "NetCashGeneratedFromOperations",
+   "value": -6236805.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "NetCashGeneratedFromOperations",
+   "value": -2137781.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "InterestPaidClassifiedAsOperatingActivities",
+   "value": -2068.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "InterestPaidClassifiedAsOperatingActivities",
+   "value": 0.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IncomeTaxesPaidRefundClassifiedAsOperatingActivities",
+   "value": -950239.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IncomeTaxesPaidRefundClassifiedAsOperatingActivities",
+   "value": -185548.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "InterestReceivedClassifiedAsInvestingActivities",
+   "value": 0.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "InterestReceivedClassifiedAsInvestingActivities",
+   "value": -509.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "DividendsPaidToOwnersParentClassifiedAsFinancingActivities",
+   "value": -500000.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "DividendsPaidToOwnersParentClassifiedAsFinancingActivities",
+   "value": -1199253.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "CashCashEquivalents",
+   "value": 1120420.0,
+   "period": "2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "CashCashEquivalents",
+   "value": 5708076.0,
+   "period": "2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "CashCashEquivalents",
+   "value": 1120420.0,
+   "period": "2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AverageNumberEmployeesDuringPeriod",
+   "value": 1.55,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AverageNumberEmployeesDuringPeriod",
+   "value": 1.45,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AverageNumberEmployeesDuringPeriod",
+   "value": 0.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": []
+  },
+  {
+   "name": "AverageNumberEmployeesDuringPeriod",
+   "value": 0.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": []
+  },
+  {
+   "name": "WagesSalaries",
+   "value": 6398435.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "WagesSalaries",
+   "value": 5705370.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "WagesSalaries",
+   "value": 0.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": []
+  },
+  {
+   "name": "WagesSalaries",
+   "value": 0.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": []
+  },
+  {
+   "name": "PensionOtherPost-employmentBenefitCostsOtherPensionCosts",
+   "value": 218657.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PensionOtherPost-employmentBenefitCostsOtherPensionCosts",
+   "value": 223369.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PensionOtherPost-employmentBenefitCostsOtherPensionCosts",
+   "value": 0.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": []
+  },
+  {
+   "name": "PensionOtherPost-employmentBenefitCostsOtherPensionCosts",
+   "value": 0.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": []
+  },
+  {
+   "name": "StaffCostsEmployeeBenefitsExpense",
+   "value": 7321725.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "StaffCostsEmployeeBenefitsExpense",
+   "value": 6517893.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "StaffCostsEmployeeBenefitsExpense",
+   "value": 0.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": []
+  },
+  {
+   "name": "StaffCostsEmployeeBenefitsExpense",
+   "value": 0.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": []
+  },
+  {
+   "name": "InterestPayableSimilarChargesFinanceCosts",
+   "value": 2068.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "InterestPayableSimilarChargesFinanceCosts",
+   "value": 12739.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "CurrentTaxForPeriod",
+   "value": 1423017.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "TaxJurisdictionDimension=UKTax",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "CurrentTaxForPeriod",
+   "value": 399392.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "TaxJurisdictionDimension=UKTax",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IncreaseDecreaseInCurrentTaxFromAdjustmentForPriorPeriods",
+   "value": -41214.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "TaxJurisdictionDimension=UKTax",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IncreaseDecreaseInCurrentTaxFromAdjustmentForPriorPeriods",
+   "value": 9655.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "TaxJurisdictionDimension=UKTax",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TotalCurrentTaxExpenseCredit",
+   "value": 1381803.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TotalCurrentTaxExpenseCredit",
+   "value": 409047.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "DeferredTaxExpenseCreditRelatingToOriginationReversalTimingDifferences",
+   "value": 41634.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "DeferredTaxExpenseCreditRelatingToOriginationReversalTimingDifferences",
+   "value": 6894.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities",
+   "value": 1423437.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities",
+   "value": 415941.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TaxIncreaseDecreaseFromEffectExpensesNotDeductibleInDeterminingTaxableProfitOrLoss",
+   "value": 74641.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TaxIncreaseDecreaseFromEffectExpensesNotDeductibleInDeterminingTaxableProfitOrLoss",
+   "value": 72386.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TaxDecreaseIncreaseFromEffectRevenueExemptFromTaxation",
+   "value": 0.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TaxDecreaseIncreaseFromEffectRevenueExemptFromTaxation",
+   "value": 19419.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IncreaseDecreaseInCurrentTaxFromAdjustmentForPriorPeriods",
+   "value": -41214.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IncreaseDecreaseInCurrentTaxFromAdjustmentForPriorPeriods",
+   "value": 9655.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FurtherItemTaxIncreaseDecreaseComponentAdjustingItems",
+   "value": 19347.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FurtherItemTaxIncreaseDecreaseComponentAdjustingItems",
+   "value": -1392.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FurtherItemTaxIncreaseDecreaseComponentAdjustingItems",
+   "value": 0.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FurtherItemTaxIncreaseDecreaseComponentAdjustingItems",
+   "value": -43000.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FurtherItemTaxIncreaseDecreaseComponentAdjustingItems",
+   "value": 3613.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FurtherItemTaxIncreaseDecreaseComponentAdjustingItems",
+   "value": 887.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FurtherItemTaxIncreaseDecreaseComponentAdjustingItems",
+   "value": 32459.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FurtherItemTaxIncreaseDecreaseComponentAdjustingItems",
+   "value": 0.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IntangibleAssetsGrossCost",
+   "value": 1804168.0,
+   "period": "2024-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=Goodwill",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IntangibleAssetsGrossCost",
+   "value": 57902.0,
+   "period": "2024-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=ComputerSoftware",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IntangibleAssetsGrossCost",
+   "value": 1862070.0,
+   "period": "2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AdditionsOtherThanThroughBusinessCombinationsIntangibleAssets",
+   "value": 0.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=Goodwill",
+    "IntangibleAssetsGenerationTypeDimension=ExternallyAcquiredIntangibleAssets",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AdditionsOtherThanThroughBusinessCombinationsIntangibleAssets",
+   "value": 11264.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=ComputerSoftware",
+    "IntangibleAssetsGenerationTypeDimension=ExternallyAcquiredIntangibleAssets",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AdditionsOtherThanThroughBusinessCombinationsIntangibleAssets",
+   "value": 11264.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "IntangibleAssetsGenerationTypeDimension=ExternallyAcquiredIntangibleAssets",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IntangibleAssetsGrossCost",
+   "value": 1804168.0,
+   "period": "2025-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=Goodwill",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IntangibleAssetsGrossCost",
+   "value": 69166.0,
+   "period": "2025-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=ComputerSoftware",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IntangibleAssetsGrossCost",
+   "value": 1873334.0,
+   "period": "2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AccumulatedAmortisationImpairmentIntangibleAssets",
+   "value": 796841.0,
+   "period": "2024-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=Goodwill",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AccumulatedAmortisationImpairmentIntangibleAssets",
+   "value": 20522.0,
+   "period": "2024-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=ComputerSoftware",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AccumulatedAmortisationImpairmentIntangibleAssets",
+   "value": 817363.0,
+   "period": "2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IncreaseFromAmortisationChargeForYearIntangibleAssets",
+   "value": 180417.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=Goodwill",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IncreaseFromAmortisationChargeForYearIntangibleAssets",
+   "value": 9364.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=ComputerSoftware",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IncreaseFromAmortisationChargeForYearIntangibleAssets",
+   "value": 189781.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AccumulatedAmortisationImpairmentIntangibleAssets",
+   "value": 977258.0,
+   "period": "2025-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=Goodwill",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AccumulatedAmortisationImpairmentIntangibleAssets",
+   "value": 29886.0,
+   "period": "2025-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=ComputerSoftware",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AccumulatedAmortisationImpairmentIntangibleAssets",
+   "value": 1007144.0,
+   "period": "2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IntangibleAssets",
+   "value": 826910.0,
+   "period": "2025-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=Goodwill",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IntangibleAssets",
+   "value": 39280.0,
+   "period": "2025-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=ComputerSoftware",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IntangibleAssets",
+   "value": 866190.0,
+   "period": "2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IntangibleAssets",
+   "value": 1007327.0,
+   "period": "2024-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=Goodwill",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IntangibleAssets",
+   "value": 37380.0,
+   "period": "2024-07-31",
+   "dims": [
+    "IntangibleAssetClassesDimension=ComputerSoftware",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IntangibleAssets",
+   "value": 1044707.0,
+   "period": "2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 486871.0,
+   "period": "2024-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=LeaseholdImprovements",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 2384700.0,
+   "period": "2024-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 87393.0,
+   "period": "2024-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 2958964.0,
+   "period": "2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AdditionsOtherThanThroughBusinessCombinationsPropertyPlantEquipment",
+   "value": 7906.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=LeaseholdImprovements",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AdditionsOtherThanThroughBusinessCombinationsPropertyPlantEquipment",
+   "value": 77398.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AdditionsOtherThanThroughBusinessCombinationsPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AdditionsOtherThanThroughBusinessCombinationsPropertyPlantEquipment",
+   "value": 85304.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "OtherDisposalsPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=LeaseholdImprovements",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "OtherDisposalsPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "OtherDisposalsPropertyPlantEquipment",
+   "value": 58758.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "OtherDisposalsPropertyPlantEquipment",
+   "value": 58758.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 494777.0,
+   "period": "2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=LeaseholdImprovements",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 2462098.0,
+   "period": "2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 28635.0,
+   "period": "2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipmentGrossCost",
+   "value": 2985510.0,
+   "period": "2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 49554.0,
+   "period": "2024-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=LeaseholdImprovements",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 1294687.0,
+   "period": "2024-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 70105.0,
+   "period": "2024-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 1414346.0,
+   "period": "2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IncreaseFromDepreciationChargeForYearPropertyPlantEquipment",
+   "value": 46940.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=LeaseholdImprovements",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IncreaseFromDepreciationChargeForYearPropertyPlantEquipment",
+   "value": 185723.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IncreaseFromDepreciationChargeForYearPropertyPlantEquipment",
+   "value": 4423.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "IncreaseFromDepreciationChargeForYearPropertyPlantEquipment",
+   "value": 237086.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "OtherDisposalsDecreaseInDepreciationImpairmentPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=LeaseholdImprovements",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "OtherDisposalsDecreaseInDepreciationImpairmentPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "OtherDisposalsDecreaseInDepreciationImpairmentPropertyPlantEquipment",
+   "value": 50005.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "OtherDisposalsDecreaseInDepreciationImpairmentPropertyPlantEquipment",
+   "value": 50005.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 96494.0,
+   "period": "2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=LeaseholdImprovements",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 1480410.0,
+   "period": "2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 24523.0,
+   "period": "2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AccumulatedDepreciationImpairmentPropertyPlantEquipment",
+   "value": 1601427.0,
+   "period": "2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 398283.0,
+   "period": "2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=LeaseholdImprovements",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 981688.0,
+   "period": "2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 4112.0,
+   "period": "2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 1384083.0,
+   "period": "2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 437317.0,
+   "period": "2024-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=LeaseholdImprovements",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 1090013.0,
+   "period": "2024-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 17288.0,
+   "period": "2024-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=MotorVehicles",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PropertyPlantEquipment",
+   "value": 1544618.0,
+   "period": "2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "CarryingAmountUnderCostModelRevaluedAssetsPropertyPlantEquipment",
+   "value": 479483.0,
+   "period": "2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "CarryingAmountUnderCostModelRevaluedAssetsPropertyPlantEquipment",
+   "value": 572954.0,
+   "period": "2024-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "CarryingAmountUnderCostModelRevaluedAssetsPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery"
+   ]
+  },
+  {
+   "name": "CarryingAmountUnderCostModelRevaluedAssetsPropertyPlantEquipment",
+   "value": 0.0,
+   "period": "2024-07-31",
+   "dims": [
+    "PropertyPlantEquipmentClassesDimension=PlantMachinery"
+   ]
+  },
+  {
+   "name": "InvestmentsInSubsidiaries",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "InvestmentsInSubsidiaries",
+   "value": 0.0,
+   "period": "2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "InvestmentsInSubsidiaries",
+   "value": 4413859.0,
+   "period": "2025-07-31",
+   "dims": []
+  },
+  {
+   "name": "InvestmentsInSubsidiaries",
+   "value": 4413859.0,
+   "period": "2024-07-31",
+   "dims": []
+  },
+  {
+   "name": "PercentageClassShareHeldInSubsidiary",
+   "value": 1.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "SubsidiariesDimension=Subsidiary1"
+   ]
+  },
+  {
+   "name": "PercentageClassShareHeldInSubsidiary",
+   "value": 0.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "SubsidiariesDimension=Subsidiary2"
+   ]
+  },
+  {
+   "name": "TradeDebtorsTradeReceivables",
+   "value": 2327711.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TradeDebtorsTradeReceivables",
+   "value": 4806558.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TradeDebtorsTradeReceivables",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "TradeDebtorsTradeReceivables",
+   "value": 0.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "AmountsRecoverableOnContracts",
+   "value": 628882.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AmountsRecoverableOnContracts",
+   "value": 718225.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AmountsRecoverableOnContracts",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "AmountsRecoverableOnContracts",
+   "value": 0.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "FurtherItemDebtorsComponentTotalDebtors",
+   "value": 212352.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FurtherItemDebtorsComponentTotalDebtors",
+   "value": 145890.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FurtherItemDebtorsComponentTotalDebtors",
+   "value": 50540.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "FurtherItemDebtorsComponentTotalDebtors",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "PrepaymentsAccruedIncome",
+   "value": 493838.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PrepaymentsAccruedIncome",
+   "value": 885418.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "PrepaymentsAccruedIncome",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "PrepaymentsAccruedIncome",
+   "value": 0.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 57298.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 107647.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 0.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "TradeCreditorsTradePayables",
+   "value": 1911167.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TradeCreditorsTradePayables",
+   "value": 2801244.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TradeCreditorsTradePayables",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "TradeCreditorsTradePayables",
+   "value": 0.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "AmountsOwedToGroupUndertakings",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AmountsOwedToGroupUndertakings",
+   "value": 0.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AmountsOwedToGroupUndertakings",
+   "value": 348515.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "AmountsOwedToGroupUndertakings",
+   "value": 2093744.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "CorporationTaxPayable",
+   "value": 889579.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "CorporationTaxPayable",
+   "value": 458015.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "CorporationTaxPayable",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "CorporationTaxPayable",
+   "value": 0.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "OtherCreditors",
+   "value": 88872.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "OtherCreditors",
+   "value": 547492.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "OtherCreditors",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "OtherCreditors",
+   "value": 327708.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "AccruedLiabilitiesDeferredIncome",
+   "value": 2268679.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AccruedLiabilitiesDeferredIncome",
+   "value": 3279840.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "AccruedLiabilitiesDeferredIncome",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "AccruedLiabilitiesDeferredIncome",
+   "value": 0.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "Creditors",
+   "value": 348515.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "Creditors",
+   "value": 2421452.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 56841.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 0.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 57298.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 107647.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 0.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 56841.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "FinanceLeaseLiabilitiesPresentValueTotal",
+   "value": 0.0,
+   "period": "2024-07-31",
+   "dims": [
+    "FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments"
+   ]
+  },
+  {
+   "name": "FinanceLeasePaymentsOwingMinimumGross",
+   "value": 57298.0,
+   "period": "2025-07-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FinanceLeasePaymentsOwingMinimumGross",
+   "value": 107647.0,
+   "period": "2024-07-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FinanceLeasePaymentsOwingMinimumGross",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "FinanceLeasePaymentsOwingMinimumGross",
+   "value": 0.0,
+   "period": "2024-07-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=WithinOneYear"
+   ]
+  },
+  {
+   "name": "FinanceLeasePaymentsOwingMinimumGross",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=BetweenTwoFiveYears",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FinanceLeasePaymentsOwingMinimumGross",
+   "value": 56841.0,
+   "period": "2024-07-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=BetweenTwoFiveYears",
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "FinanceLeasePaymentsOwingMinimumGross",
+   "value": 0.0,
+   "period": "2025-07-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=BetweenTwoFiveYears"
+   ]
+  },
+  {
+   "name": "FinanceLeasePaymentsOwingMinimumGross",
+   "value": 0.0,
+   "period": "2024-07-31",
+   "dims": [
+    "MaturitiesOrExpirationPeriodsDimension=BetweenTwoFiveYears"
+   ]
+  },
+  {
+   "name": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities",
+   "value": 1423437.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "TaxTaxCreditOnProfitOrLossOnOrdinaryActivities",
+   "value": 415941.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "InterestPayableSimilarChargesFinanceCosts",
+   "value": 2068.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "InterestPayableSimilarChargesFinanceCosts",
+   "value": 12739.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "NetFinanceIncomeCosts",
+   "value": 0.0,
+   "period": "2024-08-01..2025-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  },
+  {
+   "name": "NetFinanceIncomeCosts",
+   "value": 509.0,
+   "period": "2023-08-01..2024-07-31",
+   "dims": [
+    "GroupCompanyDataDimension=Consolidated"
+   ]
+  }
+ ],
+ "text": "Company registration number 12459574 (England and Wales) MANSFIELD POLLARD GROUP LIMITED ANNUAL REPORT AND FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 JULY 2025 MANSFIELD POLLARD GROUP LIMITED COMPANY INFORMATION Directors Ms L Ellis-Frankland Mr B Priestley Company number 12459574 Registered office Unit 1 Royal Sanders Buildings Dudley Hill Business Park Rook Lane Bradford West Yorkshire England BD4 9NU Auditor Sumer Auditco Limited New Chartford House Centurion Way Cleckheaton Bradford West Yorkshire BD19 3QB MANSFIELD POLLARD GROUP LIMITED CONTENTS Page Strategic report 1 - 2 Directors' report 3 - 4 Directors' responsibilities statement 5 Independent auditor's report 6 - 8 Group statement of comprehensive income 9 Group balance sheet 10 Company balance sheet 11 Group statement of changes in equity 12 Company statement of changes in equity 13 Group statement of cash flows 14 Notes to the financial statements 15 - 33 MANSFIELD POLLARD GROUP LIMITED STRATEGIC REPORT FOR THE YEAR ENDED 31 JULY 2025 - 1 - The directors present the strategic report for the year ended 31 July 2025. Review of the business In continuation of the 5-year plan\u2019s growth & profitability trajectory & even exceeding expectation, this financial year saw major projects, including DataCentres continuing to expand out at pace. As the business\u2019s planned growth for the period stretched, the Board were also able to complete an agreement to sell one of its historical Brands (Cantech) no longer in active use within the UK, to a key customer within the GCC. This additional income alongside yr-on-yr BAU saw overall turnover increase circa 17% whilst net profits rose some three-fold against the previous year. This material increase in profitability came not only from the sale of Cantech & increased revenue, but also from one of the most significant parts of the previous year, the delivery & sizable investment of bringing the business onto one physical site. Bringing notable efficiency and capacity increases across the fixed cost base, this lay the foundation for improved net profitability. In \u2018Core\u2019 business areas, the sales team was significantly bolstered by new larger projects and associated new customers & despite some projects being hampered by UK economy, overall performance was broadly on target for the year. ESG continued as ever to be front & centre of business thinking and the Board continues to look at a more purpose driven approach to our enterprise to secure future generation\u2019s opportunities and to attract staff, clients and capital in the near term. The Board and wider SLT continue to work with Carbon Footprint ltd to evaluate & be \u2018Carbon Negative\u2019. This was no more obvious than in the hugely successful Supplier Key Partnership days. Looking at not just the usual \u2018balanced-score-card\u2019 but also how all work together for the long term, Mansfield Pollard took a large step forward in bringing products to market with fully embedded Carbon metrics. Principal risks and uncertainties The principal risk for the current and coming year continues to stem from UK economic uncertainty and its effect on major investment and growth plans. This is particularly evident in the rapidly evolving Data Centre market, where AI-driven change and significant capital requirements are reshaping demand. As a result, revenue from this sector is expected to fall materially in the next financial year. However, the Board remains confident beyond this period, supported by the business\u2019s strong capital position, the planned commencement of other major projects, and the introduction of new hyperscale sites that are expected to sustain long term growth as previously forecast. With commodity inflation easing across much of the supply chain and interest rates expected to decline more meaningfully through 2026, the Board anticipates that the broader portfolio developed over the last 2\u20133 years will begin to deliver larger project wins across multiple sectors. Growth is expected in areas such as Public and Healthcare, helping to balance any timing delays in the Data Centre pipeline and providing a solid foundation for continued expansion. MANSFIELD POLLARD GROUP LIMITED STRATEGIC REPORT (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 - 2 - Development and key performance indicators Turnover for the year of \u00a327.9m was slightly behind original performance forecasts, however still a material increase of 17% year-on-year. However, sale of Cantech, improvements in efficiency & purchasing across the business along with the benefits associated with the move to one site more than offset this as gross margin increased materially, up by 12 percentage points. The previous year\u2019s expectation of ROI associated with the business moved to bespoke offices alongside operations was fully realised as projects for large multinational brands across Commercial and Retail offerings were secured. BAU operational costs increased yr-on-yr, centred around increased Rent/Rates in-line with the move and as with all business in the UK once again the planned \u2018Living Wage\u2019 inflation of 6.7% which saw all operational bandings reviewed and uplifted. The board were delighted to see the 5 year plan beginning to come to fruition as the increase in turnover (inc Cantech), margins and control of spend, the business delivered an impressive, reported net profit % increase of circa 236% to \u00a35.3m. In-line with brand positioning, the Board consider investment & innovation still key elements to current and all future successes and therefore continual commitment to developmental projects and R&D expenditure will not change. In addition, the Board have already started with expansion in to new Geographical markets with partnerships and new setups well on in the pipeline for the GCC and India. With our current largest sectors expected to see the most % growth over the rest of the decade, future sustainable growth for the business will hinge on R&D investment and strategic entrances to new sectors and markets already been considered. On behalf of the board Ms L Ellis-Frankland Director 12 March 2026 MANSFIELD POLLARD GROUP LIMITED DIRECTORS' REPORT FOR THE YEAR ENDED 31 JULY 2025 - 3 - The directors present their annual report and financial statements for the year ended 31 July 2025. Principal activities The principal activity of the company and group continued to be that of the manufacture of non-domestic cooling and ventilation equipment. Results and dividends The results for the year are set out on page 9. Ordinary dividends were paid amounting to \u00a3500,000. The directors do not recommend payment of a further dividend. Directors The directors who held office during the year and up to the date of signature of the financial statements were as follows: Ms L Ellis-Frankland Mr B Priestley Auditor Sumer Auditco Limited were appointed as auditor to the group and in accordance with section 485 of the Companies Act 2006, a resolution proposing that they be re-appointed will be put at a General Meeting. Strategic report The true group has chosen in accordance with Companies Act 2006, s. 414C(11) to set out in the group 's strategic report information required by Large and Medium-sized Companies and Groups (Accounts and Reports) Regulations 2008, Sch. 7 to be contained in the directors' report . Statement of disclosure to auditor So far as each person who was a director at the date of approving this report is aware, there is no relevant audit information of which the auditor of the company is unaware. Additionally, the directors individually have taken all the necessary steps that they ought to have taken as directors in order to make themselves aware of all relevant audit information and to establish that the auditor of the company is aware of that information. MANSFIELD POLLARD GROUP LIMITED DIRECTORS' REPORT (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 - 4 - Going concern The Group's business activities, together with the factors likely to affect its future development, performance and position are set out in the Strategic Report and Directors' Report to the financial statements. As noted in the principle risks and uncertainties section of the strategic report. The principal risk for the current and coming year continues to stem from UK economic uncertainty and its effect on major investment and growth plans. This is particularly evident in the rapidly evolving Data Centre market, where AI-driven change and significant capital requirements are reshaping demand. As a result, revenue from this sector is expected to fall materially in the next financial year. However, the Board remains confident beyond this period, supported by the business\u2019s strong capital position, the planned commencement of other major projects, and the introduction of new hyperscale sites that are expected to sustain long\u2011term growth as previously forecast. With commodity inflation easing across much of the supply chain and interest rates expected to decline more meaningfully through 2026, the Board anticipates that the broader portfolio developed over the last 2\u20133 years will begin to deliver larger project wins across multiple sectors. Growth is expected in areas such as Public and Healthcare, helping to balance any timing delays in the Data Centre pipeline and providing a solid foundation for continued expansion. The Group 's forecasts and projections, taking into account all of the above show that the Group is expected to trade in line with forecasts and has sufficient resources to meet it's obligations as they fall due for at least 12 months from the date of signing these financial statements. As a consequence, the directors believe that the Group is well placed to manage its business risks successfully and has adequate resources to continue trading successfully for the foreseeable future. Therefore the directors continue to adopt the going concern basis in preparing these financial statements. Medium-sized companies exemption This report has been prepared in accordance with the provisions applicable to groups and companies entitled to the exemptions of the small companies regime. On behalf of the board Ms L Ellis-Frankland Director 12 March 2026 MANSFIELD POLLARD GROUP LIMITED DIRECTORS' RESPONSIBILITIES STATEMENT FOR THE YEAR ENDED 31 JULY 2025 - 5 - The directors are responsible for preparing the annual report and the financial statements in accordance with applicable law and regulations. United Kingdom company law requires the directors to prepare financial statements for each financial year. Under that law, the directors have elected to prepare the group and parent company financial statements in accordance with United Kingdom Generally Accepted Accounting Practice (United Kingdom Accounting Standards and applicable law). Under company law, the directors must not approve the financial statements unless they are satisfied that they give a true and fair view of the state of affairs of the group and parent company, and of the profit or loss of the group for that period. In preparing these financial statements, the directors are required to: select suitable accounting policies and then apply them consistently; make judgements and accounting estimates that are reasonable and prudent; state whether applicable U nited K ingdom Accounting Standards have been followed, subject to any material departures disclosed and explained in the financial statements ; and prepare the financial statements on the going concern basis unless it is inappropriate to presume that the group and parent company will continue in business. The directors are responsible for keeping adequate accounting records that are sufficient to show and explain the group\u2019s and parent company\u2019s transactions and disclose with reasonable accuracy at any time the financial position of the group and parent company, and enable them to ensure that the financial statements comply with the Companies Act 2006. They are also responsible for safeguarding the assets of the group and parent company, and hence for taking reasonable steps for the prevention and detection of fraud and other irregularities. MANSFIELD POLLARD GROUP LIMITED INDEPENDENT AUDITOR'S REPORT TO THE MEMBERS OF MANSFIELD POLLARD GROUP LIMITED - 6 - Opinion We have audited the financial statements of Mansfield Pollard Group Limited (the 'parent company') and its subsidiaries (the 'group') for the year ended 31 July 2025 which comprise the group statement of comprehensive income, the group balance sheet, the company balance sheet, the group statement of changes in equity, the company statement of changes in equity, the group statement of cash flows and notes to the financial statements, including significant accounting policies. The financial reporting framework that has been applied in their preparation is applicable law and United Kingdom Accounting Standards, including Financial Reporting Standard 102 The Financial Reporting Standard applicable in the UK and Republic of Ireland (United Kingdom Generally Accepted Accounting Practice). In our opinion the financial statements: give a true and fair view of the state of the group's and the parent company's affairs as at 31 July 2025 and of the group's profit for the year then ended; have been properly prepared in accordance with United Kingdom Generally Accepted Accounting Practice; and have been prepared in accordance with the requirements of the Companies Act 2006. Basis for opinion We conducted our audit in accordance with International Standards on Auditing (UK) (ISAs (UK)) and applicable law. Our responsibilities under those standards are further described in the Auditor's responsibilities for the audit of the financial statements section of our report. We are independent of the group and parent company in accordance with the ethical requirements that are relevant to our audit of the financial statements in the UK, including the FRC\u2019s Ethical Standard , and we have fulfilled our other ethical responsibilities in accordance with these requirements. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion. Conclusions relating to going concern In auditing the financial statements, we have concluded that the directors' use of the going concern basis of accounting in the preparation of the financial statements is appropriate. Based on the work we have performed, we have not identified any material uncertainties relating to events or conditions that, individually or collectively, may cast significant doubt on the group's and parent company's ability to continue as a going concern for a period of at least twelve months from when the financial statements are authorised for issue. Our responsibilities and the responsibilities of the directors with respect to going concern are described in the relevant sections of this report. Other information The other information comprises the information included in the annual report other than the financial statements and our auditor's report thereon. The directors are responsible for the other information contained within the annual report. Our opinion on the financial statements does not cover the other information and, except to the extent otherwise explicitly stated in our report, we do not express any form of assurance conclusion thereon. Our responsibility is to read the other information and, in doing so, consider whether the other information is materially inconsistent with the financial statements or our knowledge obtained in the course of the audit, or otherwise appears to be materially misstated. If we identify such material inconsistencies or apparent material misstatements, we are required to determine whether this gives rise to a material misstatement in the financial statements themselves. If, based on the work we have performed, we conclude that there is a material misstatement of this other information, we are required to report that fact. We have nothing to report in this regard. Opinions on other matters prescribed by the Companies Act 2006 In our opinion, based on the work undertaken in the course of our audit : T he information given in the strategic report and the directors' r eport for the financial year for which the financial statements are prepared is consistent with the financial statements ; and The strategic report and the directors' report have been prepared in accordance with applicable legal requirements. MANSFIELD POLLARD GROUP LIMITED INDEPENDENT AUDITOR'S REPORT (CONTINUED) TO THE MEMBERS OF MANSFIELD POLLARD GROUP LIMITED - 7 - Matters on which we are required to report by exception In the light of the knowledge and understanding of the group and the parent company and their environment obtained in the course of the audit, we have not identifie d material misstatements in the strategic report or the directors' r eport . We have nothing to report in respect of the following matters in relation to which the Companies Act 2006 requires us to report to you if, in our opinion: adequate accounting records have not been kept by the parent company, or returns adequate for our audit have not been received from branches not visited by us; or the parent company financial statements are not in agreement with the accounting records and returns; or certain disclosures of directors' remuneration specified by law are not made; or we have not received all the information and explanations we require for our audit. Responsibilities of directors As explained more fully in the directors' r esponsibilities s tatement, the directors are responsible for the preparation of the financial statements and for being satisfied that they give a true and fair view, and for such internal control as the directors determine is necessary to enable the preparation of financial statements that are free from material misstatement, whether due to fraud or error. In preparing the financial statements , the directors are responsible for assessing the group's and parent company ' s ability to continue as a going concern, disclosing, as applicable, matters related to going concern and using the going concern basis of accounting unless the directors either intend to liquidate the group or parent company or to cease operations, or have no realistic alternative but to do so. Auditor's responsibilities for the audit of the financial statements Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from material misstatement, whether due to fraud or error, and to issue an auditor's report that includes our opinion. Reasonable assurance is a high level of assurance but is not a guarantee that an audit conducted in accordance with ISAs (UK) will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and are considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic decisions of users taken on the basis of these financial statements . Our approach to identifying and assessing the risks of material misstatement in respect of irregularities, including fraud and non-compliance with laws and regulations, was as follows: the engagement partner ensured that the engagement team collectively had the appropriate competence, capabilities and skills to identify or recognise non-compliance with applicable laws and regulations; we identified the laws and regulations applicable to the group through discussions with directors and other management, and from our commercial knowledge and experience of the trade; we focused on specific laws and regulations which we considered may have a direct material effect on the financial statements or the operations of the group; we assessed the extent of compliance with the laws and regulations considered above through making enquiries of management; and identified laws and regulations were communicated within the audit team regularly and the team remained alert to instances of non-compliance throughout the audit. We assessed the susceptibility of the group's financial statements to material misstatement, including obtaining an understanding of how fraud might occur, by; making enquiries of management as to where they considered there was susceptibility to fraud, their knowledge of actual, suspected and alleged fraud; and considering the internal controls in place to mitigate risks of fraud and non-compliance with laws and regulations. MANSFIELD POLLARD GROUP LIMITED INDEPENDENT AUDITOR'S REPORT (CONTINUED) TO THE MEMBERS OF MANSFIELD POLLARD GROUP LIMITED - 8 - To address the risks of fraud through management bias and override controls, we: performed analytical procedures to identify any unusual or unexpected relationships; tested journal entries to identify unusual transactions; assessed whether judgements and assumptions made in determining the accounting estimates were indicative of potential bias; and investigated the rationale behind significant or unusual transactions. In response to the risk of irregularities and non-compliance with laws and regulations, we designed procedures which included, but were not limited to: agreeing financial statement disclosures to underlying supporting documentation; reading the minutes of meetings of those charged with governance; enquiring of management as to actual and potential litigation and claims; and discussions with senior management regarding relevant regulations and reviewing the group's legal and professional fees. There are inherent limitations in our audit procedures described above. The more removed that laws and regulations are from financial transactions, the less likely it is that we would become aware of non-compliance. Auditing standards also limit the audit procedures required to identify non-compliance with laws and regulations to enquiry of the director\u2019s and other management and the inspection of regulatory and legal correspondence. As part of our audit, we addressed the risk of management override of internal controls, including testing of journals and review of the nominal ledger. We evaluated whether there was evidence of bias by the directors that represented a risk of material misstatement due to fraud. A further description of our responsibilities is available on the Financial Reporting Council\u2019s website at: https://www.frc.org.uk/auditorsresponsibilities. This description forms part of our auditor's report. Use of our report This report is made solely to the parent company\u2019s members, as a body, in accordance with Chapter 3 of Part 16 of the Companies Act 2006. Our audit work has been undertaken so that we might state to the parent company\u2019s members those matters we are required to state to them in an auditor's report and for no other purpose. To the fullest extent permitted by law, we do not accept or assume responsibility to anyone other than the parent company and the parent company\u2019s members as a body, for our audit work, for this report, or for the opinions we have formed. Jamie Williams (Senior Statutory Auditor) For and on behalf of Sumer Auditco Limited , Statutory Auditor Chartered Accountants New Chartford House Centurion Way Cleckheaton Bradford West Yorkshire BD19 3QB 12 March 2026 MANSFIELD POLLARD GROUP LIMITED GROUP STATEMENT OF COMPREHENSIVE INCOME FOR THE YEAR ENDED 31 JULY 2025 - 9 - 2025 2024 Notes \u00a3 \u00a3 Turnover 3 27,858,479 23,797,985 Cost of sales ( 15,481,923 ) ( 16,166,653 ) Gross profit 12,376,556 7,631,332 Distribution costs ( 74,610 ) ( 62,495 ) Administrative expenses ( 7,351,502 ) ( 6,224,787 ) Other operating income 389,988 255,476 Operating profit 4 5,340,432 1,599,526 Interest receivable and similar income 7 - 0 509 Interest payable and similar expenses 8 ( 2,068 ) ( 12,739 ) Profit before taxation 5,338,364 1,587,296 Tax on profit 9 ( 1,423,437 ) ( 415,941 ) Profit for the financial year 3,914,927 1,171,355 Profit for the financial year is all attributable to the owners of the parent company. Total comprehensive income for the year is all attributable to the owners of the parent company. MANSFIELD POLLARD GROUP LIMITED GROUP BALANCE SHEET AS AT 31 JULY 2025 31 July 2025 - 10 - 2025 2024 as restated Notes \u00a3 \u00a3 \u00a3 \u00a3 Fixed assets Goodwill 11 826,910 1,007,327 Other intangible assets 11 39,280 37,380 Total intangible assets 866,190 1,044,707 Tangible assets 12 1,384,083 1,544,618 2,250,273 2,589,325 Current assets Stocks 15 415,593 443,281 Debtors 16 3,662,783 6,556,091 Cash at bank and in hand 5,708,076 1,120,420 9,786,452 8,119,792 Creditors: amounts falling due within one year 17 ( 5,428,603 ) ( 7,500,715 ) Net current assets 4,357,849 619,077 Total assets less current liabilities 6,608,122 3,208,402 Creditors: amounts falling due after more than one year 18 - 0 ( 56,841 ) Provisions for liabilities Deferred tax liability 20 318,000 276,366 (318,000) (276,366) Net assets 6,290,122 2,875,195 Capital and reserves Called up share capital 22 100 100 Profit and loss reserves 6,290,022 2,875,095 Total equity 6,290,122 2,875,195 These financial statements have been prepared in accordance with the provisions relating to medium-sized groups. The financial statements were approved by the board of directors and authorised for issue on 12 March 2026 and are signed on its behalf by: 12 March 2026 Ms L Ellis-Frankland Director Company registration number 12459574 (England and Wales) MANSFIELD POLLARD GROUP LIMITED COMPANY BALANCE SHEET AS AT 31 JULY 2025 31 July 2025 - 11 - 2025 2024 as restated Notes \u00a3 \u00a3 \u00a3 \u00a3 Fixed assets Investments 13 4,413,859 4,413,859 Current assets Debtors 16 50,540 973,477 Creditors: amounts falling due within one year 17 ( 348,515 ) ( 2,421,452 ) Net current liabilities ( 297,975 ) ( 1,447,975 ) Net assets 4,115,884 2,965,884 Capital and reserves Called up share capital 22 100 100 Profit and loss reserves 4,115,784 2,965,784 Total equity 4,115,884 2,965,884 As permitted by section 408 of the Companies Act 2006, the c ompany has not presented its own profit and loss account and related notes. The c ompany\u2019s profit for the year was \u00a31,650,000 (2024 - \u00a3900,000 profit). The financial statements were approved by the board of directors and authorised for issue on 12 March 2026 and are signed on its behalf by: 12 March 2026 Ms L Ellis-Frankland Director Company registration number 12459574 (England and Wales) MANSFIELD POLLARD GROUP LIMITED GROUP STATEMENT OF CHANGES IN EQUITY FOR THE YEAR ENDED 31 JULY 2025 - 12 - Share capital Profit and loss reserves Total Notes \u00a3 \u00a3 \u00a3 As restated for the period ended 31 July 2024: Balance at 1 August 2023 100 2,902,993 2,903,093 Year ended 31 July 2024: Profit and total comprehensive income - 1,171,355 1,171,355 Dividends 10 - (1,199,253) (1,199,253) Balance at 31 July 2024 100 2,875,095 2,875,195 Year ended 31 July 2025: Profit and total comprehensive income - 3,914,927 3,914,927 Dividends 10 - (500,000) (500,000) Balance at 31 July 2025 100 6,290,022 6,290,122 MANSFIELD POLLARD GROUP LIMITED COMPANY STATEMENT OF CHANGES IN EQUITY FOR THE YEAR ENDED 31 JULY 2025 - 13 - Share capital Profit and loss reserves Total Notes \u00a3 \u00a3 \u00a3 As restated for the period ended 31 July 2024: Balance at 1 August 2023 100 3,265,037 3,265,137 Year ended 31 July 2024: Profit and total comprehensive income for the year - 900,000 900,000 Dividends 10 - ( 1,199,253 ) ( 1,199,253 ) Balance at 31 July 2024 100 2,965,784 2,965,884 Year ended 31 July 2025: Profit and total comprehensive income - 1,650,000 1,650,000 Dividends 10 - ( 500,000 ) ( 500,000 ) Balance at 31 July 2025 100 4,115,784 4,115,884 MANSFIELD POLLARD GROUP LIMITED GROUP STATEMENT OF CASH FLOWS FOR THE YEAR ENDED 31 JULY 2025 - 14 - 2025 2024 as restated Notes \u00a3 \u00a3 \u00a3 \u00a3 Cash flows from operating activities Cash generated from operations 27 6,236,805 2,137,781 Interest paid ( 2,068 ) - 0 Income taxes paid ( 950,239 ) ( 185,548 ) Net cash inflow from operating activities 5,284,498 1,952,233 Investing activities Purchase of intangible assets (11,264) - Purchase of tangible fixed assets (85,304) (709,658) Proceeds from disposal of tangible fixed assets 6,916 2,699 Interest received - 0 509 Net cash used in investing activities (89,652) (706,450) Financing activities Interest paid - (12,739) Repayment of bank loans - (419,065) Payment of finance leases obligations (107,190) (161,269) Dividends paid to equity shareholders ( 500,000 ) ( 1,199,253 ) Net cash used in financing activities (607,190) (1,792,326) Net increase/(decrease) in cash and cash equivalents 4,587,656 (546,543) Cash and cash equivalents at beginning of year 1,120,420 1,666,963 Cash and cash equivalents at end of year 5,708,076 1,120,420 MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 JULY 2025 - 15 - 1 Accounting policies Company information Mansfield Pollard Group Limited (\u201cthe company\u201d) is a private limited company domiciled and incorporated in England and Wales . The registered office is Unit 1, Royal Sanders Buildings Dudley Hill Business Park, Rook Lane, Bradford, West Yorkshire, England, BD4 9NU. The group consists of Mansfield Pollard Group Limited and all of its subsidiaries. 1.1 Basis of preparation These financial statements have been prepared in accordance with FRS 102 \u201cThe Financial Reporting Standard applicable in the UK and Republic of Ireland\u201d (\u201cFRS 102\u201d) and the requirements of the Companies Act 2006. The financial statements are prepared in sterling , which is the functional currency of the company. Monetary a mounts in these financial statements are rounded to the nearest \u00a3. The financial statements have been prepared under the historical cost convention, modified to include certain financial instruments at fair value. The principal accounting policies adopted are set out below. The company is a qualifying entity for the purposes of FRS 102, being a member of a group where the parent of that group prepares publicly available consolidated financial statements, including this company, which are intended to give a true and fair view of the assets, liabilities, financial position and profit or loss of the group. The company has therefore taken advantage of exemptions from the following disclosure requirements for parent company information presented within the consolidated financial statements: Section 7 \u2018Statement of Cash Flows\u2019: Presentation of a statement of cash flow and related notes and disclosures; Section 11 \u2018Basic Financial Instruments\u2019 and Section 12 \u2018Other Financial Instrument Issues : Interest income/expense and net gains/losses for financial instruments not measured at fair value; basis of determining fair values; details of collateral, loan defaults or breaches, details of hedges, hedging fair value changes recognised in profit or loss and in other comprehensive income; Section 26 \u2018Share based Payment\u2019 : Share-based payment expense charged to profit or loss, reconciliation of opening and closing number and weighted average exercise price of share options, how the fair value of options granted was measured, measurement and carrying amount of liabilities for cash-settled share-based payments, explanation of modifications to arrangements ; Section 33 \u2018Related Party Disclosures\u2019 : Compensation for key management personnel . 1.2 Business combinations In the parent company financial statements, t he cost of a business combination is the fair value at the acquisition date of the assets given, equity instruments issued and liabilities incurred or assumed, plus costs directly attributable to the business combination. The excess of the cost of a business combination over the fair value of the identifiable assets, liabilities and contingent liabilities acquired is recognised as goodwill. The cost of the combination includes the estimated amount of contingent consideration that is probable and can be measured reliably, and is adjusted for changes in contingent consideration after the acquisition date. Provisional fair values recognised for business combinations in previous periods are adjusted retrospectively for final fair values determined in the 12 months following the acquisition date. I nvestments in subsidiaries, joint ventures and associates are accounted for at cost less impairment. Deferred tax is recognised on differences between the value of assets (other than goodwill) and liabilities recognised in a business combination accounted for using the purchase method and the amounts that can be deducted or assessed for tax, considering the manner in which the carrying amount of the asset or liability is expected to be recovered or settled. The deferred tax recognised is adjusted against goodwill or negative goodwill. MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 1 Accounting policies (Continued) - 16 - 1.3 Basis of consolidation The consolidated group financial statements consist of the financial statements of the parent company Mansfield Pollard Group Limited together with all entities controlled by the parent company (its subsidiaries) and the group\u2019s share of its interests in joint ventures and associates . All financial statements are made up to 31 July 2025 . Where necessary, adjustments are made to the financial statements of subsidiaries to bring the accounting policies used into line with those used by other members of the g roup. All intra-group transactions, balances and unrealised gains on transactions between group companies are eliminated on consolidation. Unrealised losses are also eliminated unless the transaction provides evidence of an impairment of the asset transferred. Subsidiaries are consolidated in the group\u2019s financial statements from the date that control commences until the date that control ceases. 1.4 Going concern The Group's business activities, together with the factors likely to affect its future development, performance and position are set out in the Strategic Report and Directors' Report to the financial statements. As noted in the principle risks and uncertainties section of the strategic report. The principal risk for the current and coming year continues to stem from UK economic uncertainty and its effect on major investment and growth plans. This is particularly evident in the rapidly evolving Data Centre market, where AI-driven change and significant capital requirements are reshaping demand. As a result, revenue from this sector is expected to fall materially in the next financial year. However, the Board remains confident beyond this period, supported by the business\u2019s strong capital position, the planned commencement of other major projects, and the introduction of new hyperscale sites that are expected to sustain long\u2011term growth as previously forecast. With commodity inflation easing across much of the supply chain and interest rates expected to decline more meaningfully through 2026, the Board anticipates that the broader portfolio developed over the last 2\u20133 years will begin to deliver larger project wins across multiple sectors. Growth is expected in areas such as Public and Healthcare, helping to balance any timing delays in the Data Centre pipeline and providing a solid foundation for continued expansion. The Group 's forecasts and projections, taking into account all of the above show that the Group is expected to trade in line with forecasts and has sufficient resources to meet it's obligations as they fall due for at least 12 months from the date of signing these financial statements. As a consequence, the directors believe that the Group is well placed to manage its business risks successfully and has adequate resources to continue trading successfully for the foreseeable future. Therefore the directors continue to adopt the going concern basis in preparing these financial statements. MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 1 Accounting policies (Continued) - 17 - 1.5 Revenue Revenue is recognised to the extent that it is probable that the economic benefit will flow to the Company and the revenue can be reliably measured. Revenue is measured as the fair value of the consideration received or receivable, excluding discounts, rebates, value added tax and other sales taxes. Where the outcome of a contract can be estimated reliably, revenue and costs are recognised by reference to the stage of completion of the contract at the reporting date. Variations in contract work, claims and incentive payments are included to the extent that the amount can be measured reliably and its receipt is considered probable. When it is probable that the total contract costs will exceed total contract revenue, the expected loss is recognised as an expense immediately. Where the outcome of a contract cannot be estimated reliably, contract revenue is recognised to the extent of contract costs incurred where it is probable that they will be recoverable. Contract costs are recognised as expenses in the period in which they are incurred. When costs incurred in securing a contract are recognised as an expense in the period in which they are incurred, they are not included in contract costs if the contract is obtained in a subsequent period. The \"percentage of completion method\" is used to determine the appropriate amount to recognise as revenue in a given period. The stage of completion is measured by the proportion of contract costs incurred for work performed to date compared to the estimated total contract costs. Costs incurred in the year in connection with future activity on a contract are excluded from the contract costs in determining the stage of completion. Accrued and deferred income that is generated as a result of using the percentage of completion method are recognised as follows: Long term contracts - within gross amounts owed by contract customers and accruals and deferred income WIP contracts - within prepayments and accruals and deferred income. 1.6 Intangible fixed assets - goodwill Goodwill represents the excess of the cost of acquisition of a business over the fair value of net assets acquired. It is initially recognised as an asset at cost and is subsequently measured at cost less accumulated amortisation and accumulated impairment losses. Goodwill is considered to have a finite useful life and is amortised on a systematic basis over its expected life, which is 10 years. For the purposes of impairment testing, goodwill is allocated to the cash-generating units expected to benefit from the acquisition. Cash-generating units to which goodwill has been allocated are tested for impairment at least annually, or more frequently when there is an indication that the unit may be impaired. If the recoverable amount of the cash-generating unit is less than the carrying amount of the unit, the impairment loss is allocated first to reduce the carrying amount of any goodwill allocated to the unit and then to the other assets of the unit pro-rata on the basis of the carrying amount of each asset in the unit. 1.7 Intangible fixed assets other than goodwill Intangible assets acquired separately from a business are recognised at cost and are subsequently measured at cost less accumulated amortisation and accumulated impairment losses. Intangible assets acquired on business combinations are recognised separately from goodwill at the acquisition date where it is probable that the expected future economic benefits that are attributable to the asset will flow to the entity and the fair value of the asset can be measured reliably; the intangible asset arises from contractual or other legal rights; and the intangible asset is separable from the entity. MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 1 Accounting policies (Continued) - 18 - Amortisation is recognised so as to write off the cost or valuation of assets less their residual values over their useful lives on the following bases: Software 25% Straight line 1.8 Tangible fixed assets Tangible fixed assets are initially measured at cost and subsequently measured at cost or valuation, net of depreciation and any impairment losses. Depreciation is recognised so as to write off the cost or valuation of assets less their residual values over their useful lives on the following bases: Leasehold improvements 10%-15% Straight line Plant, machinery and equipment 10%-20% Straight line Motor vehicles 20% Straight line The gain or loss arising on the disposal of an asset is determined as the difference between the sale proceeds and the carrying value of the asset, and is recognised in the profit and loss account . 1.9 Fixed asset investments Equity in vest ments are measured at fair value through profit or loss , except for those equity investments that are not publicly traded and whose fair value cannot otherwise be measured reliably , which are recognised at cost less impairment until a reliable measure of fair value becomes available. I n the parent company financial statements, investments in subsidiaries, associates and jointly controlled entities are initially measured at cost and subsequently measured at cost less any accumulated impairment losses. A subsidiary is an entity controlled by the group. Control is the power to govern the financial and operating policies of the entity so as to obtain benefits from its activities. 1.10 Impairment of fixed assets At each reporting period end date, the group reviews the carrying amounts of its tangible and intangible assets to determine whether there is any indication that those assets have suffered an impairment loss. If any such indication exists, the recoverable amount of the asset is estimated in order to determine the extent of the impairment loss (if any). Where it is not possible to estimate the recoverable amount of an individual asset, the company estimates the recoverable amount of the cash-generating unit to which the asset belongs. The carrying amount of the investments accounted for using the equity method is tested for impairment as a single asset. Any goodwill included in the carrying amount of the investment is not tested separately for impairment. Recoverable amount is the higher of fair value less costs to sell and value in use. In assessing value in use, the estimated future cash flows are discounted to their present value using a pre-tax discount rate that reflects current market assessments of the time value of money and the risks specific to the asset for which the estimates of future cash flows have not been adjusted. If the recoverable amount of an asset (or cash-generating unit) is estimated to be less than its carrying amount, the carrying amount of the asset (or cash-generating unit) is reduced to its recoverable amount. An impairment loss is recognised immediately in profit or loss, unless the relevant asset is carried at a revalued amount, in which case the impairment loss is treated as a revaluation decrease. MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 1 Accounting policies (Continued) - 19 - Recognised impairment losses are reversed if, and only if, the reasons for the impairment loss have ceased to apply. Where an impairment loss subsequently reverses, the carrying amount of the asset (or cash-generating unit) is increased to the revised estimate of its recoverable amount, but so that the increased carrying amount does not exceed the carrying amount that would have been determined had no impairment loss been recognised for the asset (or cash-generating unit) in prior years. A reversal of an impairment loss is recognised immediately in profit or loss, unless the relevant asset is carried at a revalued amount, in which case the reversal of the impairment loss is treated as a revaluation increase. 1.11 Stocks Stocks are stated at the lower of cost and estimated selling price less costs to complete and sell. Cost comprises direct materials and, where applicable, direct labour costs and those overheads that have been incurred in bringing the stocks to their present location and condition. Stocks held for distribution at no or nominal consideration are measured at the lower of cost and replacement cost , adjusted where applicable for any loss of service potential. At each reporting date, an assessment is made for impairment. Any excess of the carrying amount of stocks over its estimated selling price less costs to complete and sell is recognised as an impairment loss in profit or loss. Reversals of impairment losses are also recognised in profit or loss. 1.12 Cash and cash equivalents Cash and cash equivalents are basic financial assets and include cash in hand, deposits held at call with banks, other short-term liquid investments with original maturities of three months or less, and bank overdrafts. Bank overdrafts are shown within borrowings in current liabilities. 1.13 Financial instruments The group has elected to apply the provisions of Section 11 \u2018Basic Financial Instruments\u2019 and Section 12 \u2018Other Financial Instruments Issues\u2019 of FRS 102 to all of its financial instruments. Financial instruments are recognised in the group's balance sheet when the group becomes party to the contractual provisions of the instrument. Financial assets and liabilities are offset and the net amounts presented in the financial statements when there is a legally enforceable right to set off the recognised amounts and there is an intention to settle on a net basis or to realise the asset and settle the liability simultaneously. Basic financial assets Basic financial assets, which include debtors and cash and bank balances, are initially measured at transaction price including transaction costs and are subsequently carried at amortised cost using the effective interest m ethod unless the arrangement constitutes a financing transaction, where the transaction is measured at the present value of the future receipts discounted at a market rate of interest. Financial assets classified as receivable within one year are not amortised. Other financial assets Other financial assets, including investments in equity instruments which are not subsidiaries, associates or joint ventures, are initially measured at fair value, which is normally the transaction price. Such assets are subsequently carried at fair value and the changes in fair value are recognised in profit or loss, except that investments in equity instruments that are not publicly traded and whose fair values cannot be measured reliably are measured at cost less impairment. MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 1 Accounting policies (Continued) - 20 - Impairment of financial assets Financial assets, other than those held at fair value through profit and loss , are assessed for indicators of impairment at each reporting end date. Financial assets are impaired where there is objective evidence that, as a result of one or more events that occurred after the initial recognition of the financial asset, the estimated future cash flows have been affected. If an asset is impaired, the impairment loss is the difference between the carrying amount and the present value of the estimated cash flows discounted at the asset\u2019s original effective interest rate. The impairment loss is recognised in profit or loss. If there is a decrease in the impairment loss arising from an event occurring after the impairment was recognised, the impairment is reversed. The reversal is such that the current carrying amount does not exceed what the carrying amount would have been, had the impairment not previously been recognised. The impairment reversal is recognised in profit or loss. Derecognition of financial assets Financial assets are derecognised only when the contractual rights to the cash flows from the asset expire or are settled, or when the group transfers the financial asset and substantially all the risks and rewards of ownership to another entity, or if some significant risks and rewards of ownership are retained but control of the asset has transferred to another party that is able to sell the asset in its entirety to an unrelated third party. Classification of financial liabilities Financial liabilities and equity instruments are classified according to the substance of the contractual arrangements entered into. An equity instrument is any contract that evidences a residual interest in the assets of the group after deducting all of its liabilities. Basic financial liabilities Basic financial liabilities, including creditors , bank loans, loans from fellow group companies and preference shares that are classified as debt, are initially recognised at transaction price unless the arrangement constitutes a financing transaction, where the debt instrument is measured at the present value of the future paymen ts discounted at a market rate of interest. Financial liabilities classified as payable within one year are not amortised. Debt instruments are subsequently carried at amortised cost, using the effective interest rate method. Trade creditors are obligations to pay for goods or services that have been acquired in the ordinary course of business from suppliers. Amounts payable are classified as current liabilities if payment is due within one year or less. If not, they are presented as non-current liabilities. Trade creditors are recognised initially at transaction price and subsequently measured at amortised cost using the effective interest method. Other financial liabilities Derivatives, including interest rate swaps and forward foreign exchange contracts, are not basic financial instruments. Derivatives are initially recognised at fair value on the date a derivative contract is entered into and are subsequently re-measured at their fair value. Changes in the fair value of derivatives are recognised in profit or loss in finance costs or finance income as appropriate, unless hedge accounting is applied and the hedge is a cash flow hedge. Debt instruments that do not meet the conditions in FRS 102 paragraph 11.9 are subsequently measured at fair value through profit or loss. Debt instruments may be designated as being measured at fair value th r ough profit or loss to eliminate or reduce an accounting mismatch or if the instruments are measured and their performance evaluated on a fair value basis in accordance with a documented risk management or investment strategy. MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 1 Accounting policies (Continued) - 21 - Derecognition of financial liabilities Financial liabilities are derecognised when the group's contractual obligations expire or are discharged or cancelled. 1.14 Equity instruments Equity instruments issued by the group are recorded at the proceeds received, net of transaction costs. Dividends payable on equity instruments are recognised as liabilities once they are no longer at the discretion of the group. 1.15 Taxation The tax expense represents the sum of the tax currently payable and deferred tax. Current tax The tax currently payable is based on taxable profit for the year. Taxable profit differs from net profit as reported in the profit and loss account because it excludes items of income or expense that are taxable or deductible in other years and it further excludes items that are never taxable or deductible. The group\u2019s liability for current tax is calculated using tax rates that have been enacted or substantively enacted by the reporting end date. Deferred tax Deferred tax liabilities are generally recognised for all timing differences and deferred tax assets are recognised to the extent that it is probable that they will be recovered against the reversal of deferred tax liabilities or other future taxable profits. Such assets and liabilities are not recognised if the timing difference arises from goodwill or from the initial recognition of other assets and liabilities in a transaction that affects neither the tax profit nor the accounting profit. The carrying amount of deferred tax assets is reviewed at each reporting end date and reduced to the extent that it is no longer probable that sufficient taxable profits will be available to allow all or part of the asset to be recovered. Deferred tax is calculated at the tax rates that are expected to apply in the period when the liability is settled or the asset is realised. Deferred tax is charged or credited in the profit and loss account , except when it relates to items charged or credited directly to equity, in which case the deferred tax is also dealt with in equity. Deferred tax assets and liabilities are offset if, and only if, there is a legally enforceable right to offset current tax assets and liabilities and the deferred tax assets and liabilities relate to taxes levied by the same tax authority. 1.16 Employee benefits The costs of short-term employee benefits are recognised as a liability and an expense, unless those costs are required to be recognised as part of the cost of stock or fixed assets . The cost of any unused holiday entitlement is recognised in the period in which the employee\u2019s services are received. Termination benefits are recognised immediately as an expense when the company is demonstrably committed to terminate the employment of an employee or to provide termination benefits. 1.17 Retirement benefits Payments to defined contribution retirement benefit schemes are charged as an expense as they fall due. MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 1 Accounting policies (Continued) - 22 - 1.18 Leases As lessee Leases are classified as finance leases whenever the terms of the lease transfer substantially all the risks and rewards of ownership to the lessees. All other leases are classified as operating leases. Assets held under finance leases are recognised as assets at the lower of the assets fair value at the date of inception and the present value of the minimum lease payments. The related liability is included in the balance sheet as a finance lease obligation. Lease payments are treated as consisting of capital and interest elements. The interest is charged to profit or loss so as to produce a constant periodic rate of interest on the remaining balance of the liability. Rentals payable under operating leases, including any lease incentives received, are charged to profit or loss on a straight line basis over the term of the relevant lease except where another more systematic basis is more representative of the time pattern in which economic benefits from the lease d asset are consumed. 2 Judgements and key sources of estimation uncertainty In the application of the group\u2019s accounting policies, the directors are required to make judgements, estimates and assumptions about the carrying amount of assets and liabilities that are not readily apparent from other sources. The estimates and associated assumptions are based on historical experience and other factors that are considered to be relevant. Actual results may differ from these estimates. The estimates and underlying assumptions are reviewed on an ongoing basis. Revisions to accounting estimates are recognised in the period in which the estimate is revised where the revision affects only that period, or in the period of the revision and future periods where the revision affects both current and future periods. Key sources of estimation uncertainty The estimates and assumptions which have a significant risk of causing a material adjustment to the carrying amount of assets and liabilities are as follows. Long-term contracts The stage of completion for long term contracts is measured by the proportion of contract costs incurred for work performed to date compared to the estimated total contract costs. Calculations for the total contract costs require judgements to be made including forecasts for material usage and labour costs. 3 Turnover and other revenue 2025 2024 \u00a3 \u00a3 Turnover analysed by class of business Contract revenue for sales of goods and services 27,858,479 23,797,985 2025 2024 \u00a3 \u00a3 Turnover analysed by geographical market United Kingdom 27,858,479 23,797,985 MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 3 Turnover and other revenue (Continued) - 23 - 2025 2024 \u00a3 \u00a3 Other revenue Interest income - 509 4 Operating profit 2025 2024 \u00a3 \u00a3 Operating profit for the year is stated after charging/(crediting): Exchange gains (11,750) - Fees payable to the group's auditor for the audit of the group's financial statements 45,000 36,000 Depreciation of tangible fixed assets 237,086 223,580 Loss on disposal of tangible fixed assets 1,837 74,969 Amortisation of intangible assets 189,781 190,114 Operating lease charges 1,263,816 851,247 5 Employees The average monthly number of persons (including directors) employed by the group and company during the year was: Group Company 2025 2024 2025 2024 Number Number Number Number Office and management 55 49 - - Production 100 96 - - Total 155 145 0 0 Their aggregate remuneration comprised: Group Company 2025 2024 2025 2024 \u00a3 \u00a3 \u00a3 \u00a3 Wages and salaries 6,398,435 5,705,370 - 0 - 0 Social security costs 704,633 589,154 - - Pension costs 218,657 223,369 - 0 - 0 7,321,725 6,517,893 - 0 - 0 MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 - 24 - 6 Directors' remuneration 2025 2024 \u00a3 \u00a3 Remuneration for qualifying services 371,929 234,377 Company pension contributions to defined contribution schemes 35,332 6,600 407,261 240,977 Remuneration disclosed above includes the following amounts paid to the highest paid director: 2025 2024 \u00a3 \u00a3 Remuneration for qualifying services 205,159 116,303 Company pension contributions to defined contribution schemes 8,332 - 7 Interest receivable and similar income 2025 2024 \u00a3 \u00a3 Interest income Other interest income - 509 8 Interest payable and similar expenses 2025 2024 \u00a3 \u00a3 Interest on bank overdrafts and loans 2,068 12,280 Interest on finance leases and hire purchase contracts - 459 Total finance costs 2,068 12,739 9 Taxation 2025 2024 \u00a3 \u00a3 Current tax UK corporation tax on profits for the current period 1,423,017 399,392 Adjustments in respect of prior periods ( 41,214 ) 9,655 Total current tax 1,381,803 409,047 Deferred tax Origination and reversal of timing differences 41,634 6,894 Total tax charge 1,423,437 415,941 MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 9 Taxation (Continued) - 25 - The actual charge for the year can be reconciled to the expected charge for the year based on the profit or loss and the standard rate of tax as follows: 2025 2024 \u00a3 \u00a3 Profit before taxation 5,338,364 1,587,296 Expected tax charge based on the standard rate of corporation tax in the UK of 25.00% (2024: 25.00%) 1,334,591 396,824 Tax effect of expenses that are not deductible in determining taxable profit 74,641 72,386 Tax effect of income not taxable in determining taxable profit - 0 ( 19,419 ) Adjustments in respect of prior years ( 41,214 ) 9,655 Adjustments to tax charge in respect of prior periods - deferred tax 19,347 ( 1,392 ) Additional deduction for R&D expenditure - 0 ( 43,000 ) Fixed asset differences 3,613 887 Movement in deferred tax not recognised 32,459 - 0 Taxation charge 1,423,437 415,941 10 Dividends 2025 2024 Recognised as distributions to equity holders: \u00a3 \u00a3 Final paid 500,000 1,199,253 MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 - 26 - 11 Intangible fixed assets Group Goodwill Software Total \u00a3 \u00a3 \u00a3 Cost At 1 August 2024 1,804,168 57,902 1,862,070 Additions - 0 11,264 11,264 At 31 July 2025 1,804,168 69,166 1,873,334 Amortisation and impairment At 1 August 2024 796,841 20,522 817,363 Amortisation charged for the year 180,417 9,364 189,781 At 31 July 2025 977,258 29,886 1,007,144 Carrying amount At 31 July 2025 826,910 39,280 866,190 At 31 July 2024 1,007,327 37,380 1,044,707 The company had no intangible fixed assets at 31 July 2025 or 31 July 2024. 12 Tangible fixed assets Group Leasehold improvements Plant, machinery and equipment Motor vehicles Total \u00a3 \u00a3 \u00a3 \u00a3 Cost At 1 August 2024 486,871 2,384,700 87,393 2,958,964 Additions 7,906 77,398 - 0 85,304 Disposals - 0 - 0 ( 58,758 ) ( 58,758 ) At 31 July 2025 494,777 2,462,098 28,635 2,985,510 Depreciation and impairment At 1 August 2024 49,554 1,294,687 70,105 1,414,346 Depreciation charged in the year 46,940 185,723 4,423 237,086 Eliminated in respect of disposals - 0 - 0 ( 50,005 ) ( 50,005 ) At 31 July 2025 96,494 1,480,410 24,523 1,601,427 Carrying amount At 31 July 2025 398,283 981,688 4,112 1,384,083 At 31 July 2024 437,317 1,090,013 17,288 1,544,618 The company had no tangible fixed assets at 31 July 2025 or 31 July 2024. MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 12 Tangible fixed assets (Continued) - 27 - Included within tangible fixed assets are assets held under finance leases or hire purchase contracts, as follows: Group Company 2025 2024 2025 2024 \u00a3 \u00a3 \u00a3 \u00a3 Plant, machinery and equipment 479,483 572,954 - 0 - 0 13 Fixed asset investments Group Company 2025 2024 2025 2024 Notes \u00a3 \u00a3 \u00a3 \u00a3 Investments in subsidiaries 14 - 0 - 0 4,413,859 4,413,859 Movements in fixed asset investments Company Shares in subsidiaries \u00a3 Cost or valuation At 1 August 2024 and 31 July 2025 4,413,859 Carrying amount At 31 July 2025 4,413,859 At 31 July 2024 4,413,859 14 Subsidiaries Details of the company's subsidiaries at 31 July 2025 are as follows: Name of undertaking Registered office Class of % Held shares held Direct Indirect Mansfield Pollard (Holdings) Limited Unit1, Royal Sanders Building Dudley Hill Business Park, Rook Lane, Bradford, England, BD4 9NU Ordinary 100.00 - Mansfield, Pollard & Co. Limited Unit1, Royal Sanders Building Dudley Hill Business Park, Rook Lane, Bradford, England, BD4 9NU Ordinary 0 100.00 15 Stocks Group Company 2025 2024 2025 2024 \u00a3 \u00a3 \u00a3 \u00a3 Raw materials and consumables 415,593 443,281 - - MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 - 28 - 16 Debtors Group Company 2025 2024 2025 2024 Amounts falling due within one year: \u00a3 \u00a3 \u00a3 \u00a3 Trade debtors 2,327,711 4,806,558 - 0 - 0 Gross amounts owed by contract customers 628,882 718,225 - 0 - 0 Amounts owed by group undertakings - - - 973,477 Other debtors 212,352 145,890 50,540 - 0 Prepayments and accrued income 493,838 885,418 - 0 - 0 3,662,783 6,556,091 50,540 973,477 Amounts owed by group undertakings are unsecured, interest free and repayable on demand. 17 Creditors: amounts falling due within one year Group Company 2025 2024 2025 2024 Notes \u00a3 \u00a3 \u00a3 \u00a3 Obligations under finance leases 19 57,298 107,647 - 0 - 0 Trade creditors 1,911,167 2,801,244 - 0 - 0 Amounts owed to group undertakings - 0 - 0 348,515 2,093,744 Corporation tax payable 889,579 458,015 - 0 - 0 Other taxation and social security 213,008 306,477 - - Other creditors 88,872 547,492 - 0 327,708 Accruals and deferred income 2,268,679 3,279,840 - 0 - 0 5,428,603 7,500,715 348,515 2,421,452 Amounts owed to group undertakings are interest free and repayable on demand. Included within accruals and deferred income are amounts due to customers (deferred income) for amounts paid for in advance totalling \u00a31,310,356 (2024: \u00a32,982,350). 18 Creditors: amounts falling due after more than one year Group Company 2025 2024 2025 2024 Notes \u00a3 \u00a3 \u00a3 \u00a3 Obligations under finance leases 19 - 0 56,841 - 0 - 0 Secured creditors Finance lease obligations totalling \u00a357,298 (2024: \u00a3164,488) are secured against the assets to which they relate. MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 - 29 - 19 Finance lease obligations Group Company 2025 2024 2025 2024 Amounts due: \u00a3 \u00a3 \u00a3 \u00a3 Current liabilities 57,298 107,647 - 0 - 0 Non-current liabilities - 0 56,841 - 0 - 0 57,298 164,488 - - Group Company 2025 2024 2025 2024 \u00a3 \u00a3 \u00a3 \u00a3 Future minimum lease payments due under finance leases: Within one year 57,298 107,647 - 0 - 0 In two to five years - 0 56,841 - 0 - 0 57,298 164,488 - - 20 Deferred taxation The following are the major deferred tax liabilities and assets recognised by the group and company, and movements thereon: Liabilities Liabilities 2025 2024 Group \u00a3 \u00a3 Accelerated capital allowances 286,000 286,144 Tax losses 32,000 (9,778) 318,000 276,366 The company has no deferred tax assets or liabilities. Group Company 2025 2025 Movements in the year: \u00a3 \u00a3 Liability at 1 August 2024 276,366 - Charge to profit or loss 41,634 - Liability at 31 July 2025 318,000 - Of the deferred tax liability set out above, \u00a359,000 is expected to reverse within 12 months and relates to accelerated capital allowances that are expected to mature in the same period. MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 - 30 - 21 Retirement benefit schemes 2025 2024 Defined contribution schemes \u00a3 \u00a3 Charge to profit or loss in respect of defined contribution schemes 218,657 223,369 A defined contribution pension scheme is operated for all qualifying employees. The assets of the scheme are held separately from those of the group in an independently administered fund. 22 Share capital Group and company 2025 2024 2025 2024 Ordinary share capital Number Number \u00a3 \u00a3 Issued and fully paid Ordinary shares of 1p each 5,000 5,000 50 50 Ordinary A shares of 1p each 5,000 5,000 50 50 10,000 10,000 100 100 The shares have equal voting rights, rights to dividends and rights to participate in a distribution. The shares are not redeemable. 23 Operating lease commitments As lessee At the reporting end date the group had outstanding commitments for future minimum lease payments under non-cancellable operating leases, which fall due as follows: Group Company 2025 2024 2025 2024 \u00a3 \u00a3 \u00a3 \u00a3 Within 1 year 979,819 966,177 - - Years 2-5 1,343,032 361,007 - - 2,322,851 1,327,184 - - 24 Related party transactions The Group has taken the exemption available in Section 33 of FRS 102 \"The Financial Reporting Standard applicable in the UK and Republic of Ireland\" related party disclosures from the requirement to disclose transactions with wholly owned group companies. MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 - 31 - 25 Directors' transactions Dividends totalling \u00a3500,000 (2024 as restated - \u00a31,199,253) were paid in the year in respect of shares held by the company's directors. Advances or credits have been granted by the group to its directors , with a restated opening balance, as follows: Advances % Rate Opening balance Amounts advanced Amounts repaid Closing balance \u00a3 \u00a3 \u00a3 \u00a3 Ms L Ellis-Frankland - (327,708) 878,248 (500,000) 50,540 (327,708) 878,248 (500,000) 50,540 26 Controlling party The directors consider L Ellis-Frankland to be the ultimate controlling party. 27 Cash generated from group operations 2025 2024 \u00a3 \u00a3 Profit after taxation 3,914,927 1,171,355 Adjustments for: Taxation charged 1,423,437 415,941 Finance costs 2,068 12,739 Investment income - 0 ( 509 ) Loss on disposal of tangible fixed assets 1,837 74,969 Amortisation and impairment of intangible assets 189,781 190,114 Depreciation and impairment of tangible fixed assets 237,086 223,580 Movements in working capital: Decrease in stocks 27,688 32,420 Decrease/(increase) in debtors 2,893,308 (2,079,384) (Decrease)/increase in creditors (2,453,327) 2,096,556 Cash generated from operations 6,236,805 2,137,781 28 Analysis of changes in net funds - group 1 August 2024 Cash flows 31 July 2025 \u00a3 \u00a3 \u00a3 Cash at bank and in hand 1,120,420 4,587,656 5,708,076 Obligations under finance leases (164,488) 107,190 (57,298) 955,932 4,694,846 5,650,778 MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 - 32 - 29 Prior period adjustment Reconciliation of changes in equity - group 31 July 2024 \u00a3 Adjustments to prior year Omission of dividend declared in prior period (467,959) Total adjustments (467,959) Equity as previously reported 3,343,154 Equity as adjusted 2,875,195 Analysis of the effect upon equity Profit and loss reserves (467,959) (467,959) Reconciliation of changes in profit for the previous financial period 2024 \u00a3 Adjustments to prior year Total adjustments - Profit as previously reported 1,171,355 Profit as adjusted 1,171,355 Reconciliation of changes in equity - company 31 July 2024 \u00a3 Adjustments to prior year Omission of dividend declared in prior period (467,959) Total adjustments (467,959) Equity as previously reported 3,433,843 Equity as adjusted 2,965,884 Analysis of the effect upon equity Profit and loss reserves (467,959) (467,959) MANSFIELD POLLARD GROUP LIMITED NOTES TO THE GROUP FINANCIAL STATEMENTS (CONTINUED) FOR THE YEAR ENDED 31 JULY 2025 29 Prior period adjustment (Continued) - 33 - Reconciliation of changes in profit for the previous financial period 2024 \u00a3 Adjustments to prior year Total adjustments - Profit as previously reported 900,000 Profit as adjusted 900,000 Notes to reconciliation A prior year adjustment has been made to correct the omission of a dividend declared in the prior financial year. The adjustment has been recognised by restating the comparative figures. The correction resulted in a \u00a3467,959 reduction in retained earnings as at 1 August 2024."
+}

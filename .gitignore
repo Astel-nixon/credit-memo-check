@@ -1,0 +1,9 @@
+.env
+__pycache__/
+runs/
+checked/
+bind_v2.json
+numbers_v2.json
+coverage_*.json
+results_*.zip
+raw_fail.txt

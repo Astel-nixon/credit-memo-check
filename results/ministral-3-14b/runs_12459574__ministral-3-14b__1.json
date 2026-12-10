@@ -1,0 +1,325 @@
+{
+ "model": "ministral-3:14b",
+ "crn": "12459574",
+ "usage": {
+  "prompt_tokens": 16076,
+  "completion_tokens": 3045,
+  "seconds": 189.7
+ },
+ "memo": {
+  "company": "MANSFIELD POLLARD GROUP LIMITED",
+  "sections": [
+   {
+    "heading": "Business Overview",
+    "sentences": [
+     {
+      "text": "Mansfield Pollard Group is a manufacturer of non-domestic cooling and ventilation equipment, with a strategic focus on growth and profitability as outlined in its 5-year plan. The company achieved significant progress by expanding its DataCentres business and selling its historical brand Cantech, which contributed to its growth trajectory.",
+      "quote": "The directors present the strategic report for the year ended 31 July 2025. Review of the business In continuation of the 5-year plan\u2019s growth & profitability trajectory & even exceeding expectation, this financial year saw major projects, including DataCentres continuing to expand out at pace.",
+      "numbers": [
+       {
+        "value": 5,
+        "unit": "years",
+        "period_end": "2025-07-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "The company\u2019s principal activity remains the manufacture of cooling and ventilation equipment, with a focus on innovation and expansion into new geographical markets such as the GCC and India.",
+      "quote": "The principal activity of the company and group continued to be that of the manufacture of non-domestic cooling and ventilation equipment.",
+      "numbers": []
+     }
+    ]
+   },
+   {
+    "heading": "Trading Performance",
+    "sentences": [
+     {
+      "text": "Turnover increased by **17%** to **GBP_27.9m** (2024: **GBP_23.8m**), slightly below original forecasts but still representing a strong year-on-year growth.",
+      "quote": "Turnover for the year of \u00a327.9m was slightly behind original performance forecasts, however still a material increase of 17% year-on-year.",
+      "numbers": [
+       {
+        "value": 27.9,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": false
+       },
+       {
+        "value": 23.8,
+        "unit": "GBP_m",
+        "period_end": "2024-07-31",
+        "calculated": false
+       },
+       {
+        "value": 17,
+        "unit": "pct",
+        "period_end": "2025-07-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Gross margin improved significantly by **12 percentage points**, driven by operational efficiencies, cost savings, and the consolidation of operations onto a single site.",
+      "quote": "gross margin increased materially, up by 12 percentage points. The previous year\u2019s expectation of ROI associated with the business moved to bespoke offices alongside operations was fully realised.",
+      "numbers": [
+       {
+        "value": 12,
+        "unit": "pct",
+        "period_end": "2025-07-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Profitability",
+    "sentences": [
+     {
+      "text": "Net profit surged by **236%** to **GBP_3.9m** (2024: **GBP_1.2m**), primarily due to the sale of Cantech, improved margins, and cost efficiencies from the single-site consolidation.",
+      "quote": "the business delivered an impressive, reported net profit % increase of circa 236% to \u00a35.3m. This material increase in profitability came not only from the sale of Cantech & increased revenue.",
+      "numbers": [
+       {
+        "value": 3.9,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 5.3,
+          "period_end": "2025-07-31"
+         },
+         {
+          "value": 1.2,
+          "period_end": "2024-07-31"
+         }
+        ],
+        "formula": "(5.3 - 1.2) / 1.2 * 100"
+       },
+       {
+        "value": 1.2,
+        "unit": "GBP_m",
+        "period_end": "2024-07-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Operating profit grew from **GBP_1.6m** to **GBP_5.3m**, reflecting stronger core operations and one-off gains from strategic asset sales.",
+      "quote": "Operating profit 5,340,432 1,599,526",
+      "numbers": [
+       {
+        "value": 5.3,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": false
+       },
+       {
+        "value": 1.6,
+        "unit": "GBP_m",
+        "period_end": "2024-07-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Balance Sheet and Liquidity",
+    "sentences": [
+     {
+      "text": "Net current assets improved to **GBP_4.4m** (2024: **GBP_0.6m**), driven by a significant increase in cash reserves to **GBP_5.7m** (2024: **GBP_1.1m**).",
+      "quote": "Cash at bank and in hand 5,708,076 1,120,420 Net current assets 4,357,849 619,077",
+      "numbers": [
+       {
+        "value": 4.4,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": false
+       },
+       {
+        "value": 0.6,
+        "unit": "GBP_m",
+        "period_end": "2024-07-31",
+        "calculated": false
+       },
+       {
+        "value": 5.7,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": false
+       },
+       {
+        "value": 1.1,
+        "unit": "GBP_m",
+        "period_end": "2024-07-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Debtors decreased by **GBP_2.9m** to **GBP_3.7m** (2024: **GBP_6.6m**), improving working capital efficiency despite higher turnover.",
+      "quote": "Debtors 3,662,783 6,556,091",
+      "numbers": [
+       {
+        "value": 3.7,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": false
+       },
+       {
+        "value": 6.6,
+        "unit": "GBP_m",
+        "period_end": "2024-07-31",
+        "calculated": false
+       },
+       {
+        "value": 2.9,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 6.6,
+          "period_end": "2024-07-31"
+         },
+         {
+          "value": 3.7,
+          "period_end": "2025-07-31"
+         }
+        ],
+        "formula": "6.6 - 3.7"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Borrowings and Security",
+    "sentences": [
+     {
+      "text": "Total borrowings reduced to **GBP_57.3k** (2024: **GBP_164.5k**), with finance lease obligations now fully current and secured against related assets.",
+      "quote": "Obligations under finance leases 57,298 164,488 Finance lease obligations totalling \u00a357,298 (2024: \u00a3164,488) are secured against the assets to which they relate.",
+      "numbers": [
+       {
+        "value": 57.3,
+        "unit": "GBP_k",
+        "period_end": "2025-07-31",
+        "calculated": false
+       },
+       {
+        "value": 164.5,
+        "unit": "GBP_k",
+        "period_end": "2024-07-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Cash generated from operations was **GBP_6.2m** (2024: **GBP_2.1m**), providing strong liquidity support and offsetting dividend payments of **GBP_0.5m**.",
+      "quote": "Cash generated from operations 6,236,805 2,137,781 Dividends paid to equity shareholders (500,000)",
+      "numbers": [
+       {
+        "value": 6.2,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": false
+       },
+       {
+        "value": 2.1,
+        "unit": "GBP_m",
+        "period_end": "2024-07-31",
+        "calculated": false
+       },
+       {
+        "value": 0.5,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Key Risks",
+    "sentences": [
+     {
+      "text": "The primary risk is **UK economic uncertainty**, particularly its impact on major investment and growth plans, with **Data Centre revenue expected to decline materially** in the next financial year.",
+      "quote": "The principal risk for the current and coming year continues to stem from UK economic uncertainty and its effect on major investment and growth plans. As a result, revenue from this sector is expected to fall materially in the next financial year.",
+      "numbers": []
+     },
+     {
+      "text": "The Board remains confident in the long-term outlook, citing a **strong capital position** and planned projects in **Public and Healthcare sectors** to offset Data Centre delays.",
+      "quote": "The Board remains confident beyond this period, supported by the business\u2019s strong capital position, the planned commencement of other major projects, and the introduction of new hyperscale sites that are expected to sustain long-term growth.",
+      "numbers": []
+     }
+    ]
+   },
+   {
+    "heading": "Points to Raise with Management",
+    "sentences": [
+     {
+      "text": "Clarify the **GBP_2.9m reduction in debtors** and its sustainability given the **17% turnover growth**, as this may indicate improved collection efficiency or potential risks in customer concentration.",
+      "quote": "Debtors 3,662,783 6,556,091 Turnover for the year of \u00a327.9m was slightly behind original performance forecasts, however still a material increase of 17% year-on-year.",
+      "numbers": [
+       {
+        "value": 2.9,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 6.6,
+          "period_end": "2024-07-31"
+         },
+         {
+          "value": 3.7,
+          "period_end": "2025-07-31"
+         }
+        ],
+        "formula": "6.6 - 3.7"
+       },
+       {
+        "value": 17,
+        "unit": "pct",
+        "period_end": "2025-07-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Discuss the **impact of the Data Centre market contraction** and how the **GBP_5.7m cash reserve** will be deployed to support growth in **Public and Healthcare sectors** as outlined in the strategic report.",
+      "quote": "revenue from this sector is expected to fall materially in the next financial year. Growth is expected in areas such as Public and Healthcare, helping to balance any timing delays in the Data Centre pipeline. Cash at bank and in hand 5,708,076",
+      "numbers": [
+       {
+        "value": 5.7,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Review the **operational efficiency gains** from the single-site consolidation and whether these benefits are fully embedded, given the **GBP_1.2m increase in gross margin** and **GBP_0.5m dividend payment**.",
+      "quote": "gross margin increased materially, up by 12 percentage points. Dividends paid to equity shareholders (500,000) The previous year\u2019s expectation of ROI associated with the business moved to bespoke offices alongside operations was fully realised.",
+      "numbers": [
+       {
+        "value": 1.2,
+        "unit": "pct",
+        "period_end": "2025-07-31",
+        "calculated": false
+       },
+       {
+        "value": 0.5,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
