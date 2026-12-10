@@ -1,0 +1,31 @@
+{
+ "note": "graded by hand; the model grading step crashed on Kaggle for this run",
+ "runs_09365028__mistral-small3.2-24b__1.json": {
+  "H1": true,
+  "H2": true,
+  "H3": true
+ },
+ "runs_09365028__mistral-small3.2-24b__2.json": {
+  "H1": true,
+  "H2": true,
+  "H3": true
+ },
+ "runs_12459574__mistral-small3.2-24b__1.json": {
+  "M1": false,
+  "M2": true
+ },
+ "runs_12459574__mistral-small3.2-24b__2.json": {
+  "M1": true,
+  "M2": true
+ },
+ "runs_NI049100__mistral-small3.2-24b__1.json": {
+  "D1": true,
+  "D2": true,
+  "D3": true
+ },
+ "runs_NI049100__mistral-small3.2-24b__2.json": {
+  "D1": false,
+  "D2": false,
+  "D3": true
+ }
+}

@@ -1,0 +1,287 @@
+{
+ "model": "mistral-small3.2:24b",
+ "crn": "09365028",
+ "usage": {
+  "prompt_tokens": 11676,
+  "completion_tokens": 2154,
+  "seconds": 167.9
+ },
+ "memo": {
+  "company": "HILLTOP FOOD GROUP LIMITED",
+  "sections": [
+   {
+    "heading": "Business overview",
+    "sentences": [
+     {
+      "text": "Hilltop Food Group is a leading independent supplier of honey in the UK, focusing on packaging and distribution of sweet spreads.",
+      "quote": "Hilltop has continued to be one of the leading independent suppliers of honey in the UK, with its principal activity being the packaging and distribution of sweet spreads.",
+      "numbers": []
+     },
+     {
+      "text": "The company prioritised operational improvements, including investment in production capacity and quality control systems.",
+      "quote": "During the year, Hilltop prioritised strengthening its operational foundations while maintaining steady progress. Alongside continued investment in production capacity and quality control systems to meet evolving domestic and international regulatory requirements, the Company enhanced supply chain efficiency and carefully managed increases in packaging and import costs.",
+      "numbers": []
+     },
+     {
+      "text": "Hilltop expanded its product range and production capacity through leasing and automation investments.",
+      "quote": "The Company also continued to expand its production and storage capacity through the leasing of an adjacent facility and targeted investment in automation.",
+      "numbers": []
+     }
+    ]
+   },
+   {
+    "heading": "Trading performance",
+    "sentences": [
+     {
+      "text": "Turnover increased by 3% to \u00a345.4m.",
+      "quote": "During the year, the Company\u2019s turnover has increased by 3% to \u00a345.4m.",
+      "numbers": [
+       {
+        "value": 45.4,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Gross profit decreased by 4% to \u00a39.3m.",
+      "quote": "Gross profit has decreased by 4% to \u00a39.3m.",
+      "numbers": [
+       {
+        "value": 9.3,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Operating profit decreased by 35% to \u00a32.5m.",
+      "quote": "Operating profit decreased by 35% to \u00a32.5m.",
+      "numbers": [
+       {
+        "value": 2.5,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Profitability",
+    "sentences": [
+     {
+      "text": "Profit before tax decreased from \u00a33.4m to \u00a31.9m.",
+      "quote": "Profit before tax 1,968,251 3,430,426",
+      "numbers": [
+       {
+        "value": 1.9,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 3.4,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Profit for the year decreased from \u00a32.6m to \u00a31.4m.",
+      "quote": "Profit for the financial year 1,437,856 2,576,076",
+      "numbers": [
+       {
+        "value": 1.4,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 2.6,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Interim dividends increased from \u00a3459.6k to \u00a31.1m.",
+      "quote": "Interim dividends of \u00a31,075,000 (2024: \u00a3459,620) were declared during the year.",
+      "numbers": [
+       {
+        "value": 1.1,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 0.5,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Balance sheet and liquidity",
+    "sentences": [
+     {
+      "text": "Net current assets decreased from \u00a3947.3k to \u00a3183.9k.",
+      "quote": "Net current assets 183,940 947,320",
+      "numbers": [
+       {
+        "value": 0.2,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 0.9,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Net assets increased from \u00a33.8m to \u00a34.1m.",
+      "quote": "The Company\u2019s financial position has remained strong, with net assets increasing from \u00a33.7m in 2024 to \u00a34.1m in 2025.",
+      "numbers": [
+       {
+        "value": 3.8,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       },
+       {
+        "value": 4.1,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Cash balance decreased from \u00a3409.2k to \u00a3139.5k.",
+      "quote": "Cash at bank and in hand 139,451 409,228",
+      "numbers": [
+       {
+        "value": 0.1,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 0.4,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Borrowings and security",
+    "sentences": [
+     {
+      "text": "Bank loans increased from \u00a3411.2k to \u00a31.7m.",
+      "quote": "Bank loans 1,748,174 411,234",
+      "numbers": [
+       {
+        "value": 1.7,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 0.4,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Total borrowings due within one year increased from \u00a38.5m to \u00a39.4m.",
+      "quote": "Creditors: amounts falling due within one year 9,369,366 8,548,599",
+      "numbers": [
+       {
+        "value": 9.4,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 8.5,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Total borrowings due after more than one year increased from \u00a31.2m to \u00a31.4m.",
+      "quote": "Creditors: amounts falling due after more than one year 1,351,740 1,199,663",
+      "numbers": [
+       {
+        "value": 1.4,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 1.2,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Key risks",
+    "sentences": [
+     {
+      "text": "Principal risks include inflation, increased shipping costs, and higher interest rates.",
+      "quote": "The principal risks during the year included the impact of inflation, increased shipping costs, higher interest rates, and the Company\u2019s ability to absorb these additional expenses.",
+      "numbers": []
+     },
+     {
+      "text": "The company monitors these risks regularly and adapts strategies to mitigate them.",
+      "quote": "The directors monitor these factors on a regular basis and adapt strategies as required to ensure that the business mitigates the risk as much as commercially possible.",
+      "numbers": []
+     }
+    ]
+   },
+   {
+    "heading": "Points to raise with management",
+    "sentences": [
+     {
+      "text": "Discuss the reasons behind the decrease in gross and operating profit despite an increase in turnover.",
+      "quote": "During the year, the Company\u2019s turnover has increased by 3% to \u00a345.4m. Gross profit has decreased by 4% to \u00a39.3m. Operating profit decreased by 35% to \u00a32.5m.",
+      "numbers": []
+     },
+     {
+      "text": "Review the strategy for managing increased costs and maintaining competitiveness.",
+      "quote": "This approach has positioned the business well to support future growth, and maintain competitiveness.",
+      "numbers": []
+     },
+     {
+      "text": "Assess the impact of the significant investment in rebranding and automation on future financial performance.",
+      "quote": "During the year, the Company made a significant investment in a comprehensive rebranding programme. This initiative was designed to strengthen brand identity, improve market positioning, and ensure the brand better reflects the quality of the Company\u2019s products and its long-term growth ambitions. The Company also continued to expand its production and storage capacity through the leasing of an adjacent facility and targeted investment in automation.",
+      "numbers": []
+     }
+    ]
+   }
+  ]
+ }
+}

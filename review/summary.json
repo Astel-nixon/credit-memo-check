@@ -1,1 +1,18 @@
-{"sentences": 119, "errors": 17, "v1_caught": 17, "v1_false": 48, "v2_caught": 12, "v2_false": 1}
+{
+ "ministral-3-14b": {
+  "sentences": 119,
+  "errors": 17,
+  "v1_caught": 17,
+  "v1_false": 48,
+  "v2_caught": 12,
+  "v2_false": 1
+ },
+ "mistral-small3.2-24b": {
+  "sentences": 92,
+  "errors": 12,
+  "v2_caught": 10,
+  "v2_false": 4,
+  "must_catch": "13 of 16",
+  "quotes_near_verbatim": "83 of 92"
+ }
+}

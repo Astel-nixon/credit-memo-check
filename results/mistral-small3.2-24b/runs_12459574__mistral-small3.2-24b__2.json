@@ -1,0 +1,466 @@
+{
+ "model": "mistral-small3.2:24b",
+ "crn": "12459574",
+ "usage": {
+  "prompt_tokens": 16075,
+  "completion_tokens": 3825,
+  "seconds": 324.4
+ },
+ "memo": {
+  "company": "MANSFIELD POLLARD GROUP LIMITED",
+  "sections": [
+   {
+    "heading": "Business overview",
+    "sentences": [
+     {
+      "text": "The company manufactures non-domestic cooling and ventilation equipment, as stated in the directors' report: \u201cThe principal activity of the company and group continued to be that of the manufacture of non-domestic cooling and ventilation equipment.\u201d",
+      "quote": "The principal activity of the company and group continued to be that of the manufacture of non-domestic cooling and ventilation equipment.",
+      "numbers": [
+       {
+        "value": 0,
+        "unit": "count",
+        "period_end": "2025-07-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Trading performance",
+    "sentences": [
+     {
+      "text": "Turnover increased by 17% to \u00a327.9m, driven by major projects and the sale of the Cantech brand: \u201cTurnover for the year of \u00a327.9m was slightly behind original performance forecasts, however still a material increase of 17% year-on-year.\u201d",
+      "quote": "Turnover for the year of \u00a327.9m was slightly behind original performance forecasts, however still a material increase of 17% year-on-year.",
+      "numbers": [
+       {
+        "value": 27.9,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": false
+       },
+       {
+        "value": 17,
+        "unit": "pct",
+        "period_end": "2025-07-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Debtors decreased by \u00a32.9m to \u00a33.7m, while creditors decreased by \u00a32.1m to \u00a35.4m: \u201cAmounts falling due within one year: Trade debtors 2,327,711 4,806,558 ... Accruals and deferred income 2,268,679 3,279,840.\u201d",
+      "quote": "Amounts falling due within one year: Trade debtors 2,327,711 4,806,558 ... Accruals and deferred income 2,268,679 3,279,840.",
+      "numbers": [
+       {
+        "value": 2.327711,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": false
+       },
+       {
+        "value": 4.806558,
+        "unit": "GBP_m",
+        "period_end": "2024-07-31",
+        "calculated": false
+       },
+       {
+        "value": 2.268679,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": false
+       },
+       {
+        "value": 3.27984,
+        "unit": "GBP_m",
+        "period_end": "2024-07-31",
+        "calculated": false
+       },
+       {
+        "value": 2.9,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 4.806558,
+          "period_end": "2024-07-31"
+         },
+         {
+          "value": 2.327711,
+          "period_end": "2025-07-31"
+         }
+        ],
+        "formula": "(a-b)/b"
+       },
+       {
+        "value": 2.1,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 3.27984,
+          "period_end": "2024-07-31"
+         },
+         {
+          "value": 2.268679,
+          "period_end": "2025-07-31"
+         }
+        ],
+        "formula": "(a-b)/b"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Profitability",
+    "sentences": [
+     {
+      "text": "Gross profit increased by \u00a34.7m to \u00a312.4m, with a 12 percentage point increase in gross margin: \u201cGross profit 12,376,556 7,631,332 ... The previous year\u2019s expectation of ROI associated with the business moved to bespoke offices alongside operations was fully realised as projects for large multinational brands across Commercial and Retail offerings were secured.\u201d",
+      "quote": "Gross profit 12,376,556 7,631,332 ... The previous year\u2019s expectation of ROI associated with the business moved to bespoke offices alongside operations was fully realised as projects for large multinational brands across Commercial and Retail offerings were secured.",
+      "numbers": [
+       {
+        "value": 12.376556,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": false
+       },
+       {
+        "value": 7.631332,
+        "unit": "GBP_m",
+        "period_end": "2024-07-31",
+        "calculated": false
+       },
+       {
+        "value": 4.7,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 12.376556,
+          "period_end": "2025-07-31"
+         },
+         {
+          "value": 7.631332,
+          "period_end": "2024-07-31"
+         }
+        ],
+        "formula": "(a-b)"
+       },
+       {
+        "value": 12,
+        "unit": "pct",
+        "period_end": "2025-07-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Operating profit increased by \u00a33.7m to \u00a35.3m: \u201cOperating profit 4 5,340,432 1,599,526.\u201d",
+      "quote": "Operating profit 4 5,340,432 1,599,526.",
+      "numbers": [
+       {
+        "value": 5.340432,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": false
+       },
+       {
+        "value": 1.599526,
+        "unit": "GBP_m",
+        "period_end": "2024-07-31",
+        "calculated": false
+       },
+       {
+        "value": 3.7,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 5.340432,
+          "period_end": "2025-07-31"
+         },
+         {
+          "value": 1.599526,
+          "period_end": "2024-07-31"
+         }
+        ],
+        "formula": "(a-b)"
+       }
+      ]
+     },
+     {
+      "text": "Net profit increased by \u00a32.7m to \u00a33.9m: \u201cProfit for the financial year 3,914,927 1,171,355.\u201d",
+      "quote": "Profit for the financial year 3,914,927 1,171,355.",
+      "numbers": [
+       {
+        "value": 3.914927,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": false
+       },
+       {
+        "value": 1.171355,
+        "unit": "GBP_m",
+        "period_end": "2024-07-31",
+        "calculated": false
+       },
+       {
+        "value": 2.7,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 3.914927,
+          "period_end": "2025-07-31"
+         },
+         {
+          "value": 1.171355,
+          "period_end": "2024-07-31"
+         }
+        ],
+        "formula": "(a-b)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Balance sheet and liquidity",
+    "sentences": [
+     {
+      "text": "Total assets less current liabilities increased by \u00a33.4m to \u00a36.6m: \u201cTotal assets less current liabilities 6,608,122 3,208,402.\u201d",
+      "quote": "Total assets less current liabilities 6,608,122 3,208,402.",
+      "numbers": [
+       {
+        "value": 6.608122,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": false
+       },
+       {
+        "value": 3.208402,
+        "unit": "GBP_m",
+        "period_end": "2024-07-31",
+        "calculated": false
+       },
+       {
+        "value": 3.4,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 6.608122,
+          "period_end": "2025-07-31"
+         },
+         {
+          "value": 3.208402,
+          "period_end": "2024-07-31"
+         }
+        ],
+        "formula": "(a-b)"
+       }
+      ]
+     },
+     {
+      "text": "Net current assets decreased by \u00a31.8m to \u00a34.4m: \u201cNet current assets 4,357,849 619,077.\u201d",
+      "quote": "Net current assets 4,357,849 619,077.",
+      "numbers": [
+       {
+        "value": 4.357849,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": false
+       },
+       {
+        "value": 0.619077,
+        "unit": "GBP_m",
+        "period_end": "2024-07-31",
+        "calculated": false
+       },
+       {
+        "value": 1.8,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 4.357849,
+          "period_end": "2025-07-31"
+         },
+         {
+          "value": 0.619077,
+          "period_end": "2024-07-31"
+         }
+        ],
+        "formula": "(a-b)"
+       }
+      ]
+     },
+     {
+      "text": "Cash at bank and in hand increased by \u00a34.6m to \u00a35.7m: \u201cCash at bank and in hand 5,708,076 1,120,420.\u201d",
+      "quote": "Cash at bank and in hand 5,708,076 1,120,420.",
+      "numbers": [
+       {
+        "value": 5.708076,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": false
+       },
+       {
+        "value": 1.12042,
+        "unit": "GBP_m",
+        "period_end": "2024-07-31",
+        "calculated": false
+       },
+       {
+        "value": 4.6,
+        "unit": "GBP_m",
+        "period_end": "2025-07-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 5.708076,
+          "period_end": "2025-07-31"
+         },
+         {
+          "value": 1.12042,
+          "period_end": "2024-07-31"
+         }
+        ],
+        "formula": "(a-b)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Borrowings and security",
+    "sentences": [
+     {
+      "text": "Finance lease obligations decreased by \u00a3107.2k to \u00a357.3k: \u201cFuture minimum lease payments due under finance leases: Within one year 57,298 107,647.\u201d",
+      "quote": "Future minimum lease payments due under finance leases: Within one year 57,298 107,647.",
+      "numbers": [
+       {
+        "value": 57.298,
+        "unit": "GBP_k",
+        "period_end": "2025-07-31",
+        "calculated": false
+       },
+       {
+        "value": 107.647,
+        "unit": "GBP_k",
+        "period_end": "2024-07-31",
+        "calculated": false
+       },
+       {
+        "value": 107.2,
+        "unit": "GBP_k",
+        "period_end": "2025-07-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 107.647,
+          "period_end": "2024-07-31"
+         },
+         {
+          "value": 57.298,
+          "period_end": "2025-07-31"
+         }
+        ],
+        "formula": "(a-b)"
+       }
+      ]
+     },
+     {
+      "text": "Secured creditors for finance lease obligations amount to \u00a357.3k: \u201cSecured creditors Finance lease obligations totalling \u00a357,298 (2024: \u00a3164,488) are secured against the assets to which they relate.\u201d",
+      "quote": "Secured creditors Finance lease obligations totalling \u00a357,298 (2024: \u00a3164,488) are secured against the assets to which they relate.",
+      "numbers": [
+       {
+        "value": 57.298,
+        "unit": "GBP_k",
+        "period_end": "2025-07-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Key risks",
+    "sentences": [
+     {
+      "text": "The principal risk is UK economic uncertainty affecting major investment and growth plans, particularly in the Data Centre market: \u201cThe principal risk for the current and coming year continues to stem from UK economic uncertainty and its effect on major investment and growth plans.\u201d",
+      "quote": "The principal risk for the current and coming year continues to stem from UK economic uncertainty and its effect on major investment and growth plans.",
+      "numbers": [
+       {
+        "value": 0,
+        "unit": "count",
+        "period_end": "2025-07-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Revenue from the Data Centre sector is expected to fall materially in the next financial year: \u201cAs a result, revenue from this sector is expected to fall materially in the next financial year.\u201d",
+      "quote": "As a result, revenue from this sector is expected to fall materially in the next financial year.",
+      "numbers": [
+       {
+        "value": 0,
+        "unit": "count",
+        "period_end": "2025-07-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Points to raise with management",
+    "sentences": [
+     {
+      "text": "Discuss the impact of the expected decline in Data Centre sector revenue on the company's growth plans and financial projections: \u201cThe principal risk for the current and coming year continues to stem from UK economic uncertainty and its effect on major investment and growth plans.\u201d",
+      "quote": "The principal risk for the current and coming year continues to stem from UK economic uncertainty and its effect on major investment and growth plans.",
+      "numbers": [
+       {
+        "value": 0,
+        "unit": "count",
+        "period_end": "2025-07-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Inquire about the company's strategy to mitigate the risks associated with UK economic uncertainty: \u201cThe principal risk for the current and coming year continues to stem from UK economic uncertainty and its effect on major investment and growth plans.\u201d",
+      "quote": "The principal risk for the current and coming year continues to stem from UK economic uncertainty and its effect on major investment and growth plans.",
+      "numbers": [
+       {
+        "value": 0,
+        "unit": "count",
+        "period_end": "2025-07-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Review the company's plans for expanding into new geographical markets, such as the GCC and India: \u201cThe Board have already started with expansion in to new Geographical markets with partnerships and new setups well on in the pipeline for the GCC and India.\u201d",
+      "quote": "The Board have already started with expansion in to new Geographical markets with partnerships and new setups well on in the pipeline for the GCC and India.",
+      "numbers": [
+       {
+        "value": 0,
+        "unit": "count",
+        "period_end": "2025-07-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

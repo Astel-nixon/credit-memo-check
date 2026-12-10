@@ -1,14 +1,13 @@
-"""Checker v2: number layer rebuilt after reviewing v1's false alarms by hand.
-
-Changes from v1 (each one came from a false alarm or a miss in the first run):
- 1. Numbers are read from the memo TEXT itself, not from the model's own list of its numbers.
-    (v1 trusted that list; the model left out numbers it had got wrong.)
- 2. Ground truth = every figure printed in the accounts (tagged or not) plus every change,
-    %-change and ratio between two printed figures. Group figures win over parent-company ones.
-    (v1 mixed the parent company's figures with the group's, which confused the judge.)
- 3. Tag signs are ignored: a filer tagged positive operating cash flow as negative.
- 4. Direction words ("fell 35%") are compared on size; units k/m/thousand/million are normalised.
-A memo number that matches none of this is UNMATCHED and goes to a person."""
+# checker v2, number side. rewritten after going through v1's 48 false alarms by hand.
+# what changed and why:
+#  - read the numbers out of the sentence text. v1 trusted the model's own "numbers" list,
+#    and the model quietly left out the ones it got wrong
+#  - ground truth = everything printed in the accounts (tagged or not) + changes, % changes, a few ratios.
+#    group figures win over parent-company ones (v1 mixed them up)
+#  - ignore the sign attribute on tags, one filer tagged positive operating cash flow as negative
+#  - "fell 35%" vs "-35%": compare size only. k / m / thousand / million all normalised
+# anything that still doesn't match is UNMATCHED and goes to a person.
+# bind.py builds on this (ties each number to its line item).
 import json, re, sys, itertools
 from pathlib import Path
 
@@ -75,7 +74,7 @@ def source_numbers(doc):
         derived_gbp.add(abs(a - b))
         if b: derived_pct.add(abs(a - b) / b * 100)
         if a: derived_pct.add(abs(a - b) / a * 100)
-    # standard credit ratios only (a free-for-all over every pair of figures matches almost anything)
+    # only the usual ratios. tried every pair of figures first - matches almost anything, useless
     def series(name):
         return by.get((name, ()), {})
     turn = dict(series('TurnoverRevenue'))
@@ -101,7 +100,7 @@ def source_numbers(doc):
 
 
 def close(v, pool, dec, kind, scale=1, pct_floor=0.05):
-    # tolerance = half of the last digit the memo shows (45.4m -> +/-0.05m; 35% -> +/-0.5)
+    # tolerance = half the last digit shown, so 45.4m -> +/-0.05m, 35% -> +/-0.5
     tol = 0.5 * 10 ** -dec * scale
     if kind == 'pct':
         tol = max(tol, pct_floor)

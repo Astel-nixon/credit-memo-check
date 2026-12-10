@@ -1,0 +1,379 @@
+{
+ "model": "mistral-small3.2:24b",
+ "crn": "NI049100",
+ "usage": {
+  "prompt_tokens": 15735,
+  "completion_tokens": 2969,
+  "seconds": 247.9
+ },
+ "memo": {
+  "company": "Mash Direct Limited",
+  "sections": [
+   {
+    "heading": "Business overview",
+    "sentences": [
+     {
+      "text": "The company manufactures and distributes mashed potato and other vegetables to wholesale and retail markets.",
+      "quote": "The principal activity of the company is the manufacture and distribution of mashed potato and other vegetables to the wholesale and retail markets.",
+      "numbers": [
+       {
+        "value": 1,
+        "unit": "count",
+        "period_end": "2025-12-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Trading performance",
+    "sentences": [
+     {
+      "text": "Turnover increased by 14.1% to \u00a332.80m, driven by expanded distribution and new product launches.",
+      "quote": "Mash Direct Limited delivered turnover of \u00a332.80 million for the year ended December 2025, a 14.1% increase from turnover in the ten month period to December 2024, on a pro-rata basis.",
+      "numbers": [
+       {
+        "value": 32.8,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 14.1,
+        "unit": "pct",
+        "period_end": "2025-12-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "EBITDA rose to \u00a33.400m (10.4% of sales), up from \u00a32.413m in the prior period.",
+      "quote": "The Company significantly improved EBITDA to \u00a33.400m for the year ended December 2025, compared with \u00a32.413m in the ten months to December 2024. EBITDA as a percentage of sales rose to 10.4%",
+      "numbers": [
+       {
+        "value": 3.4,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 2.413,
+        "unit": "GBP_m",
+        "period_end": "2024-12-31",
+        "calculated": false
+       },
+       {
+        "value": 10.4,
+        "unit": "pct",
+        "period_end": "2025-12-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Profit after tax reached \u00a31.462m, a substantial improvement from \u00a30.394m in the prior period.",
+      "quote": "The net result showed a profit after tax for the year of \u00a31.462m, representing a major improvement from the \u00a30.394m profit after tax in the ten months to December 2024.",
+      "numbers": [
+       {
+        "value": 1.462,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 0.394,
+        "unit": "GBP_m",
+        "period_end": "2024-12-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Profitability",
+    "sentences": [
+     {
+      "text": "Gross profit increased to \u00a312.341m (37.7% of sales) from \u00a38.622m (36.0% of sales) in the prior period.",
+      "quote": "Gross profit 12,340,710 8,622,158",
+      "numbers": [
+       {
+        "value": 12.341,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 12340710,
+          "period_end": "2025-12-31"
+         },
+         {
+          "value": 32797415,
+          "period_end": "2025-12-31"
+         }
+        ],
+        "formula": "a/b"
+       },
+       {
+        "value": 8.622,
+        "unit": "GBP_m",
+        "period_end": "2024-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 8622158,
+          "period_end": "2024-12-31"
+         },
+         {
+          "value": 23950778,
+          "period_end": "2024-12-31"
+         }
+        ],
+        "formula": "a/b"
+       },
+       {
+        "value": 37.7,
+        "unit": "pct",
+        "period_end": "2025-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 12340710,
+          "period_end": "2025-12-31"
+         },
+         {
+          "value": 32797415,
+          "period_end": "2025-12-31"
+         }
+        ],
+        "formula": "a/b"
+       },
+       {
+        "value": 36.0,
+        "unit": "pct",
+        "period_end": "2024-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 8622158,
+          "period_end": "2024-12-31"
+         },
+         {
+          "value": 23950778,
+          "period_end": "2024-12-31"
+         }
+        ],
+        "formula": "a/b"
+       }
+      ]
+     },
+     {
+      "text": "Operating profit increased to \u00a32.371m (7.2% of sales) from \u00a31.450m (6.1% of sales) in the prior period.",
+      "quote": "Operating profit 8 2,370,627 1,449,917",
+      "numbers": [
+       {
+        "value": 2.371,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 2370627,
+          "period_end": "2025-12-31"
+         },
+         {
+          "value": 32797415,
+          "period_end": "2025-12-31"
+         }
+        ],
+        "formula": "a/b"
+       },
+       {
+        "value": 1.45,
+        "unit": "GBP_m",
+        "period_end": "2024-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 1449917,
+          "period_end": "2024-12-31"
+         },
+         {
+          "value": 23950778,
+          "period_end": "2024-12-31"
+         }
+        ],
+        "formula": "a/b"
+       },
+       {
+        "value": 7.2,
+        "unit": "pct",
+        "period_end": "2025-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 2370627,
+          "period_end": "2025-12-31"
+         },
+         {
+          "value": 32797415,
+          "period_end": "2025-12-31"
+         }
+        ],
+        "formula": "a/b"
+       },
+       {
+        "value": 6.1,
+        "unit": "pct",
+        "period_end": "2024-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 1449917,
+          "period_end": "2024-12-31"
+         },
+         {
+          "value": 23950778,
+          "period_end": "2024-12-31"
+         }
+        ],
+        "formula": "a/b"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Balance sheet and liquidity",
+    "sentences": [
+     {
+      "text": "Current assets increased to \u00a312.338m from \u00a312.112m, with stock rising to \u00a31.192m and debtors to \u00a310.908m.",
+      "quote": "Current Assets Stocks 16 1,191,624 976,508 Debtors 17 - amounts falling due after more than one year 5,636,834 5,460,865 - amounts falling due within one year 5,454,001 5,009,940 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 12,338,287 12,112,434",
+      "numbers": [
+       {
+        "value": 12.338,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 12.112,
+        "unit": "GBP_m",
+        "period_end": "2024-12-31",
+        "calculated": false
+       },
+       {
+        "value": 1.192,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 1191624,
+          "period_end": "2025-12-31"
+         }
+        ],
+        "formula": "a/1000000"
+       },
+       {
+        "value": 10.908,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 5636834,
+          "period_end": "2025-12-31"
+         },
+         {
+          "value": 5454001,
+          "period_end": "2025-12-31"
+         }
+        ],
+        "formula": "a+b"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Borrowings and security",
+    "sentences": [
+     {
+      "text": "Total borrowings decreased to \u00a316.713m from \u00a318.363m, with bank loans and overdrafts at \u00a310.779m.",
+      "quote": "Financial liabilities at amortised cost Trade creditors, other creditors and accruals 5,119,732 5,607,843 Bank overdrafts and loans 10,778,949 11,680,391 Hire purchase agreements 814,515 1,075,154 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 16,713,196 18,363,388",
+      "numbers": [
+       {
+        "value": 16.713,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       },
+       {
+        "value": 18.363,
+        "unit": "GBP_m",
+        "period_end": "2024-12-31",
+        "calculated": false
+       },
+       {
+        "value": 10.779,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Key risks",
+    "sentences": [
+     {
+      "text": "The company is owed \u00a35.637m by MH Farms Limited, with recovery dependent on trading performance and service arrangements.",
+      "quote": "The company is owed \u00a35,636,834 by MH Farms Limited, a company under common control. Recovery depends on the continuation of the service arrangements between the companies and on MH Farms Limited's trading performance, which is affected by crop yields, weather and vegetable prices.",
+      "numbers": [
+       {
+        "value": 5.637,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 5636834,
+          "period_end": "2025-12-31"
+         }
+        ],
+        "formula": "a/1000000"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Points to raise with management",
+    "sentences": [
+     {
+      "text": "Discuss the strategy for managing the \u00a35.637m exposure to MH Farms Limited and the assumptions underlying recovery projections.",
+      "quote": "The balance is presented as falling due after more than one year, reflecting the expected timing of settlement. Recoverability of the amounts owed by MH Farms Limited At 31 December 2025 the carrying amount of the connected party debtor balance with MH Farms Limited was \u00a35,636,834 (2024: \u00a35,460,865).",
+      "numbers": [
+       {
+        "value": 5.637,
+        "unit": "GBP_m",
+        "period_end": "2025-12-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 5636834,
+          "period_end": "2025-12-31"
+         }
+        ],
+        "formula": "a/1000000"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

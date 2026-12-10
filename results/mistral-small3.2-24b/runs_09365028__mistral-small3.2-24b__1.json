@@ -1,0 +1,509 @@
+{
+ "model": "mistral-small3.2:24b",
+ "crn": "09365028",
+ "usage": {
+  "prompt_tokens": 11676,
+  "completion_tokens": 4131,
+  "seconds": 491.8
+ },
+ "memo": {
+  "company": "HILLTOP FOOD GROUP LIMITED",
+  "sections": [
+   {
+    "heading": "Business overview",
+    "sentences": [
+     {
+      "text": "Hilltop is a leading independent supplier of honey in the UK, focusing on packaging and distribution of sweet spreads.",
+      "quote": "Hilltop has continued to be one of the leading independent suppliers of honey in the UK, with its principal activity being the packaging and distribution of sweet spreads.",
+      "numbers": [
+       {
+        "value": 1,
+        "unit": "count",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "The company prioritised operational improvements, including investment in production capacity and quality control systems.",
+      "quote": "During the year, Hilltop prioritised strengthening its operational foundations while maintaining steady progress. Alongside continued investment in production capacity and quality control systems to meet evolving domestic and international regulatory requirements, the Company enhanced supply chain efficiency and carefully managed increases in packaging and import costs.",
+      "numbers": [
+       {
+        "value": 1,
+        "unit": "count",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "The company expanded its production and storage capacity through leasing and automation investment.",
+      "quote": "The Company also continued to expand its production and storage capacity through the leasing of an adjacent facility and targeted investment in automation.",
+      "numbers": [
+       {
+        "value": 1,
+        "unit": "count",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Trading performance",
+    "sentences": [
+     {
+      "text": "Turnover increased by 3% to \u00a345.4m.",
+      "quote": "During the year, the Company\u2019s turnover has increased by 3% to \u00a345.4m.",
+      "numbers": [
+       {
+        "value": 45.4,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 3,
+        "unit": "pct",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Gross profit decreased by 4% to \u00a39.3m.",
+      "quote": "Gross profit has decreased by 4% to \u00a39.3m.",
+      "numbers": [
+       {
+        "value": 9.3,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 4,
+        "unit": "pct",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Operating profit decreased by 35% to \u00a32.5m.",
+      "quote": "Operating profit decreased by 35% to \u00a32.5m.",
+      "numbers": [
+       {
+        "value": 2.5,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 35,
+        "unit": "pct",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Profitability",
+    "sentences": [
+     {
+      "text": "Profit before tax decreased to \u00a31.97m from \u00a33.43m.",
+      "quote": "Profit before tax 1,968,251 3,430,426",
+      "numbers": [
+       {
+        "value": 1.97,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 1968251,
+          "period_end": "2025-08-31"
+         },
+         {
+          "value": 1000000,
+          "period_end": "2025-08-31"
+         }
+        ],
+        "formula": "a/b"
+       },
+       {
+        "value": 3.43,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 3430426,
+          "period_end": "2024-08-31"
+         },
+         {
+          "value": 1000000,
+          "period_end": "2024-08-31"
+         }
+        ],
+        "formula": "a/b"
+       }
+      ]
+     },
+     {
+      "text": "Tax on profit decreased to \u00a30.53m from \u00a30.85m.",
+      "quote": "Tax on profit ( 530,395 ) ( 854,350 )",
+      "numbers": [
+       {
+        "value": 0.53,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 530395,
+          "period_end": "2025-08-31"
+         },
+         {
+          "value": 1000000,
+          "period_end": "2025-08-31"
+         }
+        ],
+        "formula": "a/b"
+       },
+       {
+        "value": 0.85,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 854350,
+          "period_end": "2024-08-31"
+         },
+         {
+          "value": 1000000,
+          "period_end": "2024-08-31"
+         }
+        ],
+        "formula": "a/b"
+       }
+      ]
+     },
+     {
+      "text": "Profit for the year decreased to \u00a31.44m from \u00a32.58m.",
+      "quote": "Profit for the financial year 1,437,856 2,576,076",
+      "numbers": [
+       {
+        "value": 1.44,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 1437856,
+          "period_end": "2025-08-31"
+         },
+         {
+          "value": 1000000,
+          "period_end": "2025-08-31"
+         }
+        ],
+        "formula": "a/b"
+       },
+       {
+        "value": 2.58,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 2576076,
+          "period_end": "2024-08-31"
+         },
+         {
+          "value": 1000000,
+          "period_end": "2024-08-31"
+         }
+        ],
+        "formula": "a/b"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Balance sheet and liquidity",
+    "sentences": [
+     {
+      "text": "Net current assets decreased to \u00a3183.9k from \u00a3947.3k.",
+      "quote": "Net current assets 183,940 947,320",
+      "numbers": [
+       {
+        "value": 183.9,
+        "unit": "GBP_k",
+        "period_end": "2025-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 183940,
+          "period_end": "2025-08-31"
+         },
+         {
+          "value": 1000,
+          "period_end": "2025-08-31"
+         }
+        ],
+        "formula": "a/b"
+       },
+       {
+        "value": 947.3,
+        "unit": "GBP_k",
+        "period_end": "2024-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 947320,
+          "period_end": "2024-08-31"
+         },
+         {
+          "value": 1000,
+          "period_end": "2024-08-31"
+         }
+        ],
+        "formula": "a/b"
+       }
+      ]
+     },
+     {
+      "text": "Net assets increased to \u00a34.13m from \u00a33.77m.",
+      "quote": "Net assets 4,133,949 3,771,093",
+      "numbers": [
+       {
+        "value": 4.13,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 4133949,
+          "period_end": "2025-08-31"
+         },
+         {
+          "value": 1000000,
+          "period_end": "2025-08-31"
+         }
+        ],
+        "formula": "a/b"
+       },
+       {
+        "value": 3.77,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 3771093,
+          "period_end": "2024-08-31"
+         },
+         {
+          "value": 1000000,
+          "period_end": "2024-08-31"
+         }
+        ],
+        "formula": "a/b"
+       }
+      ]
+     },
+     {
+      "text": "Cash balance decreased to \u00a3139.5k from \u00a3409.2k.",
+      "quote": "Cash at bank and in hand 139,451 409,228",
+      "numbers": [
+       {
+        "value": 139.5,
+        "unit": "GBP_k",
+        "period_end": "2025-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 139451,
+          "period_end": "2025-08-31"
+         },
+         {
+          "value": 1000,
+          "period_end": "2025-08-31"
+         }
+        ],
+        "formula": "a/b"
+       },
+       {
+        "value": 409.2,
+        "unit": "GBP_k",
+        "period_end": "2024-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 409228,
+          "period_end": "2024-08-31"
+         },
+         {
+          "value": 1000,
+          "period_end": "2024-08-31"
+         }
+        ],
+        "formula": "a/b"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Borrowings and security",
+    "sentences": [
+     {
+      "text": "Bank loans increased to \u00a32.17m from \u00a30.87m.",
+      "quote": "Amounts falling due within one year Bank loans 1,748,174 411,234 Amounts falling due 1-2 years Bank loans 32,667 32,667 Amounts falling due 2-5 years Bank loans 392,000 424,667 2,172,841 868,568",
+      "numbers": [
+       {
+        "value": 2.17,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 2172841,
+          "period_end": "2025-08-31"
+         },
+         {
+          "value": 1000000,
+          "period_end": "2025-08-31"
+         }
+        ],
+        "formula": "a/b"
+       },
+       {
+        "value": 0.87,
+        "unit": "GBP_m",
+        "period_end": "2024-08-31",
+        "calculated": true,
+        "inputs": [
+         {
+          "value": 868568,
+          "period_end": "2024-08-31"
+         },
+         {
+          "value": 1000000,
+          "period_end": "2024-08-31"
+         }
+        ],
+        "formula": "a/b"
+       }
+      ]
+     },
+     {
+      "text": "Loans are secured by fixed and floating charges over the Company's assets.",
+      "quote": "Bank loans are secured by fixed and floating charges over the Company's assets.",
+      "numbers": [
+       {
+        "value": 1,
+        "unit": "count",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Revolving facility of \u00a31.7m is secured over the stock/trade of the business.",
+      "quote": "Included within bank loans is a revolving facility of \u00a31.7m issued by Santander PLC secured over the stock/ trade of the business.",
+      "numbers": [
+       {
+        "value": 1.7,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Key risks",
+    "sentences": [
+     {
+      "text": "Principal risks include inflation, increased shipping costs, and higher interest rates.",
+      "quote": "The principal risks during the year included the impact of inflation, increased shipping costs, higher interest rates, and the Company\u2019s ability to absorb these additional expenses.",
+      "numbers": [
+       {
+        "value": 1,
+        "unit": "count",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "The company monitors these risks regularly and adapts strategies to mitigate them.",
+      "quote": "The directors monitor these factors on a regular basis and adapt strategies as required to ensure that the business mitigates the risk as much as commercially possible.",
+      "numbers": [
+       {
+        "value": 1,
+        "unit": "count",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Points to raise with management",
+    "sentences": [
+     {
+      "text": "Discuss the reasons behind the decrease in gross and operating profit.",
+      "quote": "Gross profit has decreased by 4% to \u00a39.3m. Operating profit decreased by 35% to \u00a32.5m.",
+      "numbers": [
+       {
+        "value": 4,
+        "unit": "pct",
+        "period_end": "2025-08-31",
+        "calculated": false
+       },
+       {
+        "value": 35,
+        "unit": "pct",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Review the impact of increased borrowings and the strategy for managing debt.",
+      "quote": "Bank loans are secured by fixed and floating charges over the Company's assets. Included within bank loans is a revolving facility of \u00a31.7m issued by Santander PLC secured over the stock/ trade of the business.",
+      "numbers": [
+       {
+        "value": 1.7,
+        "unit": "GBP_m",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     },
+     {
+      "text": "Assess the effectiveness of operational improvements and their impact on future growth.",
+      "quote": "During the year, Hilltop prioritised strengthening its operational foundations while maintaining steady progress. Alongside continued investment in production capacity and quality control systems to meet evolving domestic and international regulatory requirements, the Company enhanced supply chain efficiency and carefully managed increases in packaging and import costs.",
+      "numbers": [
+       {
+        "value": 1,
+        "unit": "count",
+        "period_end": "2025-08-31",
+        "calculated": false
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

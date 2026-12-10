@@ -7,3 +7,4 @@ numbers_v2.json
 coverage_*.json
 results_*.zip
 raw_fail.txt
+.DS_Store
