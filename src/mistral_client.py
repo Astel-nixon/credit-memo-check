@@ -1,6 +1,7 @@
-# thin wrapper so the rest of the code doesn't care where the model runs
-#   ollama (default): open-weight Mistral model on the local box / Kaggle GPU, nothing leaves the machine
-#   api: Mistral's hosted API, key read from env or .env (MODEL_BACKEND=api)
+"""Model client. Two backends:
+ - LOCAL (default when MODEL_BACKEND=ollama): Mistral open-weight model served by Ollama on this machine.
+   Nothing leaves the laptop, which is the same pattern as a private deployment inside a bank.
+ - API: Mistral's hosted API (needs MISTRAL_API_KEY in .env)."""
 import json, os, time
 from pathlib import Path
 import requests
@@ -16,7 +17,7 @@ def _key():
     for line in (Path(__file__).resolve().parent.parent / '.env').read_text().splitlines():
         if line.startswith('MISTRAL_API_KEY='):
             return line.split('=', 1)[1].strip()
-    raise RuntimeError('MISTRAL_API_KEY not set')
+    raise RuntimeError('no key')
 
 
 def _parse(content):
@@ -26,10 +27,8 @@ def _parse(content):
     try:
         return json.loads(content)
     except json.JSONDecodeError:
-        # keep the broken output around so I can look at it later
         Path('raw_fail.txt').open('a').write('\n\n=====\n' + content)
-        # usually it's just cut off at num_predict, json_repair closes the brackets
-        from json_repair import repair_json
+        from json_repair import repair_json   # salvage output cut off at the token limit
         fixed = repair_json(content, return_objects=True)
         if isinstance(fixed, dict) and fixed:
             print('  (repaired truncated JSON)')
@@ -53,11 +52,9 @@ def chat(model, messages, json_mode=True, temperature=0.2, max_tokens=6000, retr
                 content = d['message']['content']
                 return (_parse(content) if json_mode else content), usage
             except (json.JSONDecodeError, requests.RequestException) as e:
-                print(f'  retry {i + 1} ({type(e).__name__})')
+                print('  retry', i + 1, type(e).__name__)
                 time.sleep(3)
-        raise RuntimeError('ollama call failed after retries')
-
-    # hosted API
+        raise RuntimeError('local model failed after retries')
     body = {'model': model, 'messages': messages, 'temperature': temperature, 'max_tokens': max_tokens}
     if json_mode:
         body['response_format'] = {'type': 'json_object'}
@@ -65,8 +62,7 @@ def chat(model, messages, json_mode=True, temperature=0.2, max_tokens=6000, retr
         r = requests.post('https://api.mistral.ai/v1/chat/completions',
                           headers={'Authorization': f'Bearer {_key()}'}, json=body, timeout=300)
         if r.status_code == 429 or r.status_code >= 500:
-            time.sleep(5 * (i + 1))  # rate limited / server error, back off
-            continue
+            time.sleep(5 * (i + 1)); continue
         r.raise_for_status()
         d = r.json()
         content = d['choices'][0]['message']['content']

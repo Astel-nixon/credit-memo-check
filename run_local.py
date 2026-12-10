@@ -1,7 +1,9 @@
-# runs the whole thing for one model: 2 memos per company, checker v1, coverage, then zips it up.
-#   python3 run_local.py ministral-3:14b
-# needs ollama running with the model pulled. finished drafts are skipped so it's safe to re-run
-# (Kaggle kept killing my sessions).
+"""One command to run the whole test on this laptop with a Mistral open-weight model via Ollama.
+
+    python3 run_local.py ministral-3:8b
+
+Drafts 2 memos per company, checks every claim, grades coverage, and zips the results
+into results_<model>.zip to send back. Safe to re-run: finished drafts are skipped."""
 import json, os, subprocess, sys, time, zipfile
 from pathlib import Path
 
@@ -19,9 +21,9 @@ safe = model.replace(':', '-').replace('/', '-')
 try:
     tags = requests.get('http://localhost:11434/api/tags', timeout=5).json()
 except Exception:
-    sys.exit('ollama not running? start it with: ollama serve')
+    sys.exit('Ollama is not running. Open the Ollama app (or run "ollama serve") and try again.')
 if not any(m['name'] == model or m['name'] == model + ':latest' for m in tags.get('models', [])):
-    sys.exit(f'model not pulled yet: ollama pull {model}')
+    sys.exit(f'Model not downloaded yet. Run:  ollama pull {model}')
 
 from draft import draft
 from check import run as check_run
@@ -54,4 +56,4 @@ with zipfile.ZipFile(zp, 'w', zipfile.ZIP_DEFLATED) as z:
     z.write(f'coverage_{safe}.json')
     z.writestr('machine.txt', subprocess.run(['uname', '-a'], capture_output=True, text=True).stdout
                + f'\nollama models: {[m["name"] for m in tags["models"]]}\nminutes: {(time.time()-t0)/60:.1f}\n')
-print(f'\ndone in {(time.time()-t0)/60:.0f} min -> {zp}')
+print(f'\nAll done in {(time.time()-t0)/60:.0f} min. Send me this file:  {zp}')

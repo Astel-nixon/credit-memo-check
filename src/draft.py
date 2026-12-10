@@ -1,8 +1,6 @@
-# drafts an annual-review credit memo from one company's filed accounts.
-# each sentence has to come with a quote from the accounts and a list of the numbers it uses,
-# so the checkers have something to test against.
-#
-#   python3 src/draft.py ministral-3:14b 09365028 1
+"""Step 1: Mistral drafts an annual-review credit memo from a company's filed accounts.
+Every sentence must carry the exact source passage it relies on, and every number
+must say whether it was read from the accounts or calculated (with its inputs)."""
 import json, sys
 from pathlib import Path
 from mistral_client import chat
@@ -30,7 +28,6 @@ Return JSON: {"company": str, "sections": [{"heading": str, "sentences": [{"text
 def draft(model, entity, text):
     msgs = [{'role': 'system', 'content': SYSTEM},
             {'role': 'user', 'content': f'Company: {entity}\n\nFILED ACCOUNTS (full text):\n{trim(text)}'}]
-    # 6000 wasn't enough for the longer accounts, memos got cut off mid-JSON
     return chat(model, msgs, max_tokens=12000)
 
 

@@ -1,6 +1,6 @@
-# did the memo raise the things a credit committee needs to hear?
-# MUST is my own list, from reading each set of accounts before running anything.
-# the model grades each memo against it, then I went through every grade by hand.
+"""Step 3: did the memo catch what a credit committee must hear?
+The must-catch list is my own judgement from reading each set of accounts (labelled as such in the deck).
+A Mistral Small call grades each memo against it; I then review every grade by hand."""
 import json, sys
 from pathlib import Path
 from mistral_client import chat
@@ -29,7 +29,7 @@ def memo_text(memo):
 
 def grade(run_path, model=None):
     import os
-    model = model or os.environ.get('JUDGE_MODEL', 'mistral-small-latest')  # run_local sets this to the drafting model
+    model = model or os.environ.get('JUDGE_MODEL', 'mistral-small-latest')
     r = json.loads(Path(run_path).read_text())
     pts = MUST[r['crn']]
     msgs = [{'role': 'system', 'content': PROMPT},

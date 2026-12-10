@@ -1,20 +1,14 @@
-# checker v2: tie each number in a sentence to the line item it's about, and only accept it if it
-# matches THAT item (either year, the change, the % change, or a margin).
-#
-# why: a wrong number can still "exist" somewhere in the accounts. e.g. one memo said stock rose
-# GBP 1.4m, it actually rose 1.0m, but 1.4m shows up elsewhere so v1 let it through.
-# numbers with no item keyword nearby fall back to "is it anywhere in the accounts".
-#
-#   python3 src/bind.py results/ministral-3-14b/runs_*.json   -> bind_v2.json
-#
-# 14B run: 12 of 17 wrong sentences flagged, 1 false alarm. misses are mostly meaning, not numbers.
+"""Checker v2, number layer: bind each number in a memo sentence to the line item it talks about,
+then check it against THAT item only (its level in either year, its change, its % change, or its margin).
+
+Why: in v1 a wrong number often 'matched' some unrelated figure in the accounts. Example: a memo said
+stock rose GBP 1.4m; stock actually rose GBP 1.0m, but 1.4m appears elsewhere in the accounts.
+Binding to the item closes that gap. Numbers with no recognisable item fall back to 'exists anywhere'."""
 import json, re, sys
 from pathlib import Path
 from check_v2 import parse_memo_numbers, source_numbers, close
 
-# (keyword regex, tagged fact names, row label to look up in the text)
-# order matters: more specific first (gross margin before gross profit, trade debtors before debtors)
-ITEMS = [
+ITEMS = [  # (keyword regex, tagged fact names, label for printed-row lookup in the accounts text)
     (r'gross margin', ['@GM'], None),
     (r'operating margin', ['@OM'], None),
     (r'ebitda margin|ebitda as a', ['@TEXT'], 'EBITDA'),
@@ -44,7 +38,7 @@ ITEMS = [
     (r'capital expenditure|capex', ['TotalAdditionsIncludingFromBusinessCombinationsPropertyPlantEquipment', '@TEXT'], 'Additions'),
     (r'lease', ['FinanceLeaseLiabilitiesPresentValueTotal', '@TEXT'], 'finance lease'),
     (r'borrowing|loan|facilit|debt|matur', ['BankBorrowings', 'TotalBorrowings'], 'Bank loans'),
-    (r'owed by|related', ['@TEXT'], 'owed by'),
+    (r'owed by|mh farms|related', ['@TEXT'], 'owed by'),
 ]
 
 
@@ -113,8 +107,8 @@ def check(run_path):
             for n in nums:
                 pos = low.find(n['raw'].lower())
                 end = pos + len(n['raw'])
-                # closest keyword before the number wins. also allow one right after it,
-                # e.g. "a GBP 903k rise in administrative expenses"
+                # nearest item keyword: before the number (ties -> the more specific item listed first),
+                # or right after it ("a GBP 903k rise in administrative expenses")
                 best, bdist = None, 1e9
                 for it in ITEMS:
                     for m in re.finditer(it[0], low[max(0, pos - 90):pos]):

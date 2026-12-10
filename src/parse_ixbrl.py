@@ -1,9 +1,7 @@
-# Companies House iXBRL -> {entity, facts, text}
-# facts = every tagged number with its period and dimensions (group vs company etc), used as ground truth
-# text  = what you'd read on the page, this is what the model gets
-# small-company filings still use the 2008 inline XBRL namespace, so try both
-#
-#   python3 src/parse_ixbrl.py data/accounts parsed
+"""Parse a Companies House iXBRL accounts file into
+(a) the readable text an analyst would see, and
+(b) the tagged numeric facts, used as independent ground truth when checking claims.
+Handles both inline XBRL 1.0 (2008) and 1.1 (2013) namespaces."""
 import json, re, sys
 from pathlib import Path
 from lxml import etree
@@ -41,7 +39,7 @@ def parse(path):
     for el in root.iter('{%s}nonNumeric' % ix):
         if el.get('name', '').endswith('EntityCurrentLegalOrRegisteredName'):
             ent = ' '.join(''.join(el.itertext()).split()); break
-    # drop the hidden ix:header block, otherwise all the tag metadata ends up in the text
+    # readable text, skipping the hidden ix:header block
     for h in root.iter('{%s}header' % ix):
         h.getparent().remove(h)
     for s in root.iter('{http://www.w3.org/1999/xhtml}style'):
@@ -55,6 +53,6 @@ if __name__ == '__main__':
     out = Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
     for f in sorted(Path(sys.argv[1]).glob('*.xhtml')):
         d = parse(f)
-        crn = f.name.split('_')[0]   # files are named <crn>_aa_<date>.xhtml
+        crn = f.name.split('-', 1)[1].split('_')[0]
         (out / f'{crn}.json').write_text(json.dumps(d, indent=1))
         print(crn, d['entity'], 'chars', len(d['text']), 'facts', len(d['facts']))

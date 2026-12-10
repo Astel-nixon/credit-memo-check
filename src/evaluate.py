@@ -1,7 +1,10 @@
-# score both checkers against my hand labels (review/sentence_review.csv)
-#   python3 src/bind.py results/ministral-3-14b/runs_*.json
-#   python3 src/evaluate.py ministral-3-14b
-# caught = flagged + I marked it Error, false alarm = flagged + I marked it Correct
+"""Score both checkers against the hand review in review/sentence_review.csv.
+
+    python3 src/bind.py results/ministral-3-14b/runs_*.json      # writes bind_v2.json
+    python3 src/evaluate.py ministral-3-14b
+
+A sentence is a caught error if the checker flagged it and the hand review says Error;
+a false alarm if the checker flagged it and the hand review says Correct."""
 import csv, json, sys
 from pathlib import Path
 

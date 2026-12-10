@@ -1,5 +1,5 @@
-# cut the auditor's report out of the text before it goes to the model.
-# it's boilerplate, says nothing about credit, and saves ~2.5k tokens per company.
+"""Remove the independent auditor's report (standard wording, no credit content) so the
+accounts fit a small laptop model's memory. Everything else is kept."""
 import re
 
 HEADS = ['statement of comprehensive income', 'income statement', 'profit and loss account']
@@ -15,5 +15,5 @@ def trim(text):
     if s < 0 or not m:
         return text
     e = m.start()
-    # go back a bit so the company name above the P&L heading stays in
+    # step back to the start of the statement title line (company name precedes it)
     return text[:s] + ' [Independent auditor\'s report omitted: unqualified opinion, standard wording] ' + text[max(e - 80, s):]

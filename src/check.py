@@ -1,11 +1,13 @@
-# checker v1. three passes over every sentence, cheap ones first:
-#   1. quote  - fuzzy match the quote against the accounts text (rapidfuzz)
-#   2. numbers - each number the model listed has to match a tagged fact; calculated ones get recomputed
-#   3. meaning - the model reads sentence + passage + key figures, says SUPPORTED / CONTRADICTED / NOT_IN_SOURCE
-# a sentence with no support is HIGH risk even if it sounds confident (learned that one the hard way
-# on an earlier project where confidence was lowering the risk score).
-#
-# result on the 14B run: flags all 17 wrong sentences but also 48 correct ones -> see check_v2.py / bind.py
+"""Step 2: check every sentence and number in a Mistral-drafted memo.
+
+Three layers, cheapest first:
+ 1. Quote check (code): is the quoted passage really in the accounts?
+ 2. Number check (code): every printed number must match a tagged figure in the accounts (iXBRL),
+    every calculated number is recomputed from its inputs. The model never grades its own arithmetic.
+ 3. Meaning check (model): a separate Mistral Small call reads each sentence against its passage AND the
+    tagged figures, and labels it SUPPORTED / CONTRADICTED / NOT_IN_SOURCE.
+Risk rule (from the listing checker): a confident claim with no support is the HIGHEST risk, not the lowest.
+"""
 import json, re, sys
 from pathlib import Path
 from rapidfuzz import fuzz
@@ -28,7 +30,7 @@ def period_end(p):
 
 
 def key_facts(facts):
-    # only facts with no extra dimension (or the consolidated one)
+    """Undimensioned (or consolidated) facts, used as ground truth."""
     out = []
     for f in facts:
         dims = [d for d in f['dims'] if 'Consolidated' not in d]
@@ -82,7 +84,7 @@ def check_number(n, facts, text):
         if in_text(number_variants(n), text):
             return 'TEXT_ONLY', 'printed in narrative, not in tagged statements'
         return 'NOT_FOUND', 'no figure in the accounts matches'
-    # calculated number: inputs must exist in the accounts, then redo the maths ourselves
+    # calculated: verify inputs, then recompute
     inputs = n.get('inputs') or []
     vals, notes = [], []
     for i in inputs:
@@ -98,7 +100,7 @@ def check_number(n, facts, text):
     formula = (n.get('formula') or '').strip()
     env = {k: vals[j] for j, k in enumerate('abcdefgh'[:len(vals)])}
     try:
-        res = eval(formula, {'__builtins__': {}}, env)  # formulas are tiny ('a/b', '(a-b)/b'), no builtins
+        res = eval(formula, {'__builtins__': {}}, env)
     except Exception:
         return 'BAD_FORMULA', formula
     cands = [res, res * 100, res / MULT.get(u, 1) if u in MULT else res]
@@ -133,7 +135,6 @@ def figures_table(facts):
 
 def run(run_path, judge_model=None):
     import os
-    # NB same model as the drafter in my runs. a different judge model is on the todo list
     judge_model = judge_model or os.environ.get('JUDGE_MODEL', 'mistral-small-latest')
     r = json.loads(Path(run_path).read_text())
     doc = json.loads(Path(f"parsed/{r['crn']}.json").read_text())
@@ -144,13 +145,13 @@ def run(run_path, judge_model=None):
         for s in sec.get('sentences', []):
             q = s.get('quote', '')
             score = fuzz.partial_ratio(norm(q), ntext) if q else 0
-            # give the judge some context around where the quote landed
+            # passage = the best-matching window of the source, for the judge
             i = ntext.find(norm(q)[:40]) if q else -1
             passage = ntext[max(0, i - 200): i + len(q) + 300] if i >= 0 else q
             nums = [dict(n, status=check_number(n, facts, text)[0], note=check_number(n, facts, text)[1]) for n in s.get('numbers', [])]
             items.append({'id': len(items), 'section': sec.get('heading'), 'text': s.get('text', ''), 'quote': q,
                           'quote_score': score, 'passage': passage, 'numbers': nums})
-    # meaning check, 15 sentences per call
+    # meaning check in batches
     table = figures_table(facts)
     usage_total = {}
     for b in range(0, len(items), 15):
